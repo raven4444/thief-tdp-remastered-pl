@@ -25,8 +25,9 @@ przetłumaczone na nowo.
    ```
 3. Uruchom grę — powinna od razu wystartować po polsku. Jeśli nie, wybierz
    **Polski** w *Options → Game → Language*.
-4. W menu **Mody** włącz `thief_pl_mod` (polskie mapy misji). Musi być
-   na liście **poniżej** wbudowanego `thiefee`, inaczej gra pokaże angielskie mapy.
+4. Włącz mod `thief_pl_mod` (polskie mapy misji) w menu **Dodatki → Mody**.
+   Musi być na liście **poniżej** wbudowanego `thiefee`, inaczej gra pokaże
+   angielskie mapy.
 
 ### Odinstalowanie
 
