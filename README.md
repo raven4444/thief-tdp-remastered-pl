@@ -77,7 +77,7 @@ build.sh          buduje całą paczkę
   Ścieżki muszą odpowiadać ścieżkom w `base.kpf`.
 - **`modfiles/`** — zwykły mod silnika Dark: tekstury, obiekty, dźwięki, pliki
   `.dml` itp. Wrzucaj je **zachowując ścieżki** takie jak w grze
-  (np. `obj/txt16/...`, `intrface/...`, `snd/...`). Jeśli nie ma tu `modinfo.json`,
+  (np. `obj/txt16/...`, `intrface/...`, `snd/...`). `modinfo.json` opisuje mod w menu Dodatki → Mody (title, author, version, description); jeśli go nie ma,
   zostanie dodany domyślny. Pusty katalog = paczka bez moda.
 
 ### Budowanie
