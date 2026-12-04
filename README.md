@@ -120,3 +120,25 @@ i nic nie zmieni — gra uruchomi się normalnie, tylko bez polskiego języka.
 obiektu systemu plików i slot metody `AddArchive(this, name, flags)` w vtable.
 Podmienia ten wpis w vtable (kod exe zostaje nietknięty) i po zamontowaniu
 `t1vault.kpf` montuje każdy `lang\*.kpf` z tymi samymi flagami.
+
+## Licencja
+
+Projekt fanowski, niekomercyjny. Każdy element należy do swojego właściciela:
+
+- **Kod** (`hook/src`, `tools/`, skrypty budowania, workflow GitHub Actions) —
+  licencja [MIT](LICENSE). Każda kopia lub przeróbka (np. hooka w innym projekcie)
+  musi zachować notę licencyjną wraz z adresem tego repozytorium.
+- **Tłumaczenie** (`hook/hookfiles/localization`) — bazuje na tłumaczeniu
+  z polskiego wydania *Thief Antologia*; prawa do niego należą do ich właścicieli.
+  Poprawki są dziełem społeczności [thief-forum.pl](https://thief-forum.pl).
+  Licencja MIT nie obejmuje tłumaczenia.
+- **Czcionki** (`hook/hookfiles/fonts`) — należą do ich autorów i podlegają ich
+  własnym licencjom. Licencja MIT ich nie obejmuje. Jeśli korzystasz z naszych
+  zmian w czcionkach (np. dodanych polskich znaków), prosimy o wskazanie tego
+  repozytorium.
+- **Gra** — *Thief* i *Thief: The Dark Project* są znakami towarowymi ich
+  właścicieli. Spolszczenie nie zawiera plików gry i wymaga legalnej kopii
+  *Thief: The Dark Project Remastered*.
+
+Projekt nie jest powiązany z Nightdive Studios, Eidos, Square Enix, Embracer Group
+ani innymi właścicielami praw do gry, ani przez nich wspierany.
