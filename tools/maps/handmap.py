@@ -108,7 +108,7 @@ CFG = {
               at=[(1188, 846), (1220, 920), (1235, 985)], angle=-3, cap=28),
             L(box=(1408, 858, 1616, 1020), pl=['KUPCY'], at=[(1512, 940)], angle=-20, cap=32),
             L(box=(1671, 819, 1944, 953), pl=['DOBUDÓWKA', 'ALARUSA'], at=[(1790, 860), (1810, 908)], angle=-8, cap=30),
-            L(box=(856, 1099, 1082, 1202), pl=['(DOMY', 'SZLACHTY)'], at=[(945, 1125), (980, 1176)], angle=-3, cap=26),
+            L(box=(856, 1099, 1082, 1202), pl=['(GROBY', 'PATRYCJUSZY)'], at=[(945, 1125), (968, 1176)], angle=-3, cap=24),
             L(box=(1395, 1055, 1648, 1160), pl=['WEJŚCIE'], at=[(1520, 1105)], angle=-12, cap=34),
             L(box=(623, 1105, 775, 1215), pl=['SKRZYDŁO', 'EDINE'], at=[(698, 1130), (698, 1184)], angle=-3, cap=26),
             L(box=(778, 1325, 1385, 1385), pl=['PRAWDOPODOBNIE NIEDOSTĘPNE'], at=[(1080, 1352)], angle=0, cap=26),
