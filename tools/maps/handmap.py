@@ -1,0 +1,412 @@
+"""Podmiana odręcznych napisów na mapach HD (thiefee.kpf), misje 2-3.
+
+Dla każdej etykiety (ramka w pikselach HD):
+  - maska starego tuszu: ciemne piksele w ramce, bez czerwieni, bez składowych
+    wychodzących poza ramkę (ściany, strzałki), bez prostokątów 'excl';
+  - zamalowanie: inpaint + ziarno pergaminu z sąsiedztwa;
+  - nowy tekst czcionką j.d (z polskimi znakami) pod kątem starego napisu,
+    wysokość liter i położenie linii jak w oryginale, kolor tuszu z oryginału.
+Nakładki pomieszczeń (PnnnRxxx) dostają ten sam zabieg + piksele ze strony.
+
+Użycie: python handmap.py <misja: 2|3> <katalog_dds> <katalog_png>
+"""
+import os, struct, sys
+import numpy as np, cv2
+from PIL import Image, ImageDraw, ImageFont
+
+# j.d z polskimi znakami (nasza wersja czcionki z base.kpf)
+FONT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'hook', 'hookfiles', 'fonts', 'j.d.ttf')
+LUMW = np.array([0.299, 0.587, 0.114], np.float32)
+
+L = dict  # skrót
+CFG = {
+    '2': {
+        'PAGE001': [
+            L(box=(80, 50, 440, 345), pl=['UWAŻAJ', 'NA PATROLE', 'W ŚRODKU!'],
+              at=[(250, 92), (258, 165), (250, 240)], angle=-10, cap=40),
+            L(box=(1695, 118, 2042, 365), pl=['POSIADŁOŚĆ', 'BAFFORDA', 'Parter'],
+              at=[(1845, 172), (1845, 250), (1900, 330)], angle=-2, cap=46),
+            L(box=(605, 330, 756, 460), pl=['NA 1.', 'PIĘTRO'], at=[(672, 405), (668, 447)], angle=-3, cap=28),
+            L(box=(785, 345, 1060, 450), pl=['WYJŚCIE', 'NA ULICĘ?'], at=[(870, 398), (960, 426)], angle=-8, cap=26),
+            L(box=(808, 474, 1052, 714), pl=['WEWNĘTRZNY', 'DZIEDZINIEC', '(SADZAWKA)'],
+              at=[(925, 525), (930, 582), (910, 640)], angle=-14, cap=29),
+            L(box=(279, 388, 576, 546), pl=['GŁÓWNE', 'WEJŚCIE'], incl=[(400, 420, 562, 497)],
+              excl=[(440, 496, 640, 560), (568, 380, 640, 560)],
+              at=[(395, 428), (420, 487)], angle=-10, cap=42),
+            L(box=(70, 580, 462, 748), pl=['DOBRZE', 'STRZEŻONE!!'], excl=[(298, 590, 398, 655)],
+              at=[(180, 612), (265, 688)], angle=-3, cap=44),
+            L(box=(38, 748, 300, 1026), pl=['NIE', 'ATAKUJ', 'OD', 'FRONTU!'],
+              at=[(120, 786), (120, 856), (150, 914), (180, 974)], angle=-8, cap=30),
+            L(box=(646, 776, 904, 872), pl=['NA 1. PIĘTRO'], excl=[(720, 817, 800, 872)], at=[(772, 800)], angle=-2, cap=24),
+            L(box=(1194, 1018, 1422, 1142), pl=['JEDEN', 'STRAŻNIK'], excl=[(1350, 1000, 1495, 1070)],
+              at=[(1252, 1043), (1318, 1095)], angle=-4, cap=38),
+            L(box=(1538, 983, 1654, 1047), pl=['STUD-', 'NIA'], at=[(1598, 990), (1598, 1040)], angle=0, cap=20),
+            L(box=(1822, 972, 2172, 1162), pl=['WEJŚCIE', 'DO PIWNICY'], excl=[(1680, 970, 1822, 1040)],
+              at=[(2000, 1012), (1985, 1085)], angle=-4, cap=46),
+            L(box=(1538, 1118, 2022, 1362), pl=['(PRZEZ STUDNIĘ', 'MOŻNA SIĘ DOSTAĆ', 'KANAŁAMI', 'DO PIWNICY)'],
+              at=[(1545, 1150), (1585, 1210), (1640, 1270), (1690, 1330)], angle=-2, cap=34, align='left'),
+            L(box=(1108, 1218, 1572, 1362), pl=['(PIWNICA)'], incl=[(1108, 1225, 1150, 1360)],
+              at=[(1335, 1290)], angle=-2, cap=56),
+            L(box=(193, 1200, 702, 1395), pl=['ZAPAS', 'STRZAŁ -', 'ZABIERZ', 'PO DRODZE'],
+              at=[(255, 1270), (292, 1310), (400, 1342), (555, 1305)], angle=-33, cap=36),
+        ],
+        'PAGE002': [
+            L(box=(105, 65, 460, 360), pl=['UWAŻAJ', 'NA PATROLE', 'W ŚRODKU!'],
+              at=[(275, 120), (290, 190), (295, 260)], angle=-11, cap=42),
+            L(box=(1695, 118, 2062, 372), pl=['POSIADŁOŚĆ', 'BAFFORDA', '1. piętro']),
+            L(box=(612, 455, 752, 618), pl=['NA', 'PARTER'], at=[(655, 495), (680, 552)], angle=-15, cap=28),
+            L(box=(1598, 898, 2066, 1287), pl=['SALA', 'TRONOWA', '(BERŁO?)'],
+              at=[(1775, 980), (1745, 1080), (1830, 1190)], angle=-5, cap=62),
+        ],
+    },
+    '3': {
+        'PAGE001': [
+            L(box=(120, 190, 727, 602), pl=['WIĘZIENIE', 'ROZPADLIN'],
+              at=[(420, 345), (400, 482)], angle=-25, cap=68),
+            L(box=(1853, 263, 2146, 487), pl=['KOSZARY +', 'KWATERY', 'OFICERÓW']),
+            L(box=(1763, 480, 2022, 598), pl=['WIĘZIENIE'], at=[(1890, 524)], angle=-5, cap=50),
+            L(box=(1728, 590, 2007, 717), pl=['FABRYKA'], at=[(1870, 652)], angle=-12, cap=46),
+            L(box=(1643, 883, 1872, 1002), pl=['KOPALNIA'], at=[(1760, 942)], angle=-8, cap=46),
+        ],
+        'PAGE002': [
+            L(box=(600, 50, 988, 300), pl=['UWAŻAJ', 'POSTERUNKI', 'STRAŻY!'],
+              excl=[(895, 30, 970, 102), (580, 238, 682, 318)],
+              at=[(750, 116), (780, 180), (830, 232)], angle=-11, cap=40),
+            L(box=(1222, 352, 1374, 472), pl=['DO', 'WIĘZIENIA'], at=[(1275, 384), (1295, 444)], angle=-3, cap=24),
+            L(box=(1318, 558, 1587, 717), pl=['FABRYKA'], at=[(1450, 636)], angle=-5, cap=54),
+            L(box=(428, 693, 682, 867), pl=['STEROWNIA'], at=[(550, 777)], angle=-10, cap=46),
+            L(box=(820, 703, 1102, 897), pl=['MASZYNOWNIA'], at=[(962, 792)], angle=-6, cap=31),
+            L(box=(770, 943, 1017, 1084), pl=['STACJA', 'ZASILANIA'], at=[(840, 994), (890, 1040)], angle=-15, cap=26),
+            L(box=(558, 1174, 892, 1293), pl=['MAGAZYNY'], at=[(712, 1230)], angle=-5, cap=32),
+            L(box=(1253, 1148, 1422, 1277), pl=['DO', 'KOPALNI'], excl=[(1165, 1130, 1263, 1192)],
+              at=[(1290, 1184), (1340, 1236)], angle=-5, cap=30),
+            L(box=(1588, 1198, 1912, 1305), pl=['= ROBOTNIK'], at=[(1600, 1236)], angle=-3, cap=44, align='left'),
+            L(box=(1848, 820, 2152, 952), pl=['WINDA', 'TOWAROWA'], at=[(2000, 860), (2010, 914)], angle=-3, cap=32),
+        ],
+        'PAGE003': [
+            L(box=(130, 95, 488, 262), pl=['POZIOM 1'], thr=40, excl=[(448, 212, 545, 300)],
+              at=[(320, 190)], angle=-12, cap=60),
+            L(box=(448, 128, 948, 302), pl=['DO KOSZAR', 'I KWATER OFICERÓW'], thr=45,
+              excl=[(440, 95, 492, 196), (728, 260, 842, 302), (850, 240, 1000, 302)],
+              at=[(628, 214), (732, 226)], angle=-17, cap=24),
+            L(box=(1268, 37, 1625, 171), pl=['POZIOM 2'], thr=45, at=[(1444, 116)], angle=-8, cap=70),
+            L(box=(1532, 168, 1800, 242), pl=['STRAŻNICY'], at=[(1670, 206)], angle=0, cap=28),
+            L(box=(616, 783, 740, 877), pl=['PLAC'], at=[(680, 826)], angle=-25, cap=32),
+        ],
+    },
+}
+
+
+def lum(f):
+    return f.astype(np.float32) @ LUMW
+
+
+def darkness(rgb):
+    # tło = najjaśniejsze w otoczeniu (mediana zawodzi w gęstym, grubym tekście)
+    l = np.clip(lum(rgb), 0, 255).astype(np.uint8)
+    bg = cv2.dilate(l, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (41, 41)))
+    bg = cv2.GaussianBlur(bg.astype(np.float32), (0, 0), 12)
+    return bg - l.astype(np.float32)
+
+
+def is_red(rgb):
+    f = rgb.astype(np.float32)
+    # czerwone podkreślenia (~109,1,1); brązowy tusz (57,17,12) to nie czerwień
+    return (f[..., 0] > 80) & (f[..., 1] < 0.5 * f[..., 0]) & (f[..., 0] - f[..., 1] > 50)
+
+
+def old_mask(rgb, dk, lbl):
+    H, W = dk.shape
+    x1, y1, x2, y2 = lbl['box']
+    thr = lbl.get('thr', 60)
+    m = ((dk > thr) & ~is_red(rgb)).astype(np.uint8)
+    # ściany/strzałki: składowe (po erozji, która rozcina cienkie mostki
+    # między literą a ścianą) wystające poza ramkę
+    er = cv2.erode(m, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (5, 5)))
+    n, lab, st, _ = cv2.connectedComponentsWithStats(er, connectivity=8)
+    tol = 6
+    wall = np.zeros((H, W), np.uint8)
+    for i in np.unique(lab[y1:y2, x1:x2]):
+        if i == 0:
+            continue
+        x, y, w, h, a = st[i]
+        if x < x1 - tol or y < y1 - tol or x + w > x2 + tol or y + h > y2 + tol:
+            wall[lab == i] = 1
+    wall = cv2.dilate(wall, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (13, 13)))
+    out = np.zeros((H, W), np.uint8)
+    out[y1:y2, x1:x2] = m[y1:y2, x1:x2] & (1 - wall[y1:y2, x1:x2])
+    for ex in lbl.get('excl', []):
+        out[ex[1]:ex[3], ex[0]:ex[2]] = 0
+    for ic in lbl.get('incl', []):
+        out[ic[1]:ic[3], ic[0]:ic[2]] = m[ic[1]:ic[3], ic[0]:ic[2]]
+    # histereza: dołącz jaśniejsze brzegi liter połączone z rdzeniem
+    weak = np.zeros((H, W), np.uint8)
+    weak[y1:y2, x1:x2] = ((dk[y1:y2, x1:x2] > thr * 0.6) & ~is_red(rgb[y1:y2, x1:x2])
+                          & (wall[y1:y2, x1:x2] == 0) | (out[y1:y2, x1:x2] > 0))
+    for ex in lbl.get('excl', []):
+        weak[ex[1]:ex[3], ex[0]:ex[2]] = 0
+    near = cv2.dilate(out, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (9, 9)))
+    out = (weak & near).astype(np.uint8)
+    # odrzuć drobny szum
+    n, lab, st, _ = cv2.connectedComponentsWithStats(out, connectivity=8)
+    for i in range(1, n):
+        if st[i, 4] < 12:
+            out[lab == i] = 0
+    return out
+
+
+def deskew(mask):
+    ys, xs = np.nonzero(mask)
+    cx, cy = xs.mean(), ys.mean()
+    pts = np.stack([xs - cx, ys - cy], 1)
+    best = (-1, 0)
+    for a in np.arange(-30, 30.01, 0.5):
+        t = np.deg2rad(a)
+        yr = -pts[:, 0] * np.sin(t) + pts[:, 1] * np.cos(t)
+        hist = np.bincount((yr - yr.min()).astype(int))
+        s = (hist.astype(np.float64) ** 2).sum()
+        if s > best[0]:
+            best = (s, a)
+    return best[1], cx, cy
+
+
+def lines_of(mask, ang, cx, cy, n):
+    """Linie tekstu w układzie obróconym o ang (względem cx, cy).
+
+    Litery = składowe spójne; wysokość liter = mediana wysokości składowych,
+    linie = skupiska środków liter w osi Y. Zwraca (cap, [(yc, x0, x1)]).
+    """
+    t = np.deg2rad(ang)
+    c, s = np.cos(t), np.sin(t)
+    n, lab = cv2.connectedComponents(cv2.morphologyEx(mask, cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (9, 9))), connectivity=8)
+    comps = []
+    for i in range(1, n):
+        ys, xs = np.nonzero((lab == i) & (mask > 0))
+        if len(ys) < 15:
+            continue
+        xr = (xs - cx) * c + (ys - cy) * s
+        yr = -(xs - cx) * s + (ys - cy) * c
+        comps.append((yr.min(), yr.max(), xr.min(), xr.max(), len(ys)))
+    comps = np.array(comps, np.float64)
+    hs = comps[:, 1] - comps[:, 0]
+    ws = comps[:, 3] - comps[:, 2]
+    big = hs >= 0.4 * np.percentile(hs, 90)
+    letter = big & (ws <= 1.6 * hs)
+    cap = float(np.median(hs[letter] if letter.sum() >= 2 else hs[big]))
+    comps = comps[big]
+    yc = (comps[:, 0] + comps[:, 1]) / 2
+    wt = comps[:, 4]
+    k = min(n, len(yc))
+    cen = np.quantile(yc, (np.arange(k) + 0.5) / k)
+    for _ in range(30):
+        asg = np.argmin(np.abs(yc[:, None] - cen[None, :]), 1)
+        cen = np.array([np.average(yc[asg == j], weights=wt[asg == j]) if (asg == j).any() else cen[j] for j in range(k)])
+    lines = []
+    for j in np.argsort(cen):
+        sel = asg == j
+        if sel.any():
+            lines.append({'y': [cen[j]], 'x': list(comps[sel, 2]) + list(comps[sel, 3])})
+    return cap, [(float(np.median(l['y'])), min(l['x']), max(l['x'])) for l in lines]
+
+
+_fc = {}
+
+
+def font(size):
+    if size not in _fc:
+        _fc[size] = ImageFont.truetype(FONT, size)
+    return _fc[size]
+
+
+def cap_ratio():
+    f = font(200)
+    b = f.getbbox('EHNM', anchor='ls')
+    return (b[3] - b[1]) / 200.0
+
+
+def layout(lbl, mask):
+    if 'at' in lbl:  # ręczny układ: środki linii (HD), kąt, wysokość liter
+        ang = lbl['angle']
+        cx = float(np.mean([p[0] for p in lbl['at']])); cy = float(np.mean([p[1] for p in lbl['at']]))
+        t = np.deg2rad(ang)
+        pos = [((x - cx) * np.cos(t) + (y - cy) * np.sin(t), -(x - cx) * np.sin(t) + (y - cy) * np.cos(t)) for x, y in lbl['at']]
+        size = max(8, int(round(lbl['cap'] * lbl.get('scale', 1.15) / cap_ratio())))
+        lbl['_lay'] = (ang, cx, cy, pos, [size] * len(pos))
+        lbl['_x0'] = 0
+        return
+    ang, cx, cy = lbl.get('angle', None), None, None
+    a2, cx, cy = deskew(mask)
+    if ang is None:
+        ang = a2
+    cap, lines = lines_of(mask, ang, cx, cy, lbl.get('n', len(lbl['pl'])))
+    cap *= lbl.get('scale', 0.95)
+    pl = lbl['pl']
+    cr = cap_ratio()
+    widths_en = [l[2] - l[1] for l in lines]
+    maxw = lbl.get('maxw', max(widths_en) * 1.2)
+    if len(pl) == len(lines):
+        pos = [((l[1] + l[2]) / 2, l[0]) for l in lines]
+    else:
+        ycs = [l[0] for l in lines]
+        sp = float(np.mean(np.diff(ycs))) if len(ycs) > 1 else cap * 1.45
+        sp = max(sp, cap * 1.3)
+        ymid = (ycs[0] + ycs[-1]) / 2
+        xmid = (min(l[1] for l in lines) + max(l[2] for l in lines)) / 2
+        n = len(pl)
+        pos = [(xmid, ymid + (i - (n - 1) / 2) * sp) for i in range(n)]
+    size = cap / cr
+    wmax = max(font(max(8, int(round(size)))).getlength(t) for t in pl)
+    k = min(1.0, maxw / wmax)
+    size = max(8, int(round(size * k)))
+    if len(pl) != len(lines) and k < 1:
+        ymid = np.mean([p[1] for p in pos])
+        pos = [(p[0], ymid + (p[1] - ymid) * max(k, 0.75)) for p in pos]
+    lbl['_lay'] = (ang, cx, cy, pos, [size] * len(pl))
+    lbl['_x0'] = min(l[1] for l in lines)
+
+
+def render_alpha(lbl, shape):
+    ang, cx, cy, pos, sizes = lbl['_lay']
+    H, W = shape
+    canvas = Image.new('L', (W, H), 0)
+    d = ImageDraw.Draw(canvas)
+    left = lbl.get('align') == 'left'
+    for (x, y), s, t in zip(pos, sizes, lbl['pl']):
+        f = font(s)
+        b = f.getbbox('EHNM', anchor='ls')
+        base = y + (b[3] - b[1]) / 2  # środek wersalików na y
+        sw = int(round(s * lbl.get('bold', 0.025)))
+        if left:
+            d.text((cx + (x if 'at' in lbl else lbl['_x0']), cy + base), t, font=f, fill=255, anchor='ls')
+        else:
+            d.text((cx + x, cy + base), t, font=f, fill=255, anchor='ms')
+    a = np.array(canvas, np.float32) / 255
+    M = cv2.getRotationMatrix2D((float(cx), float(cy)), -ang, 1.0)
+    a = cv2.warpAffine(a, M, (W, H), flags=cv2.INTER_LINEAR)
+    r = int(round(sizes[0] * lbl.get('bold', 0.02)))
+    if r > 0:
+        a = cv2.dilate(a, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * r + 1, 2 * r + 1)))
+    return cv2.GaussianBlur(a, (0, 0), 0.6)
+
+
+def prepare(rgb, labels):
+    dk = darkness(rgb)
+    H, W = dk.shape
+    allm = np.zeros((H, W), np.uint8)
+    for lbl in labels:
+        m = old_mask(rgb, dk, lbl)
+        assert m.sum() > 50, lbl['pl']
+        lbl['_old'] = m
+        layout(lbl, m)
+        lbl['_alpha'] = render_alpha(lbl, (H, W))
+        sel = m > 0
+        core = dk[sel] >= np.percentile(dk[sel], 80)
+        lbl['_ink'] = np.median(rgb[sel][core].astype(np.float32), axis=0)
+        allm |= m
+    # maska do zamalowania: tusz + otoczka antyaliasingu
+    ins = cv2.dilate(allm, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (9, 9)))
+    return ins
+
+
+T = 160
+_grain = {}
+
+
+def make_grain(rgb, ins):
+    """Kafel ziarna pergaminu z najczystszego, najbardziej płaskiego fragmentu strony."""
+    f = rgb.astype(np.float32)
+    dk = darkness(rgb)
+    bad = (cv2.dilate(ins, np.ones((25, 25), np.uint8)) > 0) | (dk > 60) | (lum(f) < 60)
+    lo = cv2.GaussianBlur(lum(f), (0, 0), 10)
+    H, W = bad.shape
+    best = None
+    for y in range(40, H - T - 40, 32):
+        for x in range(40, W - T - 40, 32):
+            if bad[y:y + T, x:x + T].mean() > 0.002:
+                continue
+            sc = lo[y:y + T, x:x + T].std()
+            if best is None or sc < best[0]:
+                best = (sc, x, y)
+    _, x, y = best
+    hp = f - cv2.GaussianBlur(f, (0, 0), 4)
+    _grain['tile'] = np.clip(hp[y:y + T, x:x + T], -10, 10)
+    print('  ziarno z', x, y)
+
+
+def grain_at(hole, off):
+    ys, xs = np.nonzero(hole)
+    out = np.zeros(hole.shape + (3,), np.float32)
+    t = _grain['tile']
+    out[ys, xs] = t[(ys + off[1]) % T, (xs + off[0]) % T]
+    return out
+
+
+def edit(rgb, labels, ins_page, off=(0, 0), grow=0):
+    ox, oy = off
+    h, w = rgb.shape[:2]
+    sl = (slice(oy, oy + h), slice(ox, ox + w))
+    ins = ins_page[sl].copy()
+    if grow:
+        ins = cv2.dilate(ins, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (grow, grow)))
+        red = cv2.dilate(is_red(rgb).astype(np.uint8), np.ones((3, 3), np.uint8))
+        dark = cv2.dilate((darkness(rgb) > 60).astype(np.uint8), np.ones((5, 5), np.uint8))
+        ins = (ins & (1 - red) & (1 - dark)) | ins_page[sl]
+    out = rgb.astype(np.float32)
+    if ins.any():
+        inp = cv2.inpaint(rgb, ins, 9, cv2.INPAINT_TELEA).astype(np.float32)
+        g = grain_at(ins > 0, (ox, oy))
+        soft = cv2.GaussianBlur(ins.astype(np.float32), (0, 0), 1.2)[..., None]
+        out = out * (1 - soft) + (inp + g) * soft
+    paper = cv2.GaussianBlur(out, (0, 0), 6)
+    tex = np.clip(out / np.maximum(paper, 1), 0.85, 1.15)
+    for lbl in labels:
+        a = lbl['_alpha'][sl][..., None]
+        if a.max() <= 0:
+            continue
+        ink = lbl['_ink'][None, None, :] * tex
+        out = out * (1 - a) + ink * a
+    return np.clip(out, 0, 255).astype(np.uint8)
+
+
+def run(miss, src, dst):
+    os.makedirs(dst, exist_ok=True)
+    for page, labels in CFG[miss].items():
+        img = np.array(Image.open(os.path.join(src, page + '.dds')).convert('RGBA'))
+        rgb = np.ascontiguousarray(img[..., :3])
+        ins = prepare(rgb, labels)
+        make_grain(rgb, ins)
+        po = img.copy()
+        po[..., :3] = edit(rgb, labels, ins)
+        Image.fromarray(po).save(os.path.join(dst, page + '.png'))
+        dbg = rgb.copy()
+        for lbl in labels:
+            dbg[lbl['_old'] > 0] = (0, 200, 255)
+        Image.fromarray(dbg).resize((rgb.shape[1] // 2, rgb.shape[0] // 2)).save(os.path.join(dst, 'dbg_' + page + '.png'))
+        Image.fromarray(po[..., :3]).resize((rgb.shape[1] // 2, rgb.shape[0] // 2)).save(os.path.join(dst, 'prev_' + page + '.png'))
+        num = page[-3:]
+        rects = open(os.path.join(src, f'P{num}RA.BIN'), 'rb').read()
+        for i in range(len(rects) // 8):
+            x1, y1, x2, y2 = struct.unpack_from('<4H', rects, i * 8)
+            name = f'P{num}R{i:03d}'
+            r = np.array(Image.open(os.path.join(src, name + '.dds')).convert('RGBA'))
+            ox, oy = x1 * 4, y1 * 4
+            hh, ww = r.shape[:2]
+            if not ins[oy:oy + hh, ox:ox + ww].any() and not any(l['_alpha'][oy:oy + hh, ox:ox + ww].max() > 0 for l in labels):
+                continue  # nakładka bez napisów — bez zmian
+            own = r.copy()
+            own[..., :3] = edit(np.ascontiguousarray(r[..., :3]), labels, ins, (ox, oy), grow=11)
+            pi, pe = img[oy:oy + hh, ox:ox + ww], po[oy:oy + hh, ox:ox + ww]
+            same = (np.abs(r[..., :3].astype(int) - pi[..., :3].astype(int)).max(-1) <= 8).astype(np.float32)
+            zone = cv2.dilate(ins[oy:oy + hh, ox:ox + ww], cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (21, 21)))
+            red = is_red(r[..., :3]).astype(np.float32)
+            same = same * (1 - zone * (1 - red))  # w strefie napisów — zamalowanie z samej nakładki
+            same = cv2.GaussianBlur(same, (0, 0), 1.0)[..., None]
+            o = own.astype(np.float32)
+            o[..., :3] = own[..., :3] * (1 - same) + pe[..., :3] * same
+            Image.fromarray(np.clip(o, 0, 255).astype(np.uint8)).save(os.path.join(dst, name + '.png'))
+            print('  nakładka', name)
+        print('OK', page)
+
+
+if __name__ == '__main__':
+    run(sys.argv[1], sys.argv[2], sys.argv[3])

@@ -68,6 +68,7 @@ hook/
     fonts/                        czcionki z polskimi znakami
 modfiles/         pliki dla silnika Dark → pakowane do mods/thief_pl_mod.kpf
 tools/pack_kpf.py pakowanie katalogu do .kpf
+tools/maps/       podmiana napisów na mapach HD (opis w tools/maps/README.md)
 build.sh          buduje całą paczkę
 ```
 
