@@ -94,6 +94,62 @@ CFG = {
             L(box=(616, 783, 740, 877), pl=['PLAC'], at=[(680, 826)], angle=-25, cap=32),
         ],
     },
+    '4': {  # Kościelisko
+        'page001': [
+            L(box=(1018, 12, 1315, 159), pl=['RODZINA', 'MARADÓW'], excl=[(1010, 100, 1070, 160)],
+              at=[(1200, 75), (1222, 128)], angle=-12, cap=38),
+            L(box=(85, 174, 487, 404), pl=['RODZINA', 'KWINTUSÓW??'], at=[(240, 232), (300, 340)], angle=-3, cap=52),
+            L(box=(1221, 212, 1785, 390), pl=['"SALE', 'KOJĄCEGO POGŁOSU"'],
+              at=[(1390, 250), (1500, 322)], angle=-8, cap=40),
+            L(box=(227, 574, 548, 719), pl=['GROBOWCE', 'MŁOTODZIERŻCÓW'], at=[(390, 616), (385, 680)], angle=-3, cap=30),
+            L(box=(926, 579, 1267, 730), pl=['GÓRNE KRYPTY', '(PÓŁNOCNE)'], at=[(1096, 610), (1088, 684)], angle=-2, cap=28),
+            L(box=(578, 869, 813, 1003), pl=['WODA', 'ŚWIĘCONA?'], at=[(640, 892), (690, 960)], angle=-8, cap=30),
+            L(box=(1095, 815, 1335, 1015), pl=['GÓRNE', 'KRYPTY', '(POŁUDNIOWE)'],
+              at=[(1188, 846), (1220, 920), (1235, 985)], angle=-3, cap=28),
+            L(box=(1408, 858, 1616, 1020), pl=['KUPCY'], at=[(1512, 940)], angle=-20, cap=32),
+            L(box=(1671, 819, 1944, 953), pl=['DOBUDÓWKA', 'ALARUSA'], at=[(1790, 860), (1810, 908)], angle=-8, cap=30),
+            L(box=(856, 1099, 1082, 1202), pl=['(DOMY', 'SZLACHTY)'], at=[(945, 1125), (980, 1176)], angle=-3, cap=26),
+            L(box=(1395, 1055, 1648, 1160), pl=['WEJŚCIE'], at=[(1520, 1105)], angle=-12, cap=34),
+            L(box=(623, 1105, 775, 1215), pl=['SKRZYDŁO', 'EDINE'], at=[(698, 1130), (698, 1184)], angle=-3, cap=26),
+            L(box=(778, 1325, 1385, 1385), pl=['PRAWDOPODOBNIE NIEDOSTĘPNE'], at=[(1080, 1352)], angle=0, cap=26),
+            # tylko na nakładce P001R001 (pozycja HD 1352,392), współrzędne lokalne
+            L(ov='P001R001', box=(60, 85, 420, 300), pl=['GDZIE', 'JESTEM?'],
+              at=[(190, 145), (215, 235)], angle=-10, cap=50),
+        ],
+    },
+    '5': {  # Zabójcy
+        'PAGE001': [
+            L(box=(1789, 109, 2083, 268), pl=['STARA', 'DZIELNICA'], at=[(1840, 160), (1950, 218)], angle=-5, cap=40),
+            L(box=(84, 726, 363, 787), pl=['GÓRNA', 'DZIELNICA'], at=[(224, 722), (224, 792)], angle=-2, cap=38),
+            L(box=(745, 1000, 1022, 1135), pl=['NOWY', 'TARG'], at=[(805, 1033), (916, 1096)], angle=-3, cap=40),
+            L(box=(1962, 940, 2172, 1055), pl=['DOLNA', 'DZIELNICA'], at=[(2040, 975), (2060, 1025)], angle=-3, cap=28),
+            L(box=(1378, 1360, 1672, 1420), pl=['OKOLICE DOMU'], at=[(1525, 1391)], angle=0, cap=38),
+        ],
+        'PAGE002': [
+            L(box=(270, 125, 800, 205), pl=['PARTER'], at=[(535, 168)], angle=0, cap=48),
+            L(box=(1337, 120, 1895, 208), pl=['PIERWSZE PIĘTRO'], at=[(1615, 165)], angle=0, cap=46),
+            L(box=(1640, 850, 2010, 920), pl=['PIWNICA'], at=[(1760, 885)], angle=0, cap=40),
+            L(box=(326, 1253, 910, 1396), pl=['STRÓŻÓWKA +', 'GŁÓWNE WEJŚCIE'], at=[(525, 1293), (674, 1358)], angle=-2, cap=38),
+            L(box=(915, 1208, 1210, 1306), pl=['STRAŻ!'], at=[(1000, 1262)], angle=-2, cap=44, align='left'),
+            L(box=(1515, 1070, 1950, 1317), pl=['POSIADŁOŚĆ', 'RAMIREZA'], at=[(1730, 1140), (1745, 1250)], angle=-3, cap=58),
+        ],
+    },
+    '6': {  # Konstantyn
+        'PAGE001': [
+            L(box=(612, 285, 930, 435), pl=['OGRÓD?'], at=[(770, 362)], angle=-10, cap=62),
+            L(box=(1692, 225, 2133, 446), pl=['POSIADŁOŚĆ', 'KONSTANTYNA'], at=[(1910, 300), (1890, 395)], angle=-6, cap=50),
+            L(box=(555, 679, 810, 763), pl=['WNĘTRZE?'], at=[(682, 721)], angle=-3, cap=48),
+            L(box=(35, 685, 136, 906), pl=['BALKON'], excl=[(122, 815, 200, 905)], at=[(85, 795)], angle=-80, cap=34),
+            L(box=(43, 1252, 277, 1383), pl=['ZEWNĘTRZNY', 'MUR'], at=[(160, 1308), (185, 1360)], angle=-10, cap=32),
+            L(box=(363, 1284, 547, 1402), pl=['DZIE-', 'DZINIEC'], at=[(452, 1315), (452, 1370)], angle=-3, cap=30),
+            L(box=(618, 1312, 921, 1391), pl=['GŁÓWNA BRAMA'], at=[(770, 1352)], angle=-2, cap=38),
+            L(box=(858, 1123, 1231, 1260), pl=['GŁÓWNE WEJŚCIE'], at=[(1045, 1192)], angle=-10, cap=40),
+            # legenda pięter: osobno każdy wiersz, żeby nie łapać linii podziału
+            L(box=(1522, 1137, 1990, 1180), pl=['2. PIĘTRO'], at=[(1780, 1160)], angle=0, cap=30),
+            L(box=(1522, 1204, 1990, 1241), pl=['1. PIĘTRO'], at=[(1780, 1222)], angle=0, cap=30),
+            L(box=(1522, 1263, 1990, 1302), pl=['PARTER'], at=[(1780, 1282)], angle=0, cap=30),
+        ],
+    },
 }
 
 
@@ -370,7 +426,10 @@ def edit(rgb, labels, ins_page, off=(0, 0), grow=0):
 
 def run(miss, src, dst):
     os.makedirs(dst, exist_ok=True)
-    for page, labels in CFG[miss].items():
+    for page, all_labels in CFG[miss].items():
+        # etykiety z 'ov' są tylko na nakładce (współrzędne lokalne nakładki)
+        labels = [l for l in all_labels if 'ov' not in l]
+        ov_labels = [l for l in all_labels if 'ov' in l]
         img = np.array(Image.open(os.path.join(src, page + '.dds')).convert('RGBA'))
         rgb = np.ascontiguousarray(img[..., :3])
         ins = prepare(rgb, labels)
@@ -391,7 +450,9 @@ def run(miss, src, dst):
             r = np.array(Image.open(os.path.join(src, name + '.dds')).convert('RGBA'))
             ox, oy = x1 * 4, y1 * 4
             hh, ww = r.shape[:2]
-            if not ins[oy:oy + hh, ox:ox + ww].any() and not any(l['_alpha'][oy:oy + hh, ox:ox + ww].max() > 0 for l in labels):
+            mine = [l for l in ov_labels if l['ov'] == name]
+            if (not mine and not ins[oy:oy + hh, ox:ox + ww].any()
+                    and not any(l['_alpha'][oy:oy + hh, ox:ox + ww].max() > 0 for l in labels)):
                 continue  # nakładka bez napisów — bez zmian
             own = r.copy()
             own[..., :3] = edit(np.ascontiguousarray(r[..., :3]), labels, ins, (ox, oy), grow=11)
@@ -403,6 +464,11 @@ def run(miss, src, dst):
             same = cv2.GaussianBlur(same, (0, 0), 1.0)[..., None]
             o = own.astype(np.float32)
             o[..., :3] = own[..., :3] * (1 - same) + pe[..., :3] * same
+            if mine:  # napisy występujące tylko na tej nakładce
+                o = np.clip(o, 0, 255).astype(np.uint8)
+                orgb = np.ascontiguousarray(o[..., :3])
+                oins = prepare(orgb, mine)
+                o[..., :3] = edit(orgb, mine, oins, (0, 0))
             Image.fromarray(np.clip(o, 0, 255).astype(np.uint8)).save(os.path.join(dst, name + '.png'))
             print('  nakładka', name)
         print('OK', page)

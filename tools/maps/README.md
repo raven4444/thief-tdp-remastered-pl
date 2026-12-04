@@ -76,6 +76,10 @@ Etykieta to `dict` w `CFG[misja][strona]`. Współrzędne są w pikselach strony
   bo zmiana maski potrafi go rozsypać. Dlatego w misjach 2–3 wszystko jest
   ustawione ręcznie.
 - `bold`: pogrubienie jako ułamek rozmiaru czcionki, domyślnie 0.02.
+- `ov='PnnnRxxx'`: napis występuje tylko na tej nakładce, nie na stronie
+  (np. „WHERE AM I?” w misji 4). `box` i `at` podajesz wtedy we
+  współrzędnych lokalnych nakładki. Takie napisy wyłapiesz, porównując
+  ciemne piksele nakładki z odpowiadającym jej miejscem na stronie.
 
 Jak działa:
 1. Maska starego tuszu:
