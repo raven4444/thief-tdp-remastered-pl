@@ -327,6 +327,44 @@ CFG = {
             L(box=(1290, 1240, 1875, 1390), pl=['2. PIĘTRO'], at=[(1582, 1312)], angle=0, cap=68),
         ],
     },
+    '17': {  # Pieśń jaskiń — marker
+        'PAGE001': [
+            L(box=(870, 100, 1272, 155), pl=['STRZEŻCIE SIĘ, BRACIA'], excl=[(870, 155, 1000, 200)],
+              at=[(1050, 132)], angle=-2, cap=34),
+            L(box=(895, 300, 1172, 380), pl=['1 CZŁOWIEK ZGINĄŁ'], at=[(1030, 342)], angle=-2, cap=32),
+            L(box=(1724, 56, 2033, 205), pl=['BEZDENNA', 'JASKINIA', 'PŁYŃ'],
+              at=[(1810, 95), (1840, 140), (1930, 185)], angle=-8, cap=32),
+            L(box=(88, 503, 726, 780), pl=['BRACIA STRAŻNICY -', 'KTO PRZECIW NAM POWSTANIE,', 'POCZUJE UKŁUCIE',
+              'KOLCÓW IGNORANCJI'], at=[(340, 540), (400, 605), (400, 660), (405, 715)], angle=-2, cap=32),
+            L(box=(794, 605, 1164, 865), pl=['TRUDZILIŚMY SIĘ', '3 TYGODNIE, ŻEBY', 'ZBUDOWAĆ SANKTUARIUM'],
+              at=[(960, 672), (980, 735), (1000, 797)], angle=-15, cap=34),
+            L(box=(1828, 786, 2106, 925), pl=['ZGINĘŁO', '4 LUDZI!'], at=[(1950, 822), (1960, 885)], angle=-8, cap=38),
+            L(box=(563, 1083, 957, 1273), pl=['NIESTETY, STRACILIŚMY', 'JESZCZE JEDNEGO', 'W DRODZE POWROTNEJ'],
+              excl=[(890, 1180, 1000, 1240)], at=[(745, 1128), (740, 1176), (730, 1226)], angle=-12, cap=26),
+            L(box=(1406, 1240, 1800, 1325), pl=['NIEZNANE'], excl=[(1650, 1270, 1800, 1325)],
+              at=[(1540, 1280)], angle=-2, cap=44),
+        ],
+        'PAGE002': [
+            L(box=(60, 65, 530, 240), pl=['PIWNICA'], at=[(290, 160)], angle=-5, cap=70),
+            L(box=(1040, 562, 1228, 665), pl=['ŁAŹNIA'], at=[(1134, 616)], angle=0, cap=56),
+            L(box=(490, 887, 698, 976), pl=['WINIARNIA'], at=[(594, 932)], angle=0, cap=44),
+            L(box=(1318, 1036, 1531, 1137), pl=['SPIŻARNIA'], at=[(1424, 1090)], angle=0, cap=44),
+        ],
+        'PAGE003': [
+            L(box=(443, 67, 714, 273), pl=['BIURO', 'SPRZEDAŻY', 'BILETÓW'],
+              at=[(560, 120), (585, 180), (600, 240)], angle=-12, cap=40),
+            L(box=(1253, 125, 1693, 327), pl=['POSTERUNEK', 'STRAŻY'], excl=[(1250, 200, 1330, 290)],
+              at=[(1530, 190), (1550, 265)], angle=-10, cap=48),
+            L(box=(90, 1170, 655, 1325), pl=['PARTER'], at=[(400, 1250)], angle=-2, cap=70),
+        ],
+        'PAGE004': [
+            L(box=(85, 1150, 727, 1320), pl=['1. PIĘTRO'], at=[(440, 1235)], angle=-2, cap=70),
+        ],
+        'PAGE005': [
+            L(box=(106, 100, 553, 338), pl=['2. PIĘTRO'], at=[(320, 220)], angle=-14, cap=70),
+            L(box=(1464, 65, 1863, 204), pl=['BIBLIOTEKA'], at=[(1650, 140)], angle=-4, cap=64),
+        ],
+    },
 }
 
 # Strony identyczne z wcześniejszymi misjami (porównane piksel w piksel):
