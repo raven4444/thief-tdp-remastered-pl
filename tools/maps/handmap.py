@@ -179,6 +179,8 @@ CFG = {
             L(box=(1228, 828, 1412, 1062), pl=['KOSZARY'], font='serif', at=[(1319, 942)], angle=55, cap=30),
             L(box=(1005, 1050, 1195, 1145), pl=['BRAMA', 'WEJŚCIOWA'], font='serif', at=[(1100, 1075), (1100, 1117)], angle=0, cap=30),
             L(box=(1665, 942, 1870, 992), pl=['ULICE'], font='serif', at=[(1767, 967)], angle=0, cap=32),
+            # tylko na nakładce P001R012 (pozycja HD 1104,56), współrzędne lokalne
+            L(ov='P001R012', box=(170, 50, 680, 140), pl=['PODPIWNICZENIE?'], at=[(425, 98)], angle=0, cap=40),
             L(box=(440, 1278, 645, 1326), pl=['ULICE'], font='serif', at=[(543, 1302)], angle=0, cap=32),
         ],
         'PAGE002': [
