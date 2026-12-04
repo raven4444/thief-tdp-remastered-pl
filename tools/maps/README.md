@@ -29,6 +29,12 @@ do `modfiles/intrface/missN/english/` i są pakowane do `mods/thief_pl_mod.kpf`.
 | drukowane kapitaliki z jasną poświatą | 1 | `glowmap.py` | MarcellusSC-Regular (z `base.kpf`) |
 | odręczny marker, bez poświaty, czasem czerwone podkreślenia | 2, 3 | `handmap.py` | `hook/hookfiles/fonts/j.d.ttf` (nasza wersja z polskimi znakami) |
 
+| druk szeryfowy (nazwy ulic, plany pięter) | 7, 10 | `handmap.py` z `font='serif'` | EB Garamond Bold (z `base.kpf`) |
+
+Misja 8 nie ma mapy. Mapa misji 9 ma same rysunki, bez tekstu. Antologia nie
+ma map dla misji 9 i 10, więc teksty bierz z `loc_polish.txt` (np.
+`[strings/titles]`, cele misji, książki).
+
 Przy nowej misji najpierw obejrzyj strony i sprawdź, który styl pasuje.
 
 ## Kolejność pracy
@@ -76,6 +82,10 @@ Etykieta to `dict` w `CFG[misja][strona]`. Współrzędne są w pikselach strony
   bo zmiana maski potrafi go rozsypać. Dlatego w misjach 2–3 wszystko jest
   ustawione ręcznie.
 - `bold`: pogrubienie jako ułamek rozmiaru czcionki, domyślnie 0.02.
+- `font='serif'`: EB Garamond Bold zamiast markera. Domyślny `thr` wynosi
+  wtedy 100 (czarny druk). Na jaskrawym tle, jak w misji 7, daj 130, żeby nie
+  łapać kropek dróg.
+- `shear`: fałszywa kursywa (np. 0.22 dla „mapa sporządzona przez RS”).
 - `ov='PnnnRxxx'`: napis występuje tylko na tej nakładce, nie na stronie
   (np. „WHERE AM I?” w misji 4). `box` i `at` podajesz wtedy we
   współrzędnych lokalnych nakładki. Takie napisy wyłapiesz, porównując

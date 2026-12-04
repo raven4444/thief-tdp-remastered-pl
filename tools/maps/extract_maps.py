@@ -3,7 +3,7 @@
 Użycie: python extract_maps.py <folder_gry> <misja> <katalog_docelowy>
   np.   python extract_maps.py "C:/Program Files (x86)/Steam/steamapps/common/Thief The Dark Project Remastered" 4 work/m4
 
-Wynik: PAGEnnn.dds, PnnnRxxx.dds, PnnnRA.BIN, MarcellusSC-Regular.ttf
+Wynik: PAGEnnn.dds, PnnnRxxx.dds, PnnnRA.BIN, MarcellusSC-Regular.ttf, EBGaramond-Bold.ttf
 oraz podglądy v_PAGEnnn.png (połowa rozdzielczości).
 """
 import os
@@ -24,8 +24,9 @@ def main(game, miss, dst):
             with open(os.path.join(dst, os.path.basename(n)), 'wb') as f:
                 f.write(z.read(n))
     with zipfile.ZipFile(os.path.join(game, 'base.kpf')) as z:
-        with open(os.path.join(dst, 'MarcellusSC-Regular.ttf'), 'wb') as f:
-            f.write(z.read('fonts/MarcellusSC-Regular.ttf'))
+        for fn in ('MarcellusSC-Regular.ttf', 'EBGaramond-Bold.ttf'):
+            with open(os.path.join(dst, fn), 'wb') as f:
+                f.write(z.read('fonts/' + fn))
     for n in sorted(os.listdir(dst)):
         if n.upper().startswith('PAGE') and n.lower().endswith('.dds'):
             im = Image.open(os.path.join(dst, n)).convert('RGB')

@@ -150,6 +150,67 @@ CFG = {
             L(box=(1522, 1263, 1990, 1302), pl=['PARTER'], at=[(1780, 1282)], angle=0, cap=30),
         ],
     },
+    '7': {  # Nawiedzona Katedra — nazwy ulic drukiem (EB Garamond), „WALL” markerem
+        'PAGE001': [
+            L(box=(147, 63, 387, 202), pl=['MUR'], excl=[(320, 150, 400, 210)], at=[(245, 125)], angle=0, cap=62),
+            L(box=(235, 545, 470, 790), pl=['UL. DE PERRINA'], font='serif', thr=130,
+              excl=[(225, 545, 300, 690)], incl=[(380, 540, 468, 605)],
+              at=[(340, 672)], angle=-48, cap=24),
+            L(box=(1200, 480, 1415, 695), pl=['UL. TARGOWA'], font='serif', thr=130,
+              excl=[(1305, 450, 1385, 535), (1190, 640, 1300, 700)], at=[(1300, 588)], angle=45, cap=27),
+            L(box=(1640, 728, 1915, 772), pl=['UL. STARODALA'], font='serif', thr=130,
+              at=[(1772, 754)], angle=0, cap=28),
+            L(box=(712, 910, 796, 1158), pl=['UL. RUBINA'], font='serif', thr=130,
+              at=[(754, 1035)], angle=90, cap=28),
+            L(box=(1205, 1120, 1670, 1176), pl=['UL. KATEDRALNA'], font='serif', thr=130,
+              at=[(1437, 1150)], angle=0, cap=32),
+        ],
+    },
+    '10': {  # W przebraniu — druk (EB Garamond), dopiski markerem
+        'PAGE001': [
+            L(box=(140, 170, 550, 425), pl=['GÓRNY', 'POZIOM'], font='serif', at=[(330, 221), (330, 320)], angle=0, cap=70,
+              excl=[(140, 370, 550, 425)]),
+            L(box=(140, 372, 550, 425), pl=['mapa sporządzona przez RS'], font='serif', shear=0.22,
+              at=[(330, 397)], angle=0, cap=21, scale=1.0),
+            L(box=(990, 245, 1185, 335), pl=['GŁÓWNA', 'KAPLICA'], font='serif', at=[(1086, 271), (1086, 310)], angle=0, cap=30),
+            L(box=(800, 318, 948, 512), pl=['BIBLIOTEKA'], font='serif', at=[(866, 420)], angle=-54, cap=22),
+            L(box=(1228, 308, 1412, 528), pl=['RELIKWIARZ'], font='serif', at=[(1321, 418)], angle=-56, cap=24),
+            L(box=(788, 828, 952, 1062), pl=['KOSZARY'], font='serif', at=[(871, 942)], angle=-58, cap=30),
+            L(box=(1228, 828, 1412, 1062), pl=['KOSZARY'], font='serif', at=[(1319, 942)], angle=55, cap=30),
+            L(box=(1005, 1050, 1195, 1145), pl=['BRAMA', 'WEJŚCIOWA'], font='serif', at=[(1100, 1075), (1100, 1117)], angle=0, cap=30),
+            L(box=(1665, 942, 1870, 992), pl=['ULICE'], font='serif', at=[(1767, 967)], angle=0, cap=32),
+            L(box=(440, 1278, 645, 1326), pl=['ULICE'], font='serif', at=[(543, 1302)], angle=0, cap=32),
+        ],
+        'PAGE002': [
+            L(box=(130, 170, 550, 425), pl=['DOLNY', 'POZIOM'], font='serif', at=[(330, 221), (330, 320)], angle=0, cap=70,
+              excl=[(130, 370, 550, 425)]),
+            L(box=(130, 372, 550, 425), pl=['mapa sporządzona przez RS'], font='serif', shear=0.22,
+              at=[(330, 397)], angle=0, cap=21, scale=1.0),
+            L(box=(792, 465, 948, 520), pl=['NOWICJAT'], font='serif', at=[(870, 491)], angle=0, cap=18),
+            L(box=(1236, 465, 1400, 520), pl=['NOWICJAT'], font='serif', at=[(1319, 491)], angle=0, cap=18),
+            L(box=(995, 452, 1192, 530), pl=['SALA', 'ĆWICZEŃ'], font='serif', at=[(1091, 474), (1091, 511)], angle=0, cap=25),
+            L(box=(648, 560, 828, 832), pl=['CMENTARZ'], font='serif', at=[(736, 694)], angle=-60, cap=30),
+            L(box=(866, 640, 976, 905), pl=['KOMNATY', 'KAPŁANÓW'], font='serif', at=[(908, 770), (950, 770)], angle=-90, cap=28),
+            L(box=(1240, 640, 1328, 912), pl=['KOMNATY', 'KAPŁANÓW'], font='serif', at=[(1263, 770), (1306, 770)], angle=-90, cap=28),
+            L(box=(1398, 598, 1532, 802), pl=['OGRÓD'], font='serif', at=[(1464, 697)], angle=-60, cap=30),
+            L(box=(875, 1013, 1037, 1062), pl=['MAGAZYN'], font='serif', at=[(958, 1036)], angle=0, cap=22),
+            L(box=(1118, 998, 1262, 1072), pl=['JADALNIA'], font='serif', at=[(1188, 1036)], angle=0, cap=22),
+            L(box=(530, 1060, 785, 1205), pl=['ARCYKAPŁAN?'], thr=100, at=[(655, 1130)], angle=-12, cap=38),
+        ],
+        'PAGE003': [
+            L(box=(115, 150, 740, 310), pl=['PIWNICA'], font='serif', at=[(424, 199)], angle=0, cap=70,
+              excl=[(115, 255, 740, 310)]),
+            L(box=(115, 255, 740, 310), pl=['mapa sporządzona przez RS'], font='serif', shear=0.22,
+              at=[(415, 276)], angle=0, cap=21, scale=1.0),
+            L(box=(990, 465, 1205, 527), pl=['KUCHNIA'], font='serif', at=[(1097, 494)], angle=0, cap=28),
+            L(box=(793, 526, 957, 560), pl=['SPIŻARNIA'], font='serif', at=[(872, 543)], angle=0, cap=16),
+            L(box=(1238, 526, 1402, 560), pl=['SPIŻARNIA'], font='serif', at=[(1320, 543)], angle=0, cap=16),
+            L(box=(955, 705, 1240, 750), pl=['INKWIZYTOR'], font='serif', at=[(1097, 727)], angle=0, cap=30),
+        ],
+        'PAGE004': [
+            L(box=(830, 330, 1380, 712), pl=['TAJEMNICZE', 'MIEJSCE'], thr=100, at=[(1093, 470), (1104, 575)], angle=-14, cap=66),
+        ],
+    },
 }
 
 
@@ -174,7 +235,7 @@ def is_red(rgb):
 def old_mask(rgb, dk, lbl):
     H, W = dk.shape
     x1, y1, x2, y2 = lbl['box']
-    thr = lbl.get('thr', 60)
+    thr = lbl.get('thr', 100 if lbl.get('font') == 'serif' else 60)  # druk jest czarny
     m = ((dk > thr) & ~is_red(rgb)).astype(np.uint8)
     # ściany/strzałki: składowe (po erozji, która rozcina cienkie mostki
     # między literą a ścianą) wystające poza ramkę
@@ -266,12 +327,21 @@ def lines_of(mask, ang, cx, cy, n):
 
 
 _fc = {}
+# czcionki: 'jd' — odręczny marker (domyślna), 'serif' — EB Garamond Bold z base.kpf
+# (extract_maps.py kładzie ją w katalogu źródłowym; ścieżka ustawiana w run())
+FONTS = {'jd': FONT, 'serif': None}
+_cur = ['jd']
+
+
+def use_font(name):
+    _cur[0] = name
 
 
 def font(size):
-    if size not in _fc:
-        _fc[size] = ImageFont.truetype(FONT, size)
-    return _fc[size]
+    key = (_cur[0], size)
+    if key not in _fc:
+        _fc[key] = ImageFont.truetype(FONTS[_cur[0]], size)
+    return _fc[key]
 
 
 def cap_ratio():
@@ -281,6 +351,7 @@ def cap_ratio():
 
 
 def layout(lbl, mask):
+    use_font(lbl.get('font', 'jd'))
     if 'at' in lbl:  # ręczny układ: środki linii (HD), kąt, wysokość liter
         ang = lbl['angle']
         cx = float(np.mean([p[0] for p in lbl['at']])); cy = float(np.mean([p[1] for p in lbl['at']]))
@@ -322,6 +393,7 @@ def layout(lbl, mask):
 
 
 def render_alpha(lbl, shape):
+    use_font(lbl.get('font', 'jd'))
     ang, cx, cy, pos, sizes = lbl['_lay']
     H, W = shape
     canvas = Image.new('L', (W, H), 0)
@@ -337,9 +409,13 @@ def render_alpha(lbl, shape):
         else:
             d.text((cx + x, cy + base), t, font=f, fill=255, anchor='ms')
     a = np.array(canvas, np.float32) / 255
+    if lbl.get('shear'):  # fałszywa kursywa: pochylenie wokół (cx, cy)
+        sh = float(lbl['shear'])
+        S = np.float32([[1, -sh, sh * cy], [0, 1, 0]])
+        a = cv2.warpAffine(a, S, (W, H), flags=cv2.INTER_LINEAR)
     M = cv2.getRotationMatrix2D((float(cx), float(cy)), -ang, 1.0)
     a = cv2.warpAffine(a, M, (W, H), flags=cv2.INTER_LINEAR)
-    r = int(round(sizes[0] * lbl.get('bold', 0.02)))
+    r = int(round(sizes[0] * lbl.get('bold', 0.02 if lbl.get('font', 'jd') == 'jd' else 0)))
     if r > 0:
         a = cv2.dilate(a, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * r + 1, 2 * r + 1)))
     return cv2.GaussianBlur(a, (0, 0), 0.6)
@@ -376,13 +452,16 @@ def make_grain(rgb, ins):
     lo = cv2.GaussianBlur(lum(f), (0, 0), 10)
     H, W = bad.shape
     best = None
-    for y in range(40, H - T - 40, 32):
-        for x in range(40, W - T - 40, 32):
-            if bad[y:y + T, x:x + T].mean() > 0.002:
-                continue
-            sc = lo[y:y + T, x:x + T].std()
-            if best is None or sc < best[0]:
-                best = (sc, x, y)
+    for lim in (0.002, 0.02, 0.1, 1.0):  # mocno zadrukowane strony: luzuj warunek
+        for y in range(40, H - T - 40, 32):
+            for x in range(40, W - T - 40, 32):
+                if bad[y:y + T, x:x + T].mean() > lim:
+                    continue
+                sc = lo[y:y + T, x:x + T].std()
+                if best is None or sc < best[0]:
+                    best = (sc, x, y)
+        if best is not None:
+            break
     _, x, y = best
     hp = f - cv2.GaussianBlur(f, (0, 0), 4)
     _grain['tile'] = np.clip(hp[y:y + T, x:x + T], -10, 10)
@@ -425,6 +504,7 @@ def edit(rgb, labels, ins_page, off=(0, 0), grow=0):
 
 
 def run(miss, src, dst):
+    FONTS['serif'] = os.path.join(src, 'EBGaramond-Bold.ttf')
     os.makedirs(dst, exist_ok=True)
     for page, all_labels in CFG[miss].items():
         # etykiety z 'ov' są tylko na nakładce (współrzędne lokalne nakładki)
@@ -443,7 +523,11 @@ def run(miss, src, dst):
         Image.fromarray(dbg).resize((rgb.shape[1] // 2, rgb.shape[0] // 2)).save(os.path.join(dst, 'dbg_' + page + '.png'))
         Image.fromarray(po[..., :3]).resize((rgb.shape[1] // 2, rgb.shape[0] // 2)).save(os.path.join(dst, 'prev_' + page + '.png'))
         num = page[-3:]
-        rects = open(os.path.join(src, f'P{num}RA.BIN'), 'rb').read()
+        ra = os.path.join(src, f'P{num}RA.BIN')
+        if not os.path.exists(ra):  # strona bez nakładek pomieszczeń
+            print('OK', page, '(bez nakładek)')
+            continue
+        rects = open(ra, 'rb').read()
         for i in range(len(rects) // 8):
             x1, y1, x2, y2 = struct.unpack_from('<4H', rects, i * 8)
             name = f'P{num}R{i:03d}'
