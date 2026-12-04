@@ -1,0 +1,5 @@
+dist/
+hook/out/
+*.kpf
+*.zip
+__pycache__/

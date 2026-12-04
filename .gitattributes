@@ -1,0 +1,9 @@
+# Pliki gry i tłumaczenia — bajty bez zmian (CRLF w loc_*.txt)
+hook/hookfiles/** -text
+modfiles/** -text
+*.kpf binary
+
+# Skrypty uruchamiane w CI (Linux)
+*.sh text eol=lf
+*.py text eol=lf
+*.yml text eol=lf

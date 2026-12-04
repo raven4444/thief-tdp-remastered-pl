@@ -1,0 +1,122 @@
+# Spolszczenie Thief: The Dark Project Remastered
+
+Polska wersja językowa do **Thief: The Dark Project Remastered** (Nightdive Studios).
+
+Spolszczenie bazuje na tłumaczeniu z polskiego wydania **Thief Antologia** oraz licznych
+poprawkach stworzonych przez społeczność zrzeszoną na forum
+[thief-forum.pl](https://thief-forum.pl).
+
+Treści dodane w remasterze, których nie było w oryginalnym tłumaczeniu, zostały
+przetłumaczone na nowo.
+
+## Instalacja
+
+1. **[Pobierz najnowszą wersję](https://github.com/raven4444/thief-tdp-remastered-pl/releases/latest/download/thief-tdp-remastered-pl.zip)**
+2. Rozpakuj zawartość zipa do folderu gry — tam, gdzie leży `Thief1Remastered.exe`.
+   Domyślnie w Steam:
+   `C:\Program Files (x86)\Steam\steamapps\common\Thief The Dark Project Remastered`
+
+   Po rozpakowaniu folder gry powinien zawierać:
+   ```
+   Thief1Remastered.exe
+   D3DCOMPILER_47.dll
+   lang\thief_pl.kpf
+   mods\thief_pl_mod.kpf     (jeśli jest w paczce)
+   ```
+3. Uruchom grę — powinna od razu wystartować po polsku. Jeśli nie, wybierz
+   **Polski** w *Options → Game → Language*.
+4. Jeśli paczka zawiera `mods\thief_pl_mod.kpf`, włącz go w menu **Mody**.
+
+### Odinstalowanie
+
+Usuń z folderu gry `D3DCOMPILER_47.dll`, folder `lang\` oraz `mods\thief_pl_mod.kpf`.
+
+Spolszczenie nie modyfikuje żadnych plików gry, więc aktualizacje i weryfikacja
+plików w Steam go nie usuwają.
+
+## Czego spolszczenie jeszcze nie zawiera
+
+Obecnie po angielsku pozostają:
+
+- kampania **The Tarnished Mirror**,
+- tekstury z napisami,
+- mapy,
+- napisy do filmów.
+
+Kolejne elementy będą sukcesywnie dodawane.
+
+## Rozwijanie
+
+### Dlaczego proxy DLL
+
+Menedżer modów w remasterze ładuje mody tylko do silnika Dark (`.mis`, `.dml`,
+tekstury, dźwięki…). Pliki interfejsu i tłumaczeń (`localization/loc_*.txt`,
+czcionki) silnik Kex czyta wyłącznie z archiwów wbudowanych (`base.kpf` i pozostałe),
+i to przy starcie gry — mod nie jest w stanie dodać nowego języka.
+
+Dlatego w `hook/` jest proxy `D3DCOMPILER_47.dll`, które przy starcie gry montuje
+archiwa `lang\*.kpf` razem z archiwami wbudowanymi. Język z naszego archiwum jest
+wtedy widoczny tak samo jak wbudowane.
+
+### Struktura repo
+
+```
+hook/
+  src/            kod proxy DLL (C, MinGW)
+  hookfiles/      pliki dla silnika Kex → pakowane do lang/thief_pl.kpf
+    localization/loc_polish.txt   tłumaczenie (UTF-8, końce linii CRLF)
+    fonts/                        czcionki z polskimi znakami
+modfiles/         pliki dla silnika Dark → pakowane do mods/thief_pl_mod.kpf
+tools/pack_kpf.py pakowanie katalogu do .kpf
+build.sh          buduje całą paczkę
+```
+
+- **`hook/hookfiles/`** — wszystko, co czyta silnik Kex z `base.kpf`: tłumaczenia
+  interfejsu, napisów, książek i celów misji (`localization/`), czcionki (`fonts/`).
+  Ścieżki muszą odpowiadać ścieżkom w `base.kpf`.
+- **`modfiles/`** — zwykły mod silnika Dark: tekstury, obiekty, dźwięki, pliki
+  `.dml` itp. Wrzucaj je **zachowując ścieżki** takie jak w grze
+  (np. `obj/txt16/...`, `intrface/...`, `snd/...`). Jeśli nie ma tu `modinfo.json`,
+  zostanie dodany domyślny. Pusty katalog = paczka bez moda.
+
+### Budowanie
+
+Wymagany MinGW-w64 x86_64 i Python 3.
+
+```
+sh build.sh                                # Windows, MSYS2 ucrt64
+CC=x86_64-w64-mingw32-gcc sh build.sh      # Linux
+```
+
+Wynik: `dist/package/` (zawartość do skopiowania do folderu gry)
+oraz `dist/thief-tdp-remastered-pl.zip`.
+
+Archiwa `.kpf` są pakowane jak oficjalne: bez kompresji, bez wpisów katalogów.
+
+### Wydanie
+
+Workflow `.github/workflows/release.yml` po opublikowaniu release'u na GitHubie
+buduje paczkę i dołącza do niego `thief-tdp-remastered-pl.zip`. Link
+„Pobierz najnowszą wersję” zawsze wskazuje zip z najnowszego release'u.
+
+### Diagnostyka hooka
+
+Hook zapisuje log w `<folder gry>\lang\langhook.log`. Poprawne uruchomienie:
+
+```
+Znaleziono: wywolanie RVA 0x..., obiekt RVA 0x..., slot vtable +0x28
+Podmieniono vtable ...
+AddArchive("base.kpf", 0x0) -> ...
+AddArchive("t1vault.kpf", 0x10) -> ...
+Montuje lang\thief_pl.kpf (flags 0x10) -> ...
+```
+
+Jeśli po aktualizacji gry hook nie znajdzie potrzebnego kodu, zapisze błąd w logu
+i nic nie zmieni — gra uruchomi się normalnie, tylko bez polskiego języka.
+
+**Jak działa:** proxy przekazuje wszystkie 29 funkcji do systemowego
+`D3DCOMPILER_47.dll`. W pamięci exe szuka sekwencji
+`lea rdx, "t1vault.kpf"; lea rcx, g_pakFile; call [rax+0x28]` — stąd ma adres
+obiektu systemu plików i slot metody `AddArchive(this, name, flags)` w vtable.
+Podmienia ten wpis w vtable (kod exe zostaje nietknięty) i po zamontowaniu
+`t1vault.kpf` montuje każdy `lang\*.kpf` z tymi samymi flagami.
