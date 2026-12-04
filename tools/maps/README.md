@@ -33,7 +33,7 @@ do `modfiles/intrface/missN/english/` i są pakowane do `mods/thief_pl_mod.kpf`.
 | gruby krój z rozszerzanymi końcami kresek (Katedra) | 11 | `handmap.py` z `font='flare'`, `xscale=1.3` | Britannic Bold (Windows); brakujące Ś/Ć/Ń/Ź/Ż/Ą/Ę składane z akcentów, Ł niedostępne |
 
 Misja 12 ma tę samą mapę co 6, a strony 1–3 i `Page000` misji 13 to strony misji 10. Ustawienia są skopiowane w `CFG`, na końcu definicji.
-Misja 8 nie ma mapy. Mapa misji 9 ma same rysunki, bez tekstu. Antologia nie
+Misja 8 nie ma mapy. Mapy misji 9 i 14 mają same rysunki, bez czytelnego tekstu. Antologia nie
 ma map dla misji 9 i 10, więc teksty bierz z `loc_polish.txt` (np.
 `[strings/titles]`, cele misji, książki).
 
