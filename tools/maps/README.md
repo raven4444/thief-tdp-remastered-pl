@@ -30,7 +30,9 @@ do `modfiles/intrface/missN/english/` i są pakowane do `mods/thief_pl_mod.kpf`.
 | odręczny marker, bez poświaty, czasem czerwone podkreślenia | 2, 3 | `handmap.py` | `hook/hookfiles/fonts/j.d.ttf` (nasza wersja z polskimi znakami) |
 
 | druk szeryfowy (nazwy ulic, plany pięter) | 7, 10 | `handmap.py` z `font='serif'` | EB Garamond Bold (z `base.kpf`) |
+| gruby krój z rozszerzanymi końcami kresek (Katedra) | 11 | `handmap.py` z `font='flare'`, `xscale=1.3` | Britannic Bold (Windows); brakujące Ś/Ć/Ń/Ź/Ż/Ą/Ę składane z akcentów, Ł niedostępne |
 
+Misja 12 ma tę samą mapę co 6, a strony 1–3 i `Page000` misji 13 to strony misji 10. Ustawienia są skopiowane w `CFG`, na końcu definicji.
 Misja 8 nie ma mapy. Mapa misji 9 ma same rysunki, bez tekstu. Antologia nie
 ma map dla misji 9 i 10, więc teksty bierz z `loc_polish.txt` (np.
 `[strings/titles]`, cele misji, książki).
@@ -43,6 +45,7 @@ Przy nowej misji najpierw obejrzyj strony i sprawdź, który styl pasuje.
 G="C:/Program Files (x86)/Steam/steamapps/common/Thief The Dark Project Remastered"
 python tools/maps/extract_maps.py "$G" 4 work/m4          # DDS + podglądy v_PAGE*.png
 python tools/maps/inspect_page.py work/m4/PAGE001.dds work/m4/grid1.png   # siatka + ramki
+python tools/maps/scan_overlays.py work/m4                # napisy tylko na nakładkach
 #   -> dopisz etykiety misji do CFG w handmap.py / glowmap.py
 python tools/maps/handmap.py 4 work/m4 work/o4            # PNG + dbg_/prev_ podglądy
 python tools/maps/encode_maps.py work/o4 4 path/to/texconv.exe
@@ -85,6 +88,8 @@ Etykieta to `dict` w `CFG[misja][strona]`. Współrzędne są w pikselach strony
 - `font='serif'`: EB Garamond Bold zamiast markera. Domyślny `thr` wynosi
   wtedy 100 (czarny druk). Na jaskrawym tle, jak w misji 7, daj 130, żeby nie
   łapać kropek dróg.
+- `align='right'`: `x` w `at` oznacza koniec linii.
+- `xscale`: rozciągnięcie w poziomie (np. 1.3 dla wąskiego Britannic).
 - `shear`: fałszywa kursywa (np. 0.22 dla „mapa sporządzona przez RS”).
 - `ov='PnnnRxxx'`: napis występuje tylko na tej nakładce, nie na stronie
   (np. „WHERE AM I?” w misji 4). `box` i `at` podajesz wtedy we

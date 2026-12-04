@@ -213,7 +213,52 @@ CFG = {
             L(box=(830, 330, 1380, 712), pl=['TAJEMNICZE', 'MIEJSCE'], thr=100, at=[(1093, 470), (1104, 575)], angle=-14, cap=66),
         ],
     },
+    '11': {  # Powrót do Katedry — Britannic Bold rozciągnięty (font='flare')
+        'PAGE001': [
+            # tylko na nakładce P001R000, współrzędne lokalne
+            L(ov='P001R000', box=(60, 70, 420, 140), pl=['PIWNICA'], font='flare', xscale=1.3,
+              at=[(237, 106)], angle=0, cap=36, scale=1.0),
+        ],
+        'PAGE002': [
+            L(box=(1340, 160, 1675, 215), pl=['CMENTARZ'], font='flare', xscale=1.3, scale=1.0,
+              at=[(1346, 188)], angle=0, cap=34, align='left'),
+            L(box=(375, 350, 815, 405), pl=['ŚW. TENNOR'], font='flare', xscale=1.3, scale=1.0,
+              at=[(800, 382)], angle=0, cap=34, align='right'),
+            L(box=(1522, 347, 1812, 400), pl=['ŚW. VALE'], font='flare', xscale=1.3, scale=1.0,
+              at=[(1528, 376)], angle=0, cap=34, align='left'),
+            L(box=(1665, 434, 2125, 487), pl=['BRAMA', 'KLASZTORU'], font='flare', xscale=1.3, scale=1.0,
+              at=[(1671, 448), (1671, 492)], angle=0, cap=30, align='left'),
+            L(box=(195, 624, 591, 679), pl=['ŚW. YORA'], font='flare', xscale=1.3, scale=1.0,
+              at=[(560, 653)], angle=0, cap=34, align='right'),
+            L(box=(1516, 604, 1860, 665), pl=['ŚW. JENEL'], font='flare', xscale=1.3, scale=1.0,
+              at=[(1522, 637)], angle=0, cap=34, align='left'),
+            L(box=(378, 901, 651, 954), pl=['OGRÓD'], font='flare', xscale=1.3, scale=1.0,
+              at=[(384, 929)], angle=0, cap=34, align='left'),
+        ],
+    },
+    '13': {  # Niespodziewani sojusznicy — strony 1-3 i Page000 jak w misji 10 (dopisane niżej)
+        'PAGE004': [
+            L(box=(770, 1130, 1130, 1325), pl=['OKNO', 'OBLĘŻONYCH'], excl=[(700, 1115, 772, 1200)],
+              at=[(855, 1195), (990, 1262)], angle=-18, cap=54),
+        ],
+        'PAGE006': [
+            L(box=(1365, 345, 1545, 452), pl=['PRZYSTAŃ'], at=[(1392, 412)], angle=-17, cap=40, align='left'),
+            L(box=(1070, 735, 1312, 885), pl=['W DÓŁ'], at=[(1180, 812)], angle=-15, cap=50),
+            L(box=(1895, 760, 2112, 905), pl=['DO', 'RZEKI'], at=[(1945, 795), (2010, 858)], angle=-10, cap=48),
+            L(box=(1425, 1225, 1778, 1372), pl=['W GÓRĘ'], excl=[(1528, 1218, 1578, 1264)],
+              at=[(1600, 1300)], angle=-12, cap=52),
+        ],
+    },
 }
+
+# Strony identyczne z wcześniejszymi misjami (porównane piksel w piksel):
+# misja 12 = mapa misji 6 (inna tylko pusta dolna część legendy),
+# misja 13: PAGE001-003 = misja 10, Page000 = PAGE004 misji 10.
+import copy  # noqa: E402
+CFG['12'] = {'PAGE001': copy.deepcopy(CFG['6']['PAGE001'])}
+for _p in ('PAGE001', 'PAGE002', 'PAGE003'):
+    CFG['13'][_p] = copy.deepcopy(CFG['10'][_p])
+CFG['13']['Page000'] = copy.deepcopy(CFG['10']['PAGE004'])
 
 
 def lum(f):
@@ -331,8 +376,61 @@ def lines_of(mask, ang, cx, cy, n):
 _fc = {}
 # czcionki: 'jd' — odręczny marker (domyślna), 'serif' — EB Garamond Bold z base.kpf
 # (extract_maps.py kładzie ją w katalogu źródłowym; ścieżka ustawiana w run())
-FONTS = {'jd': FONT, 'serif': None}
+# 'flare' — Britannic Bold z Windows (napisy jak w misji 11); brak polskich znaków,
+# więc Ś/Ć/Ń/Ź/Ż/Ą/Ę składane są z litery i akcentu (draw_text)
+FONTS = {'jd': FONT, 'serif': None, 'flare': 'C:/Windows/Fonts/BRITANIC.TTF'}
 _cur = ['jd']
+_cmaps = {}
+DECOMP = {'Ś': ('S', '´'), 'Ć': ('C', '´'), 'Ń': ('N', '´'), 'Ź': ('Z', '´'), 'Ó': ('O', '´'),
+          'Ż': ('Z', '˙'), 'Ą': ('A', '˛'), 'Ę': ('E', '˛')}
+
+
+def cmap():
+    path = FONTS[_cur[0]]
+    if path not in _cmaps:
+        from fontTools.ttLib import TTFont
+        _cmaps[path] = set(TTFont(path, fontNumber=0).getBestCmap())
+    return _cmaps[path]
+
+
+def ink_bbox(f, ch):
+    """Rzeczywisty zasięg tuszu glifu względem (środek, linia bazowa);
+    getbbox zwraca bzdury dla znaków odstępowych typu ´ ˙."""
+    S = f.size * 3
+    im = Image.new('L', (S, S), 0)
+    ImageDraw.Draw(im).text((S // 2, S * 2 // 3), ch, font=f, fill=255, anchor='ms')
+    ys, xs = np.nonzero(np.array(im))
+    return xs.min() - S // 2, ys.min() - S * 2 // 3, xs.max() + 1 - S // 2, ys.max() + 1 - S * 2 // 3
+
+
+def draw_text(d, xy, text, f, anchor):
+    """Jak d.text, ale składa brakujące polskie litery z litery bazowej i akcentu."""
+    cm = cmap()
+    missing = [c for c in text if ord(c) not in cm]
+    if not missing:
+        d.text(xy, text, font=f, fill=255, anchor=anchor)
+        return
+    base = ''.join(DECOMP[c][0] if ord(c) not in cm else c for c in text)
+    assert all(ord(c) in cm for c in base), f'czcionka nie ma znaków: {missing}'
+    d.text(xy, base, font=f, fill=255, anchor=anchor)
+    x, y = xy
+    x0 = x - f.getlength(base) / 2 if anchor[0] == 'm' else (x - f.getlength(base) if anchor[0] == 'r' else x)
+    size = f.size
+    for i, c in enumerate(text):
+        if ord(c) in cm:
+            continue
+        b, acc = DECOMP[c]
+        lb = f.getbbox(b, anchor='ls')  # litera: góra = lb[1]
+        cx = x0 + f.getlength(base[:i]) + (lb[0] + lb[2]) / 2
+        if acc == '˛':  # ogonek pod prawym dolnym rogiem
+            ab = ink_bbox(f, acc)
+            ab = (ab[0] + f.getlength(acc) / 2, ab[1], ab[2] + f.getlength(acc) / 2, ab[3])  # względem lewej krawędzi
+            d.text((x0 + f.getlength(base[:i]) + lb[2] - (ab[2] - ab[0]) * 0.9 - ab[0], y - ab[1] + lb[3] - 0.02 * size),
+                   acc, font=f, fill=255, anchor='ls')
+        else:  # kreska/kropka z Arial Black (w Britannic te glify są puste)
+            af = ImageFont.truetype('C:/Windows/Fonts/ariblk.ttf', int(size * 0.9))
+            ab = ink_bbox(af, acc)
+            d.text((cx - (ab[0] + ab[2]) / 2, y + lb[1] - 0.06 * size - ab[3]), acc, font=af, fill=255, anchor='ms')
 
 
 def use_font(name):
@@ -407,10 +505,16 @@ def render_alpha(lbl, shape):
         base = y + (b[3] - b[1]) / 2  # środek wersalików na y
         sw = int(round(s * lbl.get('bold', 0.025)))
         if left:
-            d.text((cx + (x if 'at' in lbl else lbl['_x0']), cy + base), t, font=f, fill=255, anchor='ls')
+            xl = x if 'at' in lbl else lbl['_x0']
+            draw_text(d, (cx + xl / lbl.get('xscale', 1.0), cy + base), t, f, 'ls')
+        elif lbl.get('align') == 'right':
+            draw_text(d, (cx + x / lbl.get('xscale', 1.0), cy + base), t, f, 'rs')
         else:
-            d.text((cx + x, cy + base), t, font=f, fill=255, anchor='ms')
+            draw_text(d, (cx + x, cy + base), t, f, 'ms')
     a = np.array(canvas, np.float32) / 255
+    if lbl.get('xscale', 1.0) != 1.0:  # rozciągnięcie w poziomie wokół cx
+        xs = float(lbl['xscale'])
+        a = cv2.warpAffine(a, np.float32([[xs, 0, cx * (1 - xs)], [0, 1, 0]]), (W, H), flags=cv2.INTER_LINEAR)
     if lbl.get('shear'):  # fałszywa kursywa: pochylenie wokół (cx, cy)
         sh = float(lbl['shear'])
         S = np.float32([[1, -sh, sh * cy], [0, 1, 0]])
@@ -518,7 +622,8 @@ def run(miss, src, dst):
         make_grain(rgb, ins)
         po = img.copy()
         po[..., :3] = edit(rgb, labels, ins)
-        Image.fromarray(po).save(os.path.join(dst, page + '.png'))
+        if labels:  # strona bez napisów (tylko nakładki) — zostaje oryginalna
+            Image.fromarray(po).save(os.path.join(dst, page + '.png'))
         dbg = rgb.copy()
         for lbl in labels:
             dbg[lbl['_old'] > 0] = (0, 200, 255)
