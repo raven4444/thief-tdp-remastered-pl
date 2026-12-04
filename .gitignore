@@ -3,3 +3,4 @@ hook/out/
 *.kpf
 *.zip
 __pycache__/
+/game/
