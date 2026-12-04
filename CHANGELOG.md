@@ -1,6 +1,6 @@
 # Changelog
 
-## Niewydane
+## 1.1 — 2026-12-04
 
 ### Tłumaczenie
 
