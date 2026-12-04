@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.1 — 2026-12-04
+
+### Tłumaczenie
+
+- Polskie napisy na mapach misji (mod `thief_pl_mod`, mapy HD z remastera):
+  misje 1–7, 10–13, 15–17; teksty według *Thief Antologia*.
+  Misja 18 — polska mapa z *Thief Antologia* (brak wersji HD).
+  Misje 8, 9 i 14 nie mają napisów na mapach.
+
+### Narzędzia
+
+- `tools/maps/` — wypakowywanie, podmiana napisów i kodowanie map HD (BC7).
+
 ## 1.0 — 2026-12-04
 
 Pierwsze wydanie.

@@ -4,3 +4,4 @@ hook/out/
 *.zip
 __pycache__/
 /game/
+/work/

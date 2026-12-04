@@ -21,11 +21,12 @@ przetłumaczone na nowo.
    Thief1Remastered.exe
    D3DCOMPILER_47.dll
    lang\thief_pl.kpf
-   mods\thief_pl_mod.kpf     (jeśli jest w paczce)
+   mods\thief_pl_mod.kpf
    ```
 3. Uruchom grę — powinna od razu wystartować po polsku. Jeśli nie, wybierz
    **Polski** w *Options → Game → Language*.
-4. Jeśli paczka zawiera `mods\thief_pl_mod.kpf`, włącz go w menu **Mody**.
+4. Włącz mod `thief_pl_mod` (polskie mapy misji) w menu **Dodatki → Mody**.
+   Najlepiej ustaw go jako ostatni na liście.
 
 ### Odinstalowanie
 
@@ -40,7 +41,6 @@ Obecnie po angielsku pozostają:
 
 - kampania **The Tarnished Mirror**,
 - tekstury z napisami,
-- mapy,
 - napisy do filmów.
 
 Kolejne elementy będą sukcesywnie dodawane.
@@ -68,6 +68,7 @@ hook/
     fonts/                        czcionki z polskimi znakami
 modfiles/         pliki dla silnika Dark → pakowane do mods/thief_pl_mod.kpf
 tools/pack_kpf.py pakowanie katalogu do .kpf
+tools/maps/       podmiana napisów na mapach HD (opis w tools/maps/README.md)
 build.sh          buduje całą paczkę
 ```
 
@@ -76,7 +77,7 @@ build.sh          buduje całą paczkę
   Ścieżki muszą odpowiadać ścieżkom w `base.kpf`.
 - **`modfiles/`** — zwykły mod silnika Dark: tekstury, obiekty, dźwięki, pliki
   `.dml` itp. Wrzucaj je **zachowując ścieżki** takie jak w grze
-  (np. `obj/txt16/...`, `intrface/...`, `snd/...`). Jeśli nie ma tu `modinfo.json`,
+  (np. `obj/txt16/...`, `intrface/...`, `snd/...`). `modinfo.json` opisuje mod w menu Dodatki → Mody (title, author, version, description); jeśli go nie ma,
   zostanie dodany domyślny. Pusty katalog = paczka bez moda.
 
 ### Budowanie
@@ -136,9 +137,13 @@ Projekt fanowski, niekomercyjny. Każdy element należy do swojego właściciela
   własnym licencjom. Licencja MIT ich nie obejmuje. Jeśli korzystasz z naszych
   zmian w czcionkach (np. dodanych polskich znaków), prosimy o wskazanie tego
   repozytorium.
+- **Mapy** (`modfiles/intrface`) — przerobione grafiki map z gry
+  (Nightdive Studios, Looking Glass Studios) z polskimi napisami; mapa misji 18
+  pochodzi z *Thief Antologia*. Prawa do grafik należą do ich właścicieli,
+  licencja MIT ich nie obejmuje.
 - **Gra** — *Thief* i *Thief: The Dark Project* są znakami towarowymi ich
-  właścicieli. Spolszczenie nie zawiera plików gry i wymaga legalnej kopii
-  *Thief: The Dark Project Remastered*.
+  właścicieli. Poza przerobionymi mapami spolszczenie nie zawiera plików gry
+  i wymaga legalnej kopii *Thief: The Dark Project Remastered*.
 
 Projekt nie jest powiązany z Nightdive Studios, Eidos, Square Enix, Embracer Group
 ani innymi właścicielami praw do gry, ani przez nich wspierany.
