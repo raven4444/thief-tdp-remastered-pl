@@ -1,0 +1,124 @@
+{
+	"$schema": "./vault_schema.json",
+	"items": [
+		{
+			"title": "Intro",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefTheDarkProject/polish/ttdp-pl-intro.webm",
+			"image": "/vault/Videos/ThiefTheDarkProject/images/ttdp-pl-intro.jpg",
+			"description": "Polska wersja intra."
+		},
+		{
+			"title": "Odprawa: „Szkolenie Opiekuna”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefTheDarkProject/polish/ttdp-pl-b01.webm",
+			"image": "/vault/Videos/ThiefTheDarkProject/images/ttdp-pl-b01.jpg",
+			"description": "Polska wersja odprawy: „Szkolenie Opiekuna”."
+		},
+		{
+			"title": "Odprawa: „Posiadłość Lorda Bafforda”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefTheDarkProject/polish/ttdp-pl-b02.webm",
+			"image": "/vault/Videos/ThiefTheDarkProject/images/ttdp-pl-b02.jpg",
+			"description": "Polska wersja odprawy: „Posiadłość Lorda Bafforda”."
+		},
+		{
+			"title": "Odprawa: „Ucieczka z Więzienia Rozpadlin”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefTheDarkProject/polish/ttdp-pl-b03.webm",
+			"image": "/vault/Videos/ThiefTheDarkProject/images/ttdp-pl-b03.jpg",
+			"description": "Polska wersja odprawy: „Ucieczka z Więzienia Rozpadlin”."
+		},
+		{
+			"title": "Odprawa: „W głąb Kościeliska”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefTheDarkProject/polish/ttdp-pl-b04.webm",
+			"image": "/vault/Videos/ThiefTheDarkProject/images/ttdp-pl-b04.jpg",
+			"description": "Polska wersja odprawy: „W głąb Kościeliska”."
+		},
+		{
+			"title": "Odprawa: „Skrytobójcy”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefTheDarkProject/polish/ttdp-pl-b05.webm",
+			"image": "/vault/Videos/ThiefTheDarkProject/images/ttdp-pl-b05.jpg",
+			"description": "Polska wersja odprawy: „Skrytobójcy”."
+		},
+		{
+			"title": "Odprawa: „Miecz”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefTheDarkProject/polish/ttdp-pl-b06.webm",
+			"image": "/vault/Videos/ThiefTheDarkProject/images/ttdp-pl-b06.jpg",
+			"description": "Polska wersja odprawy: „Miecz”."
+		},
+		{
+			"title": "Garrett spotyka klienta",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefTheDarkProject/polish/ttdp-pl-cs06.webm",
+			"image": "/vault/Videos/ThiefTheDarkProject/images/ttdp-pl-cs06.jpg",
+			"description": "Garrett zdobył Miecz, po który go wysłano, i spotyka się z kupcem..."
+		},
+		{
+			"title": "Odprawa: „Nawiedzona Katedra”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefTheDarkProject/polish/ttdp-pl-b07.webm",
+			"image": "/vault/Videos/ThiefTheDarkProject/images/ttdp-pl-b07.jpg",
+			"description": "Polska wersja odprawy: „Nawiedzona Katedra”."
+		},
+		{
+			"title": "Odprawa: „Zaginione Miasto”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefTheDarkProject/polish/ttdp-pl-b09.webm",
+			"image": "/vault/Videos/ThiefTheDarkProject/images/ttdp-pl-b09.jpg",
+			"description": "Polska wersja odprawy: „Zaginione Miasto”."
+		},
+		{
+			"title": "Odprawa: „W przebraniu”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefTheDarkProject/polish/ttdp-pl-b10.webm",
+			"image": "/vault/Videos/ThiefTheDarkProject/images/ttdp-pl-b10.jpg",
+			"description": "Polska wersja odprawy: „W przebraniu”."
+		},
+		{
+			"title": "Odprawa: „Powrót do Katedry”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefTheDarkProject/polish/ttdp-pl-b11.webm",
+			"image": "/vault/Videos/ThiefTheDarkProject/images/ttdp-pl-b11.jpg",
+			"description": "Polska wersja odprawy: „Powrót do Katedry”."
+		},
+		{
+			"title": "Garrett oddaje Oko",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefTheDarkProject/polish/ttdp-pl-cs11.webm",
+			"image": "/vault/Videos/ThiefTheDarkProject/images/ttdp-pl-cs11.jpg",
+			"description": "Garrett oddaje Oko Konstantynowi."
+		},
+		{
+			"title": "Odprawa: „Uciekaj!”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefTheDarkProject/polish/ttdp-pl-b12.webm",
+			"image": "/vault/Videos/ThiefTheDarkProject/images/ttdp-pl-b12.jpg",
+			"description": "Polska wersja odprawy: „Uciekaj!”."
+		},
+		{
+			"title": "Odprawa: „Niespodziewani sojusznicy”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefTheDarkProject/polish/ttdp-pl-b13.webm",
+			"image": "/vault/Videos/ThiefTheDarkProject/images/ttdp-pl-b13.jpg",
+			"description": "Polska wersja odprawy: „Niespodziewani sojusznicy”."
+		},
+		{
+			"title": "Odprawa: „W Paszczy Chaosu”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefTheDarkProject/polish/ttdp-pl-b14.webm",
+			"image": "/vault/Videos/ThiefTheDarkProject/images/ttdp-pl-b14.jpg",
+			"description": "Polska wersja odprawy: „W Paszczy Chaosu”."
+		},
+		{
+			"title": "Zakończenie",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefTheDarkProject/polish/ttdp-pl-cs14.webm",
+			"image": "/vault/Videos/ThiefTheDarkProject/images/ttdp-pl-cs14.jpg",
+			"description": "Garrett decyduje o swojej przyszłości i otrzymuje ostrzeżenie..."
+		}
+	]
+}

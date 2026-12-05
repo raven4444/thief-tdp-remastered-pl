@@ -1,0 +1,138 @@
+{
+	"$schema": "./vault_schema.json",
+	"items": [
+		{
+			"title": "Film „Junction Point”",
+			"type": "movie",
+			"movie": "/vault/Videos/Pre-Release/junctionpoint.webm",
+			"image": "/vault/Videos/Pre-Release/images/junctionpoint.jpg?pixelated=true",
+			"description": "Nagranie z „Junction Point”, niewydanej gry RPG z połowy lat 90., pokazujące technologię Dark Engine. Na niej oparto później Thief: The Dark Project, System Shock 2 i Thief II: The Metal Age."
+		},
+		{
+			"title": "Zwiastun Dark Camelot",
+			"type": "movie",
+			"movie": "/vault/Videos/Pre-Release/darkcamelot.webm",
+			"image": "/vault/Videos/Pre-Release/images/darkcamelot.jpg?pixelated=true",
+			"description": "Przed Thiefem był Dark Camelot. W czasie „wyścigu zbrojeń 3D” w latach 90. Looking Glass chętnie pokazywało swój „Stargate Engine” i tworzoną na nim grę, z której ostatecznie powstał Thief: The Dark Project. Nagranie w wysokiej jakości udostępnił Josh Randall."
+		},
+		{
+			"title": "Pokaz grafik koncepcyjnych",
+			"type": "movie",
+			"movie": "/vault/Videos/Pre-Release/concept_art_reel.webm",
+			"image": "/vault/Videos/Pre-Release/images/concept_art_reel.jpg?pixelated=true",
+			"description": "Data pliku wideo: 2 września 1998."
+		},
+		{
+			"title": "Zwiastun The Dark Project",
+			"type": "movie",
+			"movie": "/vault/Videos/Pre-Release/thedarkproject.webm",
+			"image": "/vault/Videos/Pre-Release/images/thedarkproject.jpg?pixelated=true",
+			"description": "Wydany mniej więcej w połowie 1997 roku. Wersję w wysokiej jakości udostępnił Josh Randall."
+		},
+		{
+			"title": "„PC Games” odwiedza Looking Glass Technologies w 1997 roku (po niemiecku)",
+			"type": "movie",
+			"movie": "/vault/Videos/Pre-Release/PCGamesVisitsLookingGlass1997.webm",
+			"image": "/vault/Videos/Pre-Release/images/PCGamesVisitsLookingGlass1997.jpg?pixelated=true",
+			"description": "Niemiecki magazyn „PC Games” odwiedził Looking Glass Technologies w 1997 roku."
+		},
+		{
+			"title": "Zwiastun „Sneak”",
+			"type": "movie",
+			"movie": "/vault/Videos/Pre-Release/sneak.webm",
+			"image": "/vault/Videos/Pre-Release/images/sneak.jpg?pixelated=true",
+			"description": "Data pliku wideo: 30 sierpnia 1997."
+		},
+		{
+			"title": "Intro z wersji beta The Dark Project",
+			"type": "movie",
+			"movie": "/vault/Videos/Pre-Release/intro_beta.webm",
+			"image": "/vault/Videos/Pre-Release/images/intro_beta.jpg?pixelated=true",
+			"description": "Nagranie udostępnił Josh Randall."
+		},
+		{
+			"title": "Intro The Dark Project",
+			"type": "movie",
+			"movie": "/vault/Videos/Pre-Release/intro.webm",
+			"image": "/vault/Videos/Pre-Release/images/intro.jpg?pixelated=true",
+			"description": "Data pliku wideo: 10 lipca 1997."
+		},
+		{
+			"title": "Zwiastun rozgrywki „The Dark Project”",
+			"type": "movie",
+			"movie": "/vault/Videos/Pre-Release/trailer1.webm",
+			"image": "/vault/Videos/Pre-Release/images/trailer1.jpg?pixelated=true",
+			"description": "Data pliku wideo: 6 listopada 1997."
+		},
+		{
+			"title": "Zwiastun rozgrywki Thief: The Dark Project",
+			"type": "movie",
+			"movie": "/vault/Videos/Pre-Release/trailer2.webm",
+			"image": "/vault/Videos/Pre-Release/images/trailer2.jpg?pixelated=true",
+			"description": "Data pliku wideo: 27 marca 1998."
+		},
+		{
+			"title": "Zwiastun „Pojedynek”",
+			"type": "movie",
+			"movie": "/vault/Videos/Pre-Release/duel.webm",
+			"image": "/vault/Videos/Pre-Release/images/duel.jpg?pixelated=true",
+			"description": "Data pliku wideo: 24 lipca 1998."
+		},
+		{
+			"title": "Film „Fabryka Młotodzierżców”",
+			"type": "movie",
+			"movie": "/vault/Videos/Pre-Release/hammer_factory.webm",
+			"image": "/vault/Videos/Pre-Release/images/hammer_factory.jpg?pixelated=true",
+			"description": "Krótki film z Młotodzierżcami pracującymi w fabryce. Data pliku wideo: 24 lipca 1998."
+		},
+		{
+			"title": "Film „Podnieść alarm”",
+			"type": "movie",
+			"movie": "/vault/Videos/Pre-Release/ring_the_alarm.webm",
+			"image": "/vault/Videos/Pre-Release/images/ring_the_alarm.jpg?pixelated=true",
+			"description": "Krótki film, w którym Młotodzierżcy odkrywają Garretta i podnoszą alarm. Data pliku wideo: 24 lipca 1998."
+		},
+		{
+			"title": "Narzędzia fachu (wersja krótka)",
+			"type": "movie",
+			"movie": "/vault/Videos/Pre-Release/tools_trade_short.webm",
+			"image": "/vault/Videos/Pre-Release/images/tools_trade_short.jpg?pixelated=true",
+			"description": "Data pliku wideo: 16 października 1998."
+		},
+		{
+			"title": "Narzędzia fachu (wersja dłuższa)",
+			"type": "movie",
+			"movie": "/vault/Videos/Pre-Release/tools_trade.webm",
+			"image": "/vault/Videos/Pre-Release/images/tools_trade.jpg?pixelated=true",
+			"description": "Udostępnił Josh Randall."
+		},
+		{
+			"title": "Narzędzia fachu (pałka)",
+			"type": "movie",
+			"movie": "/vault/Videos/Pre-Release/blackjack.webm",
+			"image": "/vault/Videos/Pre-Release/images/blackjack.jpg?pixelated=true",
+			"description": "Data pliku wideo: 25 listopada 1998."
+		},
+		{
+			"title": "Narzędzia fachu (strzała linowa)",
+			"type": "movie",
+			"movie": "/vault/Videos/Pre-Release/ropearrow.webm",
+			"image": "/vault/Videos/Pre-Release/images/ropearrow.jpg?pixelated=true",
+			"description": "Data pliku wideo: 25 listopada 1998."
+		},
+		{
+			"title": "Pięciominutowy zwiastun Thiefa",
+			"type": "movie",
+			"movie": "/vault/Videos/Pre-Release/thief.webm",
+			"image": "/vault/Videos/Pre-Release/images/thief.jpg?pixelated=true",
+			"description": "Data pliku wideo: 2 września 1998."
+		},
+		{
+			"title": "„Garrett oddaje Oko” – wersja beta",
+			"type": "movie",
+			"movie": "/vault/Videos/Pre-Release/cs11_beta.webm",
+			"image": "/vault/Videos/Pre-Release/images/cs11_beta.jpg?pixelated=true",
+			"description": "Wersję w wysokiej jakości udostępnił Josh Randall."
+		}
+	]
+}

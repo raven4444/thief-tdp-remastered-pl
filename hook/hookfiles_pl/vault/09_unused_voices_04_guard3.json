@@ -1,0 +1,257 @@
+{
+	"$schema": "./vault_schema.json",
+	"items": [
+		{
+			"title": "„Ka-bum!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard3/SG3A0TC4.WAV",
+			"description": "SG3A0TC4.WAV. Nigdy nieużyte burknięcie strażnika."
+		},
+		{
+			"title": "„Alarm dla ciebie!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard3/SG3ALMA1.WAV",
+			"description": "SG3ALMA1.WAV. Na pewnym etapie prac przeciwnicy mogli wzywać się nawzajem do uruchomienia alarmu, jeśli taki był w pobliżu."
+		},
+		{
+			"title": "„Za moment wszyscy przybędą!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard3/SG3ALMA2.WAV",
+			"description": "SG3ALMA2.WAV. Na pewnym etapie prac przeciwnicy mogli wzywać się nawzajem do uruchomienia alarmu, jeśli taki był w pobliżu."
+		},
+		{
+			"title": "„Zaalarmuję innych!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard3/SG3ALMA3.WAV",
+			"description": "SG3ALMA3.WAV. Na pewnym etapie prac przeciwnicy mogli wzywać się nawzajem do uruchomienia alarmu, jeśli taki był w pobliżu."
+		},
+		{
+			"title": "„Bij na alarm! Ja się nim zajmę.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard3/SG3ALMW1.WAV",
+			"description": "SG3ALMW1WAV. Na pewnym etapie prac przeciwnicy mogli wzywać się nawzajem do uruchomienia alarmu, jeśli taki był w pobliżu."
+		},
+		{
+			"title": "„Ty! Alarm!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard3/SG3ALMW2.WAV",
+			"description": "SG3ALMW2.WAV. Na pewnym etapie prac przeciwnicy mogli wzywać się nawzajem do uruchomienia alarmu, jeśli taki był w pobliżu."
+		},
+		{
+			"title": "„Może następnym razem.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard3/SG3BLK_1.WAV",
+			"description": "SG3BLK_1.WAV. Kwestie nagrano na wypadek, gdy przeciwnik zablokuje cios miecza Garretta, ale wygląda na to, że nigdy nie są używane."
+		},
+		{
+			"title": "„Mogę tak cały dzień. Ha!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard3/SG3BLK_2.WAV",
+			"description": "SG3BLK_2.WAV. Kwestie nagrano na wypadek, gdy przeciwnik zablokuje cios miecza Garretta, ale wygląda na to, że nigdy nie są używane."
+		},
+		{
+			"title": "„Ach! Niezła próba!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard3/SG3BLK_3.WAV",
+			"description": "SG3BLK_3.WAV. Kwestie nagrano na wypadek, gdy przeciwnik zablokuje cios miecza Garretta, ale wygląda na to, że nigdy nie są używane."
+		},
+		{
+			"title": "„Idź dalej.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard3/SG3FRE_1.WAV",
+			"description": "SG3FRE_1.WAV. Nagranie strażnika, który brzmi, jakby był czymś zdenerwowany."
+		},
+		{
+			"title": "„No chodź, łap to.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard3/SG3FRE_2.WAV",
+			"description": "SG3FRE_2.WAV. Nagranie strażnika, który brzmi, jakby był czymś zdenerwowany."
+		},
+		{
+			"title": "„Krwawisz!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard3/SG3HIT_1.WAV",
+			"description": "SG3HIT_1.WAV. Kwestie bojowe, być może nieużywane."
+		},
+		{
+			"title": "„Tam!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard3/SG3HIT_2.WAV",
+			"description": "SG3HIT_2.WAV. Kwestie bojowe, być może nieużywane."
+		},
+		{
+			"title": "„Gotów na śmierć?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard3/SG3HIT_3.WAV",
+			"description": "SG3HIT_3.WAV. Kwestie bojowe, być może nieużywane."
+		},
+		{
+			"title": "„Łooo-Hooo! Ukuło troszkę?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard3/SG3HIT_4.WAV",
+			"description": "SG3HIT_4.WAV. Kwestie bojowe, być może nieużywane."
+		},
+		{
+			"title": "„Dłużej tego nie wytrzyma!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard3/SG3HITW1.WAV",
+			"description": "SG3HITW1.WAV. Kwestie bojowe, być może nieużywane."
+		},
+		{
+			"title": "„Trafiłeś go!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard3/SG3HITW2.WAV",
+			"description": "SG3HITW2.WAV. Kwestie bojowe, być może nieużywane."
+		},
+		{
+			"title": "Nucenie z pogłosem (1)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard3/SG3HUM1.WAV",
+			"description": "SG3HUM1.WAV. Różne melodie nucone w miejscu z silnym pogłosem."
+		},
+		{
+			"title": "Nucenie z pogłosem (2)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard3/SG3HUM2.WAV",
+			"description": "SG3HUM2.WAV. Różne melodie nucone w miejscu z silnym pogłosem."
+		},
+		{
+			"title": "Nucenie z pogłosem (3)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard3/SG3HUM3.WAV",
+			"description": "SG3HUM3.WAV. Różne melodie nucone w miejscu z silnym pogłosem."
+		},
+		{
+			"title": "„Spójrz na tego łacha! Hej, tam!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard3/SG3LAR_1.WAV",
+			"description": "SG3LAR_1.WAV. Nieużywane kwestie wypowiadane po odkryciu czegoś niepokojącego."
+		},
+		{
+			"title": "„Spójrz tam!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard3/SG3LAR_2.WAV",
+			"description": "SG3LAR_2.WAV. Nieużywane kwestie wypowiadane po odkryciu czegoś niepokojącego."
+		},
+		{
+			"title": "„Atakuje nas!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard3/Sg3m0201.wav",
+			"description": "Sg3m0201.wav. Kwestia o trwającym ataku, prawdopodobnie nigdy nieużywana."
+		},
+		{
+			"title": "„To powinno tutaj leżeć.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard3/SG3MIS_1.WAV",
+			"description": "SG3MIS_1.WAV. Strażnicy mogą komentować kradzieże, ale wygląda na to, że nigdy tego nie robią."
+		},
+		{
+			"title": "„Jakiś łacher wykradł berło!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard3/SG3MIS_2.WAV",
+			"description": "SG3MIS_2.WAV. Nieużywana kwestia o kradzieży berła."
+		},
+		{
+			"title": "„Tam był złodziej!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard3/SG3MIS_3.WAV",
+			"description": "SG3MIS_3.WAV. Prawdopodobnie nieużywana kwestia o kradzieży przedmiotów."
+		},
+		{
+			"title": "Mamrotanie (1)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard3/SG3MUTT1.WAV",
+			"description": "SG3MUTT1.WAV. Prawdopodobnie nieużywane mamrotanie strażnika."
+		},
+		{
+			"title": "Mamrotanie (2)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard3/SG3MUTT2.WAV",
+			"description": "SG3MUTT2.WAV. Prawdopodobnie nieużywane mamrotanie strażnika."
+		},
+		{
+			"title": "Mamrotanie (3)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard3/SG3MUTT3.WAV",
+			"description": "SG3MUTT3.WAV. Prawdopodobnie nieużywane mamrotanie strażnika."
+		},
+		{
+			"title": "„To on zabił szefa. Nie opuści tego miejsca żywy!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard3/SG3RBOD4.WAV",
+			"description": "SG3RBOD4.WAV. Być może planowana do misji „Skrytobójcy”, ale „Strażnik 3” nigdy nie występuje jako skrytobójca i nie odwołuje się do niego żaden schemat."
+		},
+		{
+			"title": "„Szukajcie złodzieja. Lord wynagrodzi nas, jeśli odzyskamy jego dobra.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard3/SG3RMIS1.WAV",
+			"description": "SG3RMIS1.WAV. Prawdopodobnie nieużywana kwestia o kradzieży przedmiotów. „Szukajcie złodzieja. Lord wynagrodzi nas, jeśli odzyskamy jego dobra.”"
+		},
+		{
+			"title": "„Przekażcie pozostałym: skradziono kilka rzeczy.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard3/SG3RMIS2.WAV",
+			"description": "SG3RMIS2.WAV. Prawdopodobnie nieużywana kwestia o kradzieży przedmiotów."
+		},
+		{
+			"title": "„Złodziej ma miecz.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard3/SG3RMIS3.WAV",
+			"description": "SG3RMIS3.WAV. Nieużywana kwestia o kradzieży miecza."
+		},
+		{
+			"title": "„Won! Przejścia nie ma.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard3/SG3WRN11.WAV",
+			"description": "SG3WRN11.WAV. Ostrzeżenie podobne do sceny przy frontowej bramie posiadłości Bafforda, ale prawdopodobnie nigdy nieużywane."
+		},
+		{
+			"title": "„Koniec z ostrzeżeniami, łajdaku! Precz!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard3/SG3WRN21.WAV",
+			"description": "SG3WRN21.WAV. Ostrzeżenie podobne do sceny przy frontowej bramie posiadłości Bafforda, ale prawdopodobnie nigdy nieużywane."
+		},
+		{
+			"title": "„No i masz! Doigrałeś się!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard3/SG3WRNF1.WAV",
+			"description": "SG3WRNF1.WAV. Ostrzeżenie podobne do sceny przy frontowej bramie posiadłości Bafforda, ale prawdopodobnie nigdy nieużywane."
+		}
+	]
+}

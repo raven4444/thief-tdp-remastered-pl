@@ -83,9 +83,14 @@ SIGNS["MSIGN04"] = {
 
 # ścieżka DDS w mods/thiefee.kpf (bez .dds) + pliki materiału kopiowane do moda
 # (bez kopii .mtl/.inc w naszym modzie gra nie bierze naszego DDS)
+# Rodzina fam/mine ma podfolder języka: silnik szuka fam/mine/<język>/ (g_language "pl"),
+# potem ENGLISH. Nasze pliki idą do pl/ -> polskie znaki tylko przy języku polskim.
+# extra: (plik w thiefee.kpf, ścieżka w modzie, podmiana tekstu w pliku)
 def _mine(n):
-    return {"dds": f"fam/_ND/mine/ENGLISH/{n}",
-            "extra": [f"fam/mine/ENGLISH/{n}.mtl", f"fam/_ND/mine/ENGLISH/{n}.inc"]}
+    sub = ("/ENGLISH/", "/pl/")
+    return {"dds": f"fam/_ND/mine/pl/{n}",
+            "extra": [(f"fam/mine/ENGLISH/{n}.mtl", f"fam/mine/pl/{n}.mtl", sub),
+                      (f"fam/_ND/mine/ENGLISH/{n}.inc", f"fam/_ND/mine/pl/{n}.inc", sub)]}
 
 
 INSTALL = {n: _mine(n) for n in ("MSIGN01", "MSIGN02", "MSIGN03", "MSIGN04")}
@@ -115,10 +120,14 @@ def install(names, pl_dir, game, texconv, mod="modfiles"):
             subprocess.run([texconv, "-nologo", "-y", "-f", "BC7_UNORM", "-m", "0", "-o", out_dir, src],
                            check=True, stdout=subprocess.DEVNULL)
         for f in cfg["extra"]:
-            dst = os.path.join(mod, *f.split("/"))
+            src_f, dst_f, sub = (f, f, None) if isinstance(f, str) else f
+            data = z.read(src_f)
+            if sub:
+                data = data.replace(sub[0].encode(), sub[1].encode())
+            dst = os.path.join(mod, *dst_f.split("/"))
             os.makedirs(os.path.dirname(dst), exist_ok=True)
             with open(dst, "wb") as fh:
-                fh.write(z.read(f))
+                fh.write(data)
         print("zainstalowano", n, "->", cfg["dds"] + ".dds")
 
 GOLD = {
@@ -198,8 +207,6 @@ SIGNS["ND-elecbox"] = {
         {"box": (262, 202, 434, 247), "fit": (262, 202, 436, 247), "lines": ["NAPIĘCIE"], "size": 35, "min_sx": 0.7},
     ],
 }
-INSTALL_LATER = {}
-
 def outline(rgb, m, style):
     """Litery odlewane w płycie (kratka KANAŁ): ciemny kontur, wnętrze w kolorze płyty."""
     w = style.get("ring", 1.5)

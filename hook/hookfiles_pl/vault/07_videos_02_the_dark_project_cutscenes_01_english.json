@@ -1,0 +1,33 @@
+{
+	"$schema": "./vault_schema.json",
+	"items": [
+		{
+			"title": "Intro",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefTheDarkProject/english/ttdp-eng-intro.webm",
+			"image": "/vault/Videos/ThiefTheDarkProject/images/ttdp-eng-intro.jpg?pixelated=true",
+			"description": "Intro w wersji z Thief: The Dark Project."
+		},
+		{
+			"title": "Odprawa: „Zaginione Miasto”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefTheDarkProject/english/ttdp-eng-b09.webm",
+			"image": "/vault/Videos/ThiefTheDarkProject/images/ttdp-eng-b09.jpg?pixelated=true",
+			"description": "Odprawa: „Zaginione Miasto” w wersji z Thief: The Dark Project."
+		},
+		{
+			"title": "Odprawa: „W przebraniu”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefTheDarkProject/english/ttdp-eng-b10.webm",
+			"image": "/vault/Videos/ThiefTheDarkProject/images/ttdp-eng-b10.jpg?pixelated=true",
+			"description": "Odprawa: „W przebraniu” w wersji z Thief: The Dark Project."
+		},
+		{
+			"title": "Twórcy",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefTheDarkProject/english/ttdp-credits.webm",
+			"image": "/vault/Videos/ThiefTheDarkProject/images/ttdp-credits.jpg?pixelated=true",
+			"description": "Ekipa."
+		}
+	]
+}

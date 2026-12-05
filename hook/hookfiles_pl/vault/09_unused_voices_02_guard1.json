@@ -1,0 +1,243 @@
+{
+	"$schema": "./vault_schema.json",
+	"items": [
+		{
+			"title": "„Do broni, wszyscy!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard1/sg1alma1.wav",
+			"description": "sg1alma1.wav. Na pewnym etapie prac przeciwnicy mogli wzywać się nawzajem do uruchomienia alarmu, jeśli taki był w pobliżu."
+		},
+		{
+			"title": "„Bijcie na alarm!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard1/sg1alma2.wav",
+			"description": "sg1alma2.wav. Na pewnym etapie prac przeciwnicy mogli wzywać się nawzajem do uruchomienia alarmu, jeśli taki był w pobliżu."
+		},
+		{
+			"title": "„ALARM!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard1/sg1alma3.wav",
+			"description": "sg1alma3.wav. Na pewnym etapie prac przeciwnicy mogli wzywać się nawzajem do uruchomienia alarmu, jeśli taki był w pobliżu."
+		},
+		{
+			"title": "„Pędź! Bij na alarm!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard1/sg1almw1.wav",
+			"description": "sg1almw1.wav. Na pewnym etapie prac przeciwnicy mogli wzywać się nawzajem do uruchomienia alarmu, jeśli taki był w pobliżu."
+		},
+		{
+			"title": "„Bijcie na alarm!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard1/sg1almw2.wav",
+			"description": "sg1almw2.wav. Na pewnym etapie prac przeciwnicy mogli wzywać się nawzajem do uruchomienia alarmu, jeśli taki był w pobliżu."
+		},
+		{
+			"title": "„Mamy go!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard1/sg1atww1.wav",
+			"description": "sg1atww1.wav. Kwestie nagrano na wypadek, gdy przeciwnik zablokuje cios miecza Garretta, ale wygląda na to, że nigdy się nie uruchamiają."
+		},
+		{
+			"title": "„Jednak nie taki szybki, co?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard1/sg1blk_1.wav",
+			"description": "sg1blk_1.wav. Kwestie nagrano na wypadek, gdy przeciwnik zablokuje cios miecza Garretta, ale wygląda na to, że nigdy nie są używane."
+		},
+		{
+			"title": "„Myślałeś, że mnie masz?!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard1/sg1blk_2.wav",
+			"description": "sg1blk_2.wav. Kwestie nagrano na wypadek, gdy przeciwnik zablokuje cios miecza Garretta, ale wygląda na to, że nigdy nie są używane."
+		},
+		{
+			"title": "„Nie tym razem!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard1/sg1blk_3.wav",
+			"description": "sg1blk_3.wav. Kwestie nagrano na wypadek, gdy przeciwnik zablokuje cios miecza Garretta, ale wygląda na to, że nigdy nie są używane."
+		},
+		{
+			"title": "„Nie taki twardy, co?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard1/sg1blkw1.wav",
+			"description": "sg1blkw1.wav. Kwestie nagrano na wypadek, gdy przeciwnik zablokuje cios miecza Garretta, ale wygląda na to, że nigdy nie są używane."
+		},
+		{
+			"title": "„To katastrofa... Pomocy!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard1/sg1lar_1.wav",
+			"description": "sg1lar_1.wav. Nieużywane kwestie wypowiadane po odkryciu czegoś niepokojącego."
+		},
+		{
+			"title": "„O nie, Lord zetnie nam głowy!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard1/sg1lar_2.wav",
+			"description": "sg1lar_2.wav. Nieużywane kwestie wypowiadane po odkryciu czegoś niepokojącego."
+		},
+		{
+			"title": "„Chędożyć to. Przydałaby się tu jakaś pomoc!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard1/sg1lar_3.wav",
+			"description": "sg1lar_3.wav. Nieużywane kwestie wypowiadane po odkryciu czegoś niepokojącego."
+		},
+		{
+			"title": "„Pomocy! Atakuje nas!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard1/sg1m0201.wav",
+			"description": "sg1m0201.wav. Kwestia o trwającym ataku, prawdopodobnie nigdy nieużywana."
+		},
+		{
+			"title": "„Złodziej! Złodziej w budynku!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard1/sg1mis_1.wav",
+			"description": "sg1mis_1.wav. Strażnicy mogli komentować brak przedmiotów w świecie gry, ale wygląda na to, że nigdy tego nie robią."
+		},
+		{
+			"title": "„Hej, gdzie on polazł?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard1/sg1mis_2.wav",
+			"description": "sg1mis_2.wav. Strażnicy mogli komentować brak przedmiotów w świecie gry, ale wygląda na to, że nigdy tego nie robią."
+		},
+		{
+			"title": "„Berło zaginęło! Lord zetknie mi głowę!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard1/sg1mis_3.wav",
+			"description": "sg1mis_3.wav. Strażnicy mogli komentować brak przedmiotów w świecie gry, ale wygląda na to, że nigdy tego nie robią."
+		},
+		{
+			"title": "„Złodziej ma miecz!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard1/sg1mis_4.wav",
+			"description": "sg1mis_4.wav. Strażnicy mogli komentować brak przedmiotów w świecie gry, ale wygląda na to, że nigdy tego nie robią."
+		},
+		{
+			"title": "„Uszkodzono wazę!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard1/SG1MIS_5.WAV",
+			"description": "SG1MIS_5.WAV. Strażnicy mogli komentować brak przedmiotów w świecie gry, ale wygląda na to, że nigdy tego nie robią."
+		},
+		{
+			"title": "„Wydaje się, że coś zaginęło.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard1/SG1MIS_6.WAV",
+			"description": "SG1MIS_6.WAV. Strażnicy mogli komentować brak przedmiotów w świecie gry, ale wygląda na to, że nigdy tego nie robią."
+		},
+		{
+			"title": "„Przekażcie Lordowi, że go okradziono!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard1/sg1rmis1.wav",
+			"description": "sg1rmis1.wav. Strażnicy mogą komentować kradzieże, ale wygląda na to, że nigdy tego nie robią."
+		},
+		{
+			"title": "„Przekażcie pozostałym, że mamy tu złodzieja. Okradziono nas!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard1/sg1rmis2.wav",
+			"description": "sg1rmis2.wav. Prawdopodobnie nieużywana kwestia o kradzieży przedmiotów."
+		},
+		{
+			"title": "„Czemu nie powiesz Lordowi, że berło zginęło?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard1/sg1rmis3.wav",
+			"description": "sg1rmis3.wav. Nieużywana kwestia o kradzieży berła."
+		},
+		{
+			"title": "„Miecz zaginął!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard1/sg1rmis4.wav",
+			"description": "sg1rmis4.wav. Nieużywana kwestia o kradzieży miecza."
+		},
+		{
+			"title": "„Ktoś zwinął wazę. Wygląda na to, że zrobi się...”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard1/SG1RMIS5.WAV",
+			"description": "SG1RMIS5.WAV. Nieużywana kwestia o kradzieży wazy. „Ktoś zwinął wazę. Wygląda na to, że zrobi się nieprzyjemnie.”"
+		},
+		{
+			"title": "„Ktoś mi się wcina w interes!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard1/SG1RMIS6.WAV",
+			"description": "SG1RMIS6.WAV. Strażnicy mogą komentować kradzieże, ale wygląda na to, że nigdy tego nie robią."
+		},
+		{
+			"title": "„Jakiś łacher bierze, co mu się żywnie podoba. Miejcie oczy otwarte.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard1/SG1RMIS7.WAV",
+			"description": "SG1RMIS7.WAV. Strażnicy mogą komentować kradzieże, ale wygląda na to, że nigdy tego nie robią."
+		},
+		{
+			"title": "„To prywatna posesja. Natychmiast się wynoś.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard1/sg1wrn11.wav",
+			"description": "sg1wrn11.wav. Ostrzeżenie podobne do sceny przy frontowej bramie posiadłości Bafforda, ale prawdopodobnie nigdy nieużywane."
+		},
+		{
+			"title": "„Nie będę się powtarzał, kundlu: Zmiataj, jeśli chcesz zachować głowę!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard1/sg1wrn21.wav",
+			"description": "sg1wrn21.wav. Ostrzeżenie podobne do sceny przy frontowej bramie posiadłości Bafforda, ale prawdopodobnie nigdy nieużywane. „Nie będę się powtarzał, kundlu: Zmiataj, jeśli chcesz zachować głowę!”"
+		},
+		{
+			"title": "„Dobrze, szujo. Doprosiłeś się!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard1/sg1wrnf1.wav",
+			"description": "sg1wrnf1.wav. Ostrzeżenie podobne do sceny przy frontowej bramie posiadłości Bafforda, ale prawdopodobnie nigdy nieużywane."
+		},
+		{
+			"title": "„Hej, Bertram. Jak ci mija pierwsza noc na warcie?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard1/sg110500.wav",
+			"description": "sg110500.wav. Odpowiedzi w tej rozmowie nigdy nie trafiły do angielskiej wersji gry."
+		},
+		{
+			"title": "„Wiesz, jak spojrzysz na wieże, czasem widać dziwne światła i dym wirujący wokół szczytów. Tam robią te swoje specjalne sztuczki.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard1/sg110502.wav",
+			"description": "sg110502.wav. Odpowiedzi w tej rozmowie nigdy nie trafiły do angielskiej wersji gry. „Wiesz, jak spojrzysz na wieże, czasem widać dziwne światła i dym wirujący wokół szczytów. Tam robią te swoje specjalne sztuczki.”"
+		},
+		{
+			"title": "„Ciesz się, że nie możesz tam wejść. W tych wieżach są... nienaturalne rzeczy. Bawią się żywiołami tak, że prości ludzie wolą tego nie rozumieć. Ja? Lepiej mi tutaj, gdzie bezpiecznie.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard1/sg110504.wav",
+			"description": "sg110504.wav. Odpowiedzi w tej rozmowie nigdy nie trafiły do angielskiej wersji gry. „Ciesz się, że nie możesz tam wejść. W tych wieżach są... nienaturalne rzeczy. Bawią się żywiołami tak, że prości ludzie wolą tego nie rozumieć. Ja? Lepiej mi tutaj, gdzie bezpiecznie.”"
+		},
+		{
+			"title": "„Mam nadzieję, że lubisz tragiczne zakończenia!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard1/sg117101.wav",
+			"description": "sg117101.wav. Nagrana do Thief Gold, ale słychać ją niezwykle rzadko albo wcale."
+		}
+	]
+}

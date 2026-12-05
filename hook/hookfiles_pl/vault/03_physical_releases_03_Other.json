@@ -1,0 +1,425 @@
+{
+	"$schema": "./vault_schema.json",
+	"items": [
+		{
+			"title": "Niemcy",
+			"type": "folder",
+			"image": "/vault/Documents_Manuals_Scans/Physical/Germany/Thief_Gold_Germany_Box_Front.jpg",
+			"items": [
+				{
+					"title": "Pudełko Thief: The Dark Project (Niemcy)",
+					"type": "inline-folder",
+					"image": "/vault/Documents_Manuals_Scans/Physical/Germany/Thief_TDP_Germany_Box_Front.jpg",
+					"description": "Pudełko Thief: The Dark Project (Niemcy)",
+					"items": [
+						{
+							"title": "Pudełko Thief: The Dark Project (Niemcy) – przód",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Physical/Germany/Thief_TDP_Germany_Box_Front.jpg",
+							"description": "Pudełko Thief: The Dark Project (Niemcy) – przód"
+						},
+						{
+							"title": "Pudełko Thief: The Dark Project (Niemcy) – tył",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Physical/Germany/Thief_TDP_Germany_Box_Back.jpg",
+							"description": "Pudełko Thief: The Dark Project (Niemcy) – tył"
+						}
+					]
+				},
+				{
+					"title": "Pudełko Thief Gold (Niemcy)",
+					"type": "inline-folder",
+					"image": "/vault/Documents_Manuals_Scans/Physical/Germany/Thief_TDP_Germany_Box_Front.jpg",
+					"description": "Pudełko Thief: The Dark Project (Niemcy)",
+					"items": [
+						{
+							"title": "Pudełko Thief Gold (Niemcy) – przód",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Physical/Germany/Thief_Gold_Germany_Box_Front.jpg",
+							"description": "Pudełko Thief Gold (Niemcy) – przód"
+						},
+						{
+							"title": "Pudełko Thief Gold (Niemcy) – tył",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Physical/Germany/Thief_Gold_Germany_Box_Back.jpg",
+							"description": "Pudełko Thief Gold (Niemcy) – tył"
+						}
+					]
+				},
+				{
+					"title": "Instrukcja Thief Gold (Niemcy)",
+					"type": "inline-folder",
+					"image": "/vault/Documents_Manuals_Scans/Physical/Germany/Thief_Gold_Germany_Manual_Front.jpg",
+					"description": "Instrukcja Thief Gold (Niemcy)",
+					"items": [
+						{
+							"title": "Instrukcja Thief Gold (Niemcy) – przód",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Physical/Germany/Thief_Gold_Germany_Manual_Front.jpg",
+							"description": "Instrukcja Thief Gold (Niemcy) – przód"
+						},
+						{
+							"title": "Instrukcja Thief Gold (Niemcy) – tył",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Physical/Germany/Thief_Gold_Germany_Manual_Back.jpg",
+							"description": "Instrukcja Thief Gold (Niemcy) – tył"
+						}
+					]
+				},
+				{
+					"title": "Płyta CD Thief: The Dark Project (Niemcy)",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/Germany/Thief_TDP_Germany_CD.jpg",
+					"description": "Płyta CD Thief: The Dark Project (Niemcy)"
+				},
+				{
+					"title": "Pudełko płyty Thief: The Dark Project (Niemcy)",
+					"type": "folder",
+					"image": "/vault/Documents_Manuals_Scans/Physical/Germany/Thief_Gold_Germany_Box_Front.jpg",
+					"description": "Zdjęcia pudełka płyty Thief Gold (Niemcy)",
+					"items": [
+						{
+							"title": "Pudełko płyty Thief: The Dark Project (Niemcy) – przód",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Physical/Germany/Thief_TDP_Germany_CD_Front.jpg",
+							"description": "Pudełko płyty Thief: The Dark Project (Niemcy) – przód"
+						},
+						{
+							"title": "Pudełko płyty Thief: The Dark Project (Niemcy) – tył",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Physical/Germany/Thief_TDP_Germany_CD_Back.jpg",
+							"description": "Pudełko płyty Thief: The Dark Project (Niemcy) – tył"
+						},
+						{
+							"title": "Pudełko płyty Thief: The Dark Project (Niemcy) – lewy grzbiet",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Physical/Germany/Thief_TDP_Germany_CD_Spine_Left.jpg",
+							"description": "Pudełko płyty Thief: The Dark Project (Niemcy) – lewy grzbiet"
+						},
+						{
+							"title": "Pudełko płyty Thief: The Dark Project (Niemcy) – prawy grzbiet",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Physical/Germany/Thief_TDP_Germany_CD_Spine_Right.jpg",
+							"description": "Pudełko płyty Thief: The Dark Project (Niemcy) – prawy grzbiet"
+						}
+					]
+				},
+				{
+					"title": "Płyty CD Thief Gold (Niemcy)",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/Germany/Thief_Gold_Germany_CD2.jpg",
+					"description": "Płyta CD Thief Gold (Niemcy)"
+				},
+				{
+					"title": "Wkładka płyty CD Thief Gold (Niemcy)",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/Germany/Thief_Gole_Germany_CD_Inlet_Back.jpg",
+					"description": "Wkładka płyty CD Thief Gold (Niemcy)"
+				}
+			]
+		},
+		{
+			"title": "Włochy",
+			"type": "folder",
+			"image": "/vault/Documents_Manuals_Scans/Physical/Italy/Thief_Gold_Italy_Box_Front.jpg",
+			"items": [
+				{
+					"title": "Pudełko Thief Gold (Włochy) – przód",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/Italy/Thief_Gold_Italy_Box_Front.jpg",
+					"description": "Pudełko Thief Gold (Włochy) – przód"
+				},
+				{
+					"title": "Pudełko Thief Gold (Włochy) – tył",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/Italy/Thief_Gold_Italy_Box_Back.jpg",
+					"description": "Pudełko Thief Gold (Włochy) – tył"
+				},
+				{
+					"title": "Instrukcja Thief Gold (Włochy) – przód",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/Italy/Thief_Gold_Italy_Manual_Front.jpg",
+					"description": "Instrukcja Thief Gold (Włochy) – przód"
+				},
+				{
+					"title": "Instrukcja Thief Gold (Włochy) – tył",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/Italy/Thief_Gold_Italy_Manual_Back.jpg",
+					"description": "Instrukcja Thief Gold (Włochy) – tył"
+				}
+			]
+		},
+		{
+			"title": "Portugalia",
+			"type": "folder",
+			"image": "/vault/Documents_Manuals_Scans/Physical/Portugal/Thief_TDP_Portugal_Box_Front.jpg",
+			"items": [
+				{
+					"title": "Pudełko Thief: The Dark Project (Portugalia) – przód",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/Portugal/Thief_TDP_Portugal_Box_Front.jpg",
+					"description": "Pudełko Thief: The Dark Project (Portugalia) – przód"
+				},
+				{
+					"title": "Pudełko Thief: The Dark Project (Portugalia) – tył",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/Portugal/Thief_TDP_Portugal_Box_Back.jpg",
+					"description": "Pudełko Thief: The Dark Project (Portugalia) – tył"
+				}
+			]
+		},
+		{
+			"title": "Brazylia",
+			"type": "folder",
+			"image": "/vault/Documents_Manuals_Scans/Physical/Brazil/Thief_Gold_Brazil_Box_Front.jpg",
+			"items": [
+				{
+					"title": "Pudełko Thief Gold (Brazylia) – przód",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/Brazil/Thief_Gold_Brazil_Box_Front.jpg",
+					"description": "Pudełko Thief Gold (Brazylia) – przód"
+				},
+				{
+					"title": "Pudełko Thief Gold (Brazylia) – tył",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/Brazil/Thief_Gold_Brazil_Box_Back.jpg",
+					"description": "Pudełko Thief Gold (Brazylia) – tył"
+				}
+			]
+		},
+		{
+			"title": "Chiny",
+			"type": "folder",
+			"image": "/vault/Documents_Manuals_Scans/Physical/China/Thief_TDP_China_Box_Front.jpg",
+			"items": [
+				{
+					"title": "Pudełko Thief: The Dark Project (Chiny)",
+					"type": "inline-folder",
+					"image": "/vault/Documents_Manuals_Scans/Physical/China/Thief_TDP_China_Box_Front.jpg",
+					"description": "Zdjęcia pudełka płyty Thief Gold (Niemcy)",
+					"items": [
+						{
+							"title": "Pudełko Thief: The Dark Project (Chiny) – przód",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Physical/China/Thief_TDP_China_Box_Front.jpg",
+							"description": "Pudełko (Chiny) – przód"
+						},
+						{
+							"title": "Pudełko Thief: The Dark Project (Chiny) – tył",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Physical/China/Thief_TDP_China_Box_Back.jpg",
+							"description": "Pudełko (Chiny) – tył"
+						},
+						{
+							"title": "Pudełko Thief: The Dark Project (Chiny) – lewy bok",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Physical/China/Thief_TDP_China_Box_Side_Left.jpg",
+							"description": "Pudełko (Chiny) – lewy bok"
+						},
+						{
+							"title": "Pudełko Thief: The Dark Project (Chiny) – prawy bok",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Physical/China/Thief_TDP_China_Box_Side_Right.jpg",
+							"description": "Pudełko (Chiny) – prawy bok"
+						}
+					]
+				},
+				{
+					"title": "Instrukcja (Chiny)",
+					"type": "folder",
+					"image": "/vault/Documents_Manuals_Scans/Physical/China/Thief_TDP_China_Manual_Front.jpg",
+					"description": "Instrukcja (Chiny)",
+					"items": [
+						{
+							"title": "Instrukcja (Chiny) – przód",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Physical/China/Thief_TDP_China_Manual_Front.jpg",
+							"description": "Instrukcja (Chiny) – przód"
+						},
+						{
+							"title": "Instrukcja (Chiny) – tył",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Physical/China/Thief_TDP_China_Manual_Back.jpg",
+							"description": "Instrukcja (Chiny) – tył"
+						}
+					]
+				},
+				{
+					"title": "Płyta CD (Chiny)",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/China/Thief_TDP_China_CD.jpg",
+					"description": "Płyta CD (Chiny)"
+				},
+				{
+					"title": "Ulotka promocyjna (Chiny)",
+					"type": "inline-folder",
+					"image": "/vault/Documents_Manuals_Scans/Physical/China/Thief_TDP_China_Promo_Sheet_Front.jpg",
+					"description": "Ulotka promocyjna (Chiny)",
+					"items": [
+						{
+							"title": "Ulotka promocyjna (Chiny) – przód",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Physical/China/Thief_TDP_China_Promo_Sheet_Front.jpg",
+							"description": "Ulotka promocyjna (Chiny) – przód"
+						},
+						{
+							"title": "Ulotka promocyjna (Chiny) – tył",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Physical/China/Thief_TDP_China_Promo_Sheet_Back.jpg",
+							"description": "Ulotka promocyjna (Chiny) – tył"
+						}
+					]
+				},
+				{
+					"title": "Karta opinii (Chiny)",
+					"type": "inline-folder",
+					"image": "/vault/Documents_Manuals_Scans/Physical/China/Thief_TDP_China_Feedback_Card_Front.jpg",
+					"description": "Karta opinii (Chiny)",
+					"items": [
+						{
+							"title": "Karta opinii (Chiny) – przód",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Physical/China/Thief_TDP_China_Feedback_Card_Front.jpg",
+							"description": "Karta opinii (Chiny) – przód"
+						},
+						{
+							"title": "Karta opinii (Chiny) – tył",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Physical/China/Thief_TDP_China_Feedback_Card_Back.jpg",
+							"description": "Karta opinii (Chiny) – tył"
+						}
+					]
+				}
+			]
+		},
+		{
+			"title": "Japonia",
+			"type": "folder",
+			"image": "/vault/Documents_Manuals_Scans/Physical/Japan/Thief_Gold_Japan_CD_Case_Front.jpg",
+			"items": [
+				{
+					"title": "Pudełko (Japonia)",
+					"type": "inline-folder",
+					"image": "/vault/Documents_Manuals_Scans/Physical/Japan/Thief_TDP_Japan_Box_Front.jpg",
+					"description": "Instrukcja (Japonia)",
+					"items": [
+						{
+							"title": "Pudełko (Japonia) – przód",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Physical/Japan/Thief_TDP_Japan_Box_Front.jpg",
+							"description": "Pudełko (Japonia) – przód"
+						},
+						{
+							"title": "Pudełko (Japonia) – tył",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Physical/Japan/Thief_TDP_Japan_Box_Back.jpg",
+							"description": "Pudełko (Japonia) – tył"
+						}
+					]
+				},
+				{
+					"title": "Instrukcja (Japonia)",
+					"type": "inline-folder",
+					"image": "/vault/Documents_Manuals_Scans/Physical/Japan/Thief_Gold_Japan_Manual_Front.jpg",
+					"description": "Instrukcja (Japonia)",
+					"items": [
+						{
+							"title": "Instrukcja (Japonia) – przód",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Physical/Japan/Thief_Gold_Japan_Manual_Front.jpg",
+							"description": "Instrukcja (Japonia) – przód"
+						},
+						{
+							"title": "Instrukcja (Japonia) – strona 1",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Physical/Japan/Thief_Gold_Japan_Manual_Page_1.jpg",
+							"description": "Instrukcja (Japonia) – strona 1"
+						},
+						{
+							"title": "Instrukcja (Japonia) – strona 2",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Physical/Japan/Thief_Gold_Japan_Manual_Page_2.jpg",
+							"description": "Instrukcja (Japonia) – strona 2"
+						},
+						{
+							"title": "Instrukcja (Japonia) – tył",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Physical/Japan/Thief_Gold_Japan_Manual_Back.jpg",
+							"description": "Instrukcja (Japonia) – tył"
+						}
+					]
+				},
+				{
+					"title": "Płyty CD (Japonia)",
+					"type": "inline-folder",
+					"image": "/vault/Documents_Manuals_Scans/Physical/Japan/Thief_Gold_Japan_CD_Case_Front.jpg",
+					"description": "Płyty CD (Japonia)",
+					"items": [
+						{
+							"title": "Pudełko płyty CD (Japonia) – przód",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Physical/Japan/Thief_Gold_Japan_CD_Case_Front.jpg",
+							"description": "Pudełko płyty CD (Japonia) – przód"
+						},
+						{
+							"title": "Płyta CD (Japonia) – grzbiet",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Physical/Japan/Thief_Gold_Japan_CD_Spine.jpg",
+							"description": "Płyta CD (Japonia) – boki grzbietu (3)"
+						},
+						{
+							"title": "Płyta CD (Japonia) – boki (1)",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Physical/Japan/Thief_Gold_Japan_CD_Sides_1.jpg",
+							"description": "Płyta CD (Japonia) – boki grzbietu (1)"
+						},
+						{
+							"title": "Płyta CD (Japonia) – boki (2)",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Physical/Japan/Thief_Gold_Japan_CD_Sides_2.jpg",
+							"description": "Płyta CD (Japonia) – boki grzbietu (2)"
+						},
+						{
+							"title": "Pudełko płyty CD (Japonia) – tył",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Physical/Japan/Thief_Gold_Japan_CD_Case_Back.jpg",
+							"description": "Pudełko płyty CD (Japonia) – tył"
+						},
+						{
+							"title": "Płyta CD 1 (Japonia)",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Physical/Japan/Thief_Gold_Japan_CD1.jpg",
+							"description": "Płyta CD 1 (Japonia)"
+						},
+						{
+							"title": "Płyta CD 2 (Japonia)",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Physical/Japan/Thief_Gold_Japan_CD2.jpg",
+							"description": "Płyta CD 2 (Japonia)"
+						}
+					]
+				},
+				{
+					"title": "Karta rejestracyjna (Japonia)",
+					"type": "inline-folder",
+					"image": "/vault/Documents_Manuals_Scans/Physical/Japan/Thief_Gold_Japan_Registration_Card_Front.jpg",
+					"description": "Karta rejestracyjna (Japonia)",
+					"items": [
+						{
+							"title": "Karta rejestracyjna (Japonia) – przód",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Physical/Japan/Thief_Gold_Japan_Registration_Card_Front.jpg",
+							"description": "Karta rejestracyjna (Japonia) – przód"
+						},
+						{
+							"title": "Karta rejestracyjna (Japonia) – tył",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Physical/Japan/Thief_Gold_Japan_Registration_Card_Back.jpg",
+							"description": "Karta rejestracyjna (Japonia) – tył"
+						}
+					]
+				}
+			]
+		}
+	]
+}

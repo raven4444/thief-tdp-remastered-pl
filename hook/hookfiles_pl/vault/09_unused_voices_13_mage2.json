@@ -1,0 +1,208 @@
+{
+	"$schema": "./vault_schema.json",
+	"items": [
+		{
+			"title": "„Twe serce z każdym uderzeniem alarmu bije szybciej!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Mage_icon.png",
+			"sound": "/vault/Sounds/Characters/Mage2/MG2ALMA1.WAV",
+			"description": "MG2ALMA1.WAV. Na pewnym etapie prac przeciwnicy mogli wzywać się nawzajem do uruchomienia alarmu, jeśli był w pobliżu."
+		},
+		{
+			"title": "„Usłyszysz odgłosy swej niemocy!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Mage_icon.png",
+			"sound": "/vault/Sounds/Characters/Mage2/MG2ALMA2.WAV",
+			"description": "MG2ALMA2.WAV. Na pewnym etapie prac przeciwnicy mogli wzywać się nawzajem do uruchomienia alarmu, jeśli był w pobliżu."
+		},
+		{
+			"title": "„Bijcie na alarm!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Mage_icon.png",
+			"sound": "/vault/Sounds/Characters/Mage2/MG2ALMW1.WAV",
+			"description": "MG2ALMW1.WAV. Na pewnym etapie prac przeciwnicy mogli wzywać się nawzajem do uruchomienia alarmu, jeśli był w pobliżu."
+		},
+		{
+			"title": "„Twój koniec nadchodzi!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Mage_icon.png",
+			"sound": "/vault/Sounds/Characters/Mage2/MG2HIT_1.WAV",
+			"description": "MG2HIT_1.WAV. Prawdopodobnie nieużywana kwestia „trafienie gracza” – raczej nigdy nie pada, bo magowie nie atakują fizycznie."
+		},
+		{
+			"title": "„Przygotuj się na śmierć, intruzie!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Mage_icon.png",
+			"sound": "/vault/Sounds/Characters/Mage2/MG2HIT_2.WAV",
+			"description": "MG2HIT_2.WAV. Prawdopodobnie nieużywana kwestia „trafienie gracza” – raczej nigdy nie pada, bo magowie nie atakują fizycznie."
+		},
+		{
+			"title": "„Wkrótce nie będzie więcej krzyżował nam ścieżek!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Mage_icon.png",
+			"sound": "/vault/Sounds/Characters/Mage2/MG2HITW1.WAV",
+			"description": "MG2HITW1.WAV. Prawdopodobnie nieużywana kwestia „trafienie gracza” – raczej nigdy nie pada, bo magowie nie atakują fizycznie."
+		},
+		{
+			"title": "„Jestem nietknięty, głupcze!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Mage_icon.png",
+			"sound": "/vault/Sounds/Characters/Mage2/MG2HND_1.WAV",
+			"description": "MG2HND_1.WAV. Kwestia na wypadek, gdy mag zostanie trafiony, ale nie odniesie obrażeń."
+		},
+		{
+			"title": "„Stoję bez uszczerbku.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Mage_icon.png",
+			"sound": "/vault/Sounds/Characters/Mage2/MG2HND_2.WAV",
+			"description": "MG2HND_2.WAV. Kwestia na wypadek, gdy mag zostanie trafiony, ale nie odniesie obrażeń."
+		},
+		{
+			"title": "„Ręce nieznajomego czynią nieprawość wśród nas.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Mage_icon.png",
+			"sound": "/vault/Sounds/Characters/Mage2/MG2LAR_1.WAV",
+			"description": "MG2LAR_1.WAV. Sytuacyjne kwestie na wypadek odkrycia czegoś."
+		},
+		{
+			"title": "„Intruz wprowadził chaos do naszego Bractwa.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Mage_icon.png",
+			"sound": "/vault/Sounds/Characters/Mage2/MG2LAR_2.WAV",
+			"description": "MG2LAR_2.WAV. Sytuacyjne kwestie na wypadek odkrycia czegoś."
+		},
+		{
+			"title": "„Czas płynie szybciej, obcy!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Mage_icon.png",
+			"sound": "/vault/Sounds/Characters/Mage2/MG2M1603.WAV",
+			"description": "MG2M1603.WAV. Kwestia przypisana do konkretnego scenariusza, na wypadek gdy mag zostanie trafiony, ale nie odniesie obrażeń."
+		},
+		{
+			"title": "„Uderza niczym umierający wiatr!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Mage_icon.png",
+			"sound": "/vault/Sounds/Characters/Mage2/MG2M1604.WAV",
+			"description": "MG2M1604.WAV. Kwestia przypisana do konkretnego scenariusza, na wypadek gdy mag zostanie trafiony, ale nie odniesie obrażeń."
+		},
+		{
+			"title": "„Uch! Ziemia mnie obroni!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Mage_icon.png",
+			"sound": "/vault/Sounds/Characters/Mage2/MG2M1609.WAV",
+			"description": "MG2M1609.WAV. Kwestia przypisana do konkretnego scenariusza, na wypadek gdy mag zostanie trafiony."
+		},
+		{
+			"title": "„To nie znajduje się tam, gdzie powinno.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Mage_icon.png",
+			"sound": "/vault/Sounds/Characters/Mage2/MG2MIS_1.WAV",
+			"description": "MG2MIS_1.WAV. Przeciwnicy mogli komentować brak przedmiotów w świecie gry, ale wygląda na to, że nigdy tego nie robią."
+		},
+		{
+			"title": "„Włamanie!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Mage_icon.png",
+			"sound": "/vault/Sounds/Characters/Mage2/MG2MIS_2.WAV",
+			"description": "MG2MIS_2.WAV. Przeciwnicy mogli komentować brak przedmiotów w świecie gry, ale wygląda na to, że nigdy tego nie robią."
+		},
+		{
+			"title": "„Złodziej jest w naszym domu.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Mage_icon.png",
+			"sound": "/vault/Sounds/Characters/Mage2/MG2RMIS1.WAV",
+			"description": "MG2RMIS1.WAV. Przeciwnicy mogli komentować brak przedmiotów w świecie gry, ale wygląda na to, że nigdy tego nie robią."
+		},
+		{
+			"title": "„Ktoś to ukradł!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Mage_icon.png",
+			"sound": "/vault/Sounds/Characters/Mage2/MG2RMIS2.WAV",
+			"description": "MG2RMIS2.WAV. Przeciwnicy mogli komentować brak przedmiotów w świecie gry, ale wygląda na to, że nigdy tego nie robią."
+		},
+		{
+			"title": "„To zaginęło.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Mage_icon.png",
+			"sound": "/vault/Sounds/Characters/Mage2/MG2RMIS3.WAV",
+			"description": "MG2RMIS3.WAV. Przeciwnicy mogli komentować brak przedmiotów w świecie gry, ale wygląda na to, że nigdy tego nie robią."
+		},
+		{
+			"title": "„Nasza świątynia została zbezczeszczona!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Mage_icon.png",
+			"sound": "/vault/Sounds/Characters/Mage2/MG2SEC_1.WAV",
+			"description": "MG2SEC_1.WAV. Kwestie na wypadek „naruszenia bezpieczeństwa”, słyszane rzadko, o ile w ogóle."
+		},
+		{
+			"title": "„Obcy jest tutaj!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Mage_icon.png",
+			"sound": "/vault/Sounds/Characters/Mage2/MG2SEC_2.WAV",
+			"description": "MG2SEC_2.WAV. Kwestie na wypadek „naruszenia bezpieczeństwa”, słyszane rzadko, o ile w ogóle."
+		},
+		{
+			"title": "„Równowaga została zaburzona.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Mage_icon.png",
+			"sound": "/vault/Sounds/Characters/Mage2/MG2SMA_1.WAV",
+			"description": "MG2SMA_1.WAV. Kwestie na wypadek „drobnej anomalii”, słyszane rzadko, o ile w ogóle."
+		},
+		{
+			"title": "„Dysharmonia.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Mage_icon.png",
+			"sound": "/vault/Sounds/Characters/Mage2/MG2SMA_2.WAV",
+			"description": "MG2SMA_2.WAV. Kwestie na wypadek „drobnej anomalii”, słyszane rzadko, o ile w ogóle."
+		},
+		{
+			"title": "„Tu jest... Intruz został ujawniony.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Mage_icon.png",
+			"sound": "/vault/Sounds/Characters/Mage2/MG2TELC1.WAV",
+			"description": "MG2TELC1.WAV. Kwestie typu „powiadom towarzysza – potwierdzenie”, słyszane rzadko, o ile w ogóle."
+		},
+		{
+			"title": "„Nieprawy! On jest tutaj!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Mage_icon.png",
+			"sound": "/vault/Sounds/Characters/Mage2/MG2TELC2.WAV",
+			"description": "MG2TELC2.WAV. Kwestie typu „powiadom towarzysza – potwierdzenie”, słyszane rzadko, o ile w ogóle."
+		},
+		{
+			"title": "„Znalazłem go!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Mage_icon.png",
+			"sound": "/vault/Sounds/Characters/Mage2/MG2TELC3.WAV",
+			"description": "MG2TELC3.WAV. Kwestie typu „powiadom towarzysza – potwierdzenie”, słyszane rzadko, o ile w ogóle."
+		},
+		{
+			"title": "„Pośpieszcie się, Bracia Magowie. Tu jest złodziej!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Mage_icon.png",
+			"sound": "/vault/Sounds/Characters/Mage2/MG2TELC4.WAV",
+			"description": "MG2TELC4.WAV. Kwestie typu „powiadom towarzysza – potwierdzenie”, słyszane rzadko, o ile w ogóle."
+		},
+		{
+			"title": "„Intruz pojawił się w świetle.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Mage_icon.png",
+			"sound": "/vault/Sounds/Characters/Mage2/MG2TELR1.WAV",
+			"description": "MG2TELR1.WAV. Kwestie typu „powiadom towarzysza – wykrycie”, słyszane rzadko, o ile w ogóle."
+		},
+		{
+			"title": "„Dołącz do mnie przeciwko obcemu!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Mage_icon.png",
+			"sound": "/vault/Sounds/Characters/Mage2/MG2TELR2.WAV",
+			"description": "MG2TELR2.WAV. Kwestie typu „powiadom towarzysza – wykrycie”, słyszane rzadko, o ile w ogóle."
+		},
+		{
+			"title": "„Dostrzegam źródło dysharmonii!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Mage_icon.png",
+			"sound": "/vault/Sounds/Characters/Mage2/MG2TELR3.WAV",
+			"description": "MG2TELR3.WAV. Kwestie typu „powiadom towarzysza – wykrycie”, słyszane rzadko, o ile w ogóle."
+		}
+	]
+}

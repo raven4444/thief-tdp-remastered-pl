@@ -1,0 +1,264 @@
+{
+	"$schema": "./vault_schema.json",
+	"items": [
+		{
+			"title": "„Bijwsze na alarm!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Ape1/ab1alma1.wav",
+			"description": "ab1alma1.wav. Na pewnym etapie prac przeciwnicy mogli nawzajem wzywać się do uruchomienia alarmu, jeśli był w pobliżu."
+		},
+		{
+			"title": "„Żeby ostrzec, ja...”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Ape1/ab1alma2.wav",
+			"description": "ab1alma2.wav. Na pewnym etapie prac przeciwnicy mogli nawzajem wzywać się do uruchomienia alarmu, jeśli był w pobliżu."
+		},
+		{
+			"title": "„Ostrzeżenie dla ciebie! Posłuchajwszy twojej śmierci!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Ape1/ab1alma3.wav",
+			"description": "ab1alma3.wav. Na pewnym etapie prac przeciwnicy mogli nawzajem wzywać się do uruchomienia alarmu, jeśli był w pobliżu."
+		},
+		{
+			"title": "„Słyszywszy alarm!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Ape1/ab1almw1.wav",
+			"description": "ab1almw1.wav. Na pewnym etapie prac przeciwnicy mogli nawzajem wzywać się do uruchomienia alarmu, jeśli był w pobliżu."
+		},
+		{
+			"title": "„Ha! Chybiwszy!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Ape1/ab1blk_1.wav",
+			"description": "ab1blk_1.wav. Nagrano kwestie na wypadek, gdy przeciwnik zablokuje cios miecza Garretta, ale wygląda na to, że nigdy nie są używane."
+		},
+		{
+			"title": "„Dłoń głupoluda jest słaba!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Ape1/ab1blk_2.wav",
+			"description": "ab1blk_2.wav. Nagrano kwestie na wypadek, gdy przeciwnik zablokuje cios miecza Garretta, ale wygląda na to, że nigdy nie są używane."
+		},
+		{
+			"title": "„Równie dobrze mógłbym walczyć z małą myszką!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Ape1/ab1blk_3.wav",
+			"description": "ab1blk_3.wav. Nagrano kwestie na wypadek, gdy przeciwnik zablokuje cios miecza Garretta, ale wygląda na to, że nigdy nie są używane."
+		},
+		{
+			"title": "„Ty przegrałwszy!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Ape1/ab1blk_4.wav",
+			"description": "ab1blk_4.wav. Nagrano kwestie na wypadek, gdy przeciwnik zablokuje cios miecza Garretta, ale wygląda na to, że nigdy nie są używane."
+		},
+		{
+			"title": "„On krzywdziwszy nas!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Ape1/ab1blkw1.wav",
+			"description": "ab1blkw1.wav. Nagrano kwestie na wypadek, gdy przeciwnik zablokuje cios miecza Garretta, ale wygląda na to, że nigdy nie są używane."
+		},
+		{
+			"title": "„Może uciekniewszy i schowaszwszy się?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Ape1/ab1det_4.wav",
+			"description": "ab1det_4.wav. Nieużywana kwestia wykrycia."
+		},
+		{
+			"title": "„Hej! Widziwszy to?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Ape1/ab1lar_1.wav",
+			"description": "ab1lar_1.wav. Nieużywane kwestie na wypadek odkrycia czegoś podejrzanego."
+		},
+		{
+			"title": "„Czmyhśniawy tutaj! Pomóżcie!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Ape1/ab1lar_2.wav",
+			"description": "ab1lar_2.wav. Nieużywane kwestie na wypadek odkrycia czegoś podejrzanego."
+		},
+		{
+			"title": "„Pomocy! Spójwszy tu!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Ape1/ab1lar_3.wav",
+			"description": "ab1lar_3.wav. Nieużywane kwestie na wypadek odkrycia czegoś podejrzanego."
+		},
+		{
+			"title": "„Złodziej! Czmyhśniawy złodziej, tutaj!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Ape1/ab1mis_1.wav",
+			"description": "ab1mis_1.wav. Przeciwnicy mogli komentować zniknięcie przedmiotów, ale najwyraźniej nigdy tego nie robią."
+		},
+		{
+			"title": "„Hej! Gdzie on mógł pójśćwszy?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Ape1/ab1mis_2.wav",
+			"description": "ab1mis_2.wav. Przeciwnicy mogli komentować zniknięcie przedmiotów, ale najwyraźniej nigdy tego nie robią."
+		},
+		{
+			"title": "„Gdzie on poszedłwszy? Złodziej!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Ape1/ab1mis_3.wav",
+			"description": "ab1mis_3.wav. Przeciwnicy mogli komentować zniknięcie przedmiotów, ale najwyraźniej nigdy tego nie robią."
+		},
+		{
+			"title": "„Czmyhśniawy złodziej okradłwszy nas.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Ape1/ab1rmis1.wav",
+			"description": "ab1rmis1.wav. Przeciwnicy mogli komentować zniknięcie przedmiotów, ale najwyraźniej nigdy tego nie robią."
+		},
+		{
+			"title": "„Powiadomwszy pozostałych! Szukajwszy kradziejśniawego, który zabierawszy nasze rzeczy!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Ape1/ab1rmis2.wav",
+			"description": "ab1rmis2.wav. Przeciwnicy mogli komentować zniknięcie przedmiotów, ale najwyraźniej nigdy tego nie robią."
+		},
+		{
+			"title": "„Przybywszy złodziej, żeby nas okraść!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Ape1/ab1rmis3.wav",
+			"description": "ab1rmis3.wav. Przeciwnicy mogli komentować zniknięcie przedmiotów, ale najwyraźniej nigdy tego nie robią."
+		},
+		{
+			"title": "„Głupolod bywszy tu!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Ape1/ab1sec_1.wav",
+			"description": "ab1sec_1.wav. Kwestie na wypadek „naruszenia zabezpieczeń”, słyszane rzadko, jeśli w ogóle."
+		},
+		{
+			"title": "„Kto to robiwszy?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Ape1/ab1sec_2.wav",
+			"description": "ab1sec_2.wav. Kwestie na wypadek „naruszenia zabezpieczeń”, słyszane rzadko, jeśli w ogóle."
+		},
+		{
+			"title": "„Tutaj!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Ape1/ab1sec_3.wav",
+			"description": "ab1sec_3.wav. Kwestie na wypadek „naruszenia zabezpieczeń”, słyszane rzadko, jeśli w ogóle."
+		},
+		{
+			"title": "„Spójwszy tu! Ktoś włamawszy się!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Ape1/ab1sec_4.wav",
+			"description": "ab1sec_4.wav. Kwestie na wypadek „naruszenia zabezpieczeń”, słyszane rzadko, jeśli w ogóle."
+		},
+		{
+			"title": "„Kto to robiwszy?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Ape1/ab1sma_1.wav",
+			"description": "ab1sma_1.wav. Kwestie na wypadek „małej anomalii”, słyszane rzadko, jeśli w ogóle."
+		},
+		{
+			"title": "„Ktoś jest niegrzecznym chłopcem!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Ape1/ab1sma_2.wav",
+			"description": "ab1sma_2.wav. Kwestie na wypadek „małej anomalii”, słyszane rzadko, jeśli w ogóle."
+		},
+		{
+			"title": "„Kto tu bywszy?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Ape1/ab1sma_3.wav",
+			"description": "ab1sma_3.wav. Kwestie na wypadek „małej anomalii”, słyszane rzadko, jeśli w ogóle."
+		},
+		{
+			"title": "„Znalazłwszy głupoluda!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Ape1/ab1telc1.wav",
+			"description": "ab1telc1.wav. Kwestie typu „powiadom towarzysza – potwierdzenie”, słyszane rzadko, jeśli w ogóle."
+		},
+		{
+			"title": "„Głupolod, tutaj!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Ape1/ab1telc2.wav",
+			"description": "ab1telc2.wav. Kwestie typu „powiadom towarzysza – potwierdzenie”, słyszane rzadko, jeśli w ogóle."
+		},
+		{
+			"title": "„Tutaj, głupolud!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Ape1/ab1telc3.wav",
+			"description": "ab1telc3.wav. Kwestie typu „powiadom towarzysza – potwierdzenie”, słyszane rzadko, jeśli w ogóle."
+		},
+		{
+			"title": "„Znowu go widziwszy!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Ape1/ab1telc4.wav",
+			"description": "ab1telc4.wav. Kwestie typu „powiadom towarzysza – potwierdzenie”, słyszane rzadko, jeśli w ogóle."
+		},
+		{
+			"title": "„Tutaj! Głupolud!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Ape1/ab1telc5.wav",
+			"description": "ab1telc5.wav. Kwestie typu „powiadom towarzysza – potwierdzenie”, słyszane rzadko, jeśli w ogóle."
+		},
+		{
+			"title": "„Znalazłwszy go!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Ape1/ab1telc6.wav",
+			"description": "ab1telc6.wav. Kwestie typu „powiadom towarzysza – potwierdzenie”, słyszane rzadko, jeśli w ogóle."
+		},
+		{
+			"title": "„Głupolud wśród nas!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Ape1/ab1telr1.wav",
+			"description": "ab1telr1.wav. Kwestie typu „powiadom towarzysza – potwierdzenie”, słyszane rzadko, jeśli w ogóle."
+		},
+		{
+			"title": "„Głupolud przybywszy tu!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Ape1/ab1telr2.wav",
+			"description": "ab1telr2.wav. Kwestie typu „powiadom towarzysza – odkrycie”, słyszane rzadko, jeśli w ogóle."
+		},
+		{
+			"title": "„Spójwszy tam. Intruz!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Ape1/ab1telr3.wav",
+			"description": "ab1telr3.wav. Kwestie typu „powiadom towarzysza – odkrycie”, słyszane rzadko, jeśli w ogóle."
+		},
+		{
+			"title": "„Hej! Ktoś tu jast!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Ape1/ab1telr4.wav",
+			"description": "ab1telr4.wav. Kwestie typu „powiadom towarzysza – odkrycie”, słyszane rzadko, jeśli w ogóle."
+		},
+		{
+			"title": "„Stójwszy tam! Czmyhśniawy!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Ape1/ab1telr5.wav",
+			"description": "ab1telr5.wav. Kwestie typu „powiadom towarzysza – odkrycie”, słyszane rzadko, jeśli w ogóle."
+		}
+	]
+}

@@ -1,0 +1,102 @@
+{
+	"items": [
+		{
+			"title": "„Och, bijcie na alarm! Pomocy!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/ServFemale/SV2ALMW1.WAV",
+			"description": "SV2ALMW1.WAV. Służba mogła wołać o podniesienie alarmu, ale nigdy nie jest to używane."
+		},
+		{
+			"title": "„Aaaa! Zerknij na to! Pomocy!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/ServFemale/SV2LAR_1.WAV",
+			"description": "SV2LAR_1.WAV. Ta kwestia prawdopodobnie nigdy nie jest używana."
+		},
+		{
+			"title": "„O nie, kto to zrobił? Ratunku! Pomocy!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/ServFemale/SV2LAR_2.WAV",
+			"description": "SV2LAR_2.WAV. Ta kwestia prawdopodobnie nigdy nie jest używana."
+		},
+		{
+			"title": "„Znowu zimne. Nie znoszę zimnych śniadań.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/ServFemale/SV2M0201.WAV",
+			"description": "SV2M0201.WAV. Na pewnym etapie służba mogła komentować zgaszenie ognia, ale wygląda na to, że nigdy tego nie robi."
+		},
+		{
+			"title": "„»Więcej wina!« – woła... »Więcej wina!«... Mam po dziurki w nosie jego i tego jego wina!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/ServFemale/SV2M0501.WAV",
+			"description": "SV2M0501.WAV. „»Więcej wina!« – woła... »Więcej wina!«... Mam po dziurki w nosie jego i tego jego wina!”"
+		},
+		{
+			"title": "„Siedzi tam na dole i tylko liczy swoje pieniądze. Dałby trochę... Tłusty, spocony dusigrosz!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/ServFemale/SV2M0502.WAV",
+			"description": "SV2M0502.WAV. Nieużywana kwestia, prawdopodobnie do misji „Skrytobójcy”. „Siedzi tam na dole i tylko liczy swoje pieniądze. Dałby trochę... Tłusty, spocony dusigrosz!”"
+		},
+		{
+			"title": "„Powinien tu być. Dziwne.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/ServFemale/SV2M0503.WAV",
+			"description": "SV2M0503.WAV. Służba mogła zauważać, że kogoś brakuje, ale wygląda na to, że nigdy nie jest to używane."
+		},
+		{
+			"title": "„Hej! Pomocy, złodziej!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/ServFemale/SV2MIS_1.WAV",
+			"description": "SV2MIS_1.WAV. Służba mogła komentować brak przedmiotów, ale wygląda na to, że nigdy tego nie robi."
+		},
+		{
+			"title": "„Gdzie to jest?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/ServFemale/SV2MIS_2.WAV",
+			"description": "SV2MIS_2.WAV. Służba mogła komentować brak przedmiotów, ale wygląda na to, że nigdy tego nie robi."
+		},
+		{
+			"title": "„Gdzie się podziało berło?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/ServFemale/SV2MIS_3.WAV",
+			"description": "SV2MIS_3.WAV. Służba mogła komentować brak przedmiotów, ale wygląda na to, że nigdy tego nie robi."
+		},
+		{
+			"title": "„Mamy gdzieś złodzieja. Przedmioty zniknęły!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/ServFemale/SV2RMIS1.WAV",
+			"description": "SV2RMIS1.WAV. Służba mogła komentować brak przedmiotów, ale wygląda na to, że nigdy tego nie robi."
+		},
+		{
+			"title": "„Ktoś ukradł berło!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/ServFemale/SV2RMIS2.WAV",
+			"description": "SV2RMIS2.WAV. Służba mogła komentować brak przedmiotów, ale wygląda na to, że nigdy tego nie robi."
+		},
+		{
+			"title": "„Ktokolwiek... Ktokolwiek! Tu jest włamywacz!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/ServFemale/SV2SEC_1.WAV",
+			"description": "SV2SEC_1.WAV. Ta kwestia prawdopodobnie nigdy nie jest używana."
+		},
+		{
+			"title": "„Pomocy! Tu był intruz!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/ServFemale/SV2SEC_2.WAV",
+			"description": "SV2SEC_2.WAV. Ta kwestia prawdopodobnie nigdy nie jest używana."
+		}
+	]
+}

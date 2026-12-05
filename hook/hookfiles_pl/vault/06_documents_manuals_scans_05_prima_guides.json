@@ -1,0 +1,1880 @@
+{
+	"items": [
+		{
+			"title": "Poradnik Prima Guide do Thief: The Dark Project",
+			"type": "folder",
+			"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_cover.jpg",
+			"description": "Poradnik Prima Guide do Thief: The Dark Project",
+			"items": [
+				{
+					"title": "Spis treści",
+					"type": "inline-folder",
+					"items": [
+						{
+							"title": "Poradnik Prima Guide – okładka",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_000.jpg",
+							"description": "Okładka poradnika Prima Guide"
+						},
+						{
+							"title": "Poradnik Prima Guide – wstęp",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_001.jpg",
+							"description": "Strona 1"
+						},
+						{
+							"title": "Poradnik Prima Guide – wstęp",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_002.jpg",
+							"description": "Strona 2"
+						},
+						{
+							"title": "Poradnik Prima Guide – wstęp",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_003.jpg",
+							"description": "Strona 3"
+						},
+						{
+							"title": "Poradnik Prima Guide – wstęp",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_004.jpg",
+							"description": "Strona 4"
+						},
+						{
+							"title": "Poradnik Prima Guide – wstęp",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_005.jpg",
+							"description": "Strona 5"
+						},
+						{
+							"title": "Poradnik Prima Guide – wstęp",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_006.jpg",
+							"description": "Strona 6"
+						},
+						{
+							"title": "Poradnik Prima Guide – wstęp",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_007.jpg",
+							"description": "Strona 7"
+						},
+						{
+							"title": "Poradnik Prima Guide – wstęp",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_008.jpg",
+							"description": "Strona 8"
+						},
+						{
+							"title": "Poradnik Prima Guide – wstęp",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_009.jpg",
+							"description": "Strona 9"
+						},
+						{
+							"title": "Poradnik Prima Guide – wstęp",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_010.jpg",
+							"description": "Strona 10"
+						},
+						{
+							"title": "Poradnik Prima Guide – wstęp",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_011.jpg",
+							"description": "Strona 11"
+						},
+						{
+							"title": "Poradnik Prima Guide – wstęp",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_012.jpg",
+							"description": "Strona 12"
+						},
+						{
+							"title": "Poradnik Prima Guide – wstęp",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_013.jpg",
+							"description": "Strona 13"
+						},
+						{
+							"title": "Poradnik Prima Guide – wstęp",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_014.jpg",
+							"description": "Strona 14"
+						},
+						{
+							"title": "Poradnik Prima Guide – wstęp",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_015.jpg",
+							"description": "Strona 15"
+						},
+						{
+							"title": "Poradnik Prima Guide – wstęp",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_016.jpg",
+							"description": "Strona 16"
+						},
+						{
+							"title": "Poradnik Prima Guide – wstęp",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_017.jpg",
+							"description": "Strona 17"
+						},
+						{
+							"title": "Poradnik Prima Guide – wstęp",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_018.jpg",
+							"description": "Strona 18"
+						},
+						{
+							"title": "Poradnik Prima Guide – wstęp",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_019.jpg",
+							"description": "Strona 19"
+						},
+						{
+							"title": "Poradnik Prima Guide – wstęp",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_020.jpg",
+							"description": "Strona 20"
+						}
+					]
+				},
+				{
+					"title": "Rozdział 1 – The Dark Project",
+					"type": "inline-folder",
+					"items": [
+						{
+							"title": "Poradnik Prima Guide – rozdział 1",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_021.jpg",
+							"description": "Rozdział 1"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 1",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_022.jpg",
+							"description": "Rozdział 1 – strona 2"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 1",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_023.jpg",
+							"description": "Rozdział 1 – strona 3"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 1",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_024.jpg",
+							"description": "Rozdział 1 – strona 4"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 1",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_025.jpg",
+							"description": "Rozdział 1 – strona 5"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 1",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_026.jpg",
+							"description": "Rozdział 1 – strona 6"
+						}
+					]
+				},
+				{
+					"title": "Rozdział 2 – Narzędzia",
+					"type": "inline-folder",
+					"items": [
+						{
+							"title": "Poradnik Prima Guide – rozdział 2",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_027.jpg",
+							"description": "Rozdział 2"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 2",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_028.jpg",
+							"description": "Rozdział 2 – strona 8"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 2",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_029.jpg",
+							"description": "Rozdział 2 – strona 9"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 2",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_030.jpg",
+							"description": "Rozdział 2 – strona 10"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 2",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_031.jpg",
+							"description": "Rozdział 2 – strona 11"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 2",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_032.jpg",
+							"description": "Rozdział 2 – strona 12"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 2",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_033.jpg",
+							"description": "Rozdział 2 – strona 13"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 2",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_034.jpg",
+							"description": "Rozdział 2 – strona 14"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 2",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_035.jpg",
+							"description": "Rozdział 2 – strona 15"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 2",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_036.jpg",
+							"description": "Rozdział 2 – strona 16"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 2",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_037.jpg",
+							"description": "Rozdział 2 – strona 17"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 2",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_038.jpg",
+							"description": "Rozdział 2 – strona 18"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 2",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_039.jpg",
+							"description": "Rozdział 2 – strona 19"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 2",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_040.jpg",
+							"description": "Rozdział 2 – strona 20"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 2",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_041.jpg",
+							"description": "Rozdział 2 – strona 21"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 2",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_042.jpg",
+							"description": "Rozdział 2 – strona 22"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 2",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_043.jpg",
+							"description": "Rozdział 2 – strona 23"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 2",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_044.jpg",
+							"description": "Rozdział 2 – strona 24"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 2",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_045.jpg",
+							"description": "Rozdział 2 – strona 25"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 2",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_046.jpg",
+							"description": "Rozdział 2 – strona 26"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 2",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_047.jpg",
+							"description": "Rozdział 2 – strona 27"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 2",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_048.jpg",
+							"description": "Rozdział 2 – strona 28"
+						}
+					]
+				},
+				{
+					"title": "Rozdział 3 – Przeciwnicy",
+					"type": "inline-folder",
+					"items": [
+						{
+							"title": "Poradnik Prima Guide – rozdział 3",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_049.jpg",
+							"description": "Rozdział 3"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 3",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_050.jpg",
+							"description": "Rozdział 3 – strona 30"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 3",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_051.jpg",
+							"description": "Rozdział 3 – strona 31"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 3",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_052.jpg",
+							"description": "Rozdział 3 – strona 32"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 3",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_053.jpg",
+							"description": "Rozdział 3 – strona 33"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 3",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_054.jpg",
+							"description": "Rozdział 3 – strona 34"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 3",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_055.jpg",
+							"description": "Rozdział 3 – strona 35"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 3",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_056.jpg",
+							"description": "Rozdział 3 – strona 36"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 3",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_057.jpg",
+							"description": "Rozdział 3 – strona 37"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 3",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_058.jpg",
+							"description": "Rozdział 3 – strona 38"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 3",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_059.jpg",
+							"description": "Rozdział 3 – strona 39"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 3",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_060.jpg",
+							"description": "Rozdział 3 – strona 40"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 3",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_061.jpg",
+							"description": "Rozdział 3 – strona 41"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 3",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_062.jpg",
+							"description": "Rozdział 3 – strona 42"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 3",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_063.jpg",
+							"description": "Rozdział 3 – strona 43"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 3",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_064.jpg",
+							"description": "Rozdział 3 – strona 44"
+						}
+					]
+				},
+				{
+					"title": "Rozdział 4 – Ogólna strategia",
+					"type": "inline-folder",
+					"items": [
+						{
+							"title": "Poradnik Prima Guide – rozdział 4",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_065.jpg",
+							"description": "Rozdział 4"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 4",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_066.jpg",
+							"description": "Rozdział 4 – strona 46"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 4",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_067.jpg",
+							"description": "Rozdział 4 – strona 47"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 4",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_068.jpg",
+							"description": "Rozdział 4 – strona 48"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 4",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_069.jpg",
+							"description": "Rozdział 4 – strona 49"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 4",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_070.jpg",
+							"description": "Rozdział 4 – strona 50"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 4",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_071.jpg",
+							"description": "Rozdział 4 – strona 51"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 4",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_072.jpg",
+							"description": "Rozdział 4 – strona 52"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 4",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_073.jpg",
+							"description": "Rozdział 4 – strona 53"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 4",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_074.jpg",
+							"description": "Rozdział 4 – strona 54"
+						}
+					]
+				},
+				{
+					"title": "Rozdział 5 – Misja szkoleniowa i Posiadłość Lorda Bafforda",
+					"type": "inline-folder",
+					"items": [
+						{
+							"title": "Poradnik Prima Guide – rozdział 5",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_075.jpg",
+							"description": "Rozdział 5"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 5",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_076.jpg",
+							"description": "Rozdział 5 – strona 56"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 5",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_077.jpg",
+							"description": "Rozdział 5 – strona 57"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 5",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_078.jpg",
+							"description": "Rozdział 5 – strona 58"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 5",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_079.jpg",
+							"description": "Rozdział 5 – strona 59"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 5",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_080.jpg",
+							"description": "Rozdział 5 – strona 60"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 5",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_081.jpg",
+							"description": "Rozdział 5 – strona 61"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 5",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_082.jpg",
+							"description": "Rozdział 5 – strona 62"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 5",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_083.jpg",
+							"description": "Rozdział 5 – strona 63"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 5",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_084.jpg",
+							"description": "Rozdział 5 – strona 64"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 5",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_085.jpg",
+							"description": "Rozdział 5 – strona 65"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 5",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_086.jpg",
+							"description": "Rozdział 5 – strona 66"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 5",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_087.jpg",
+							"description": "Rozdział 5 – strona 67"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 5",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_088.jpg",
+							"description": "Rozdział 5 – strona 68"
+						}
+					]
+				},
+				{
+					"title": "Rozdział 6 – Ucieczka z Więzienia Rozpadlin",
+					"type": "inline-folder",
+					"items": [
+						{
+							"title": "Poradnik Prima Guide – rozdział 6",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_089.jpg",
+							"description": "Rozdział 6"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 6",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_090.jpg",
+							"description": "Rozdział 6 – strona 70"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 6",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_091.jpg",
+							"description": "Rozdział 6 – strona 71"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 6",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_092.jpg",
+							"description": "Rozdział 6 – strona 72"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 6",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_093.jpg",
+							"description": "Rozdział 6 – strona 73"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 6",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_094.jpg",
+							"description": "Rozdział 6 – strona 74"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 6",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_095.jpg",
+							"description": "Rozdział 6 – strona 75"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 6",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_096.jpg",
+							"description": "Rozdział 6 – strona 76"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 6",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_097.jpg",
+							"description": "Rozdział 6 – strona 77"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 6",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_098.jpg",
+							"description": "Rozdział 6 – strona 78"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 6",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_099.jpg",
+							"description": "Rozdział 6 – strona 79"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 6",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_100.jpg",
+							"description": "Rozdział 6 – strona 80"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 6",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_101.jpg",
+							"description": "Rozdział 6 – strona 81"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 6",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_102.jpg",
+							"description": "Rozdział 6 – strona 82"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 6",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_103.jpg",
+							"description": "Rozdział 6 – strona 83"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 6",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_104.jpg",
+							"description": "Rozdział 6 – strona 84"
+						}
+					]
+				},
+				{
+					"title": "Rozdział 7 – W głąb Kościeliska",
+					"type": "inline-folder",
+					"items": [
+						{
+							"title": "Poradnik Prima Guide – rozdział 7",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_105.jpg",
+							"description": "Rozdział 7"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 7",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_106.jpg",
+							"description": "Rozdział 7 – strona 86"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 7",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_107.jpg",
+							"description": "Rozdział 7 – strona 87"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 7",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_108.jpg",
+							"description": "Rozdział 7 – strona 88"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 7",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_109.jpg",
+							"description": "Rozdział 7 – strona 89"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 7",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_110.jpg",
+							"description": "Rozdział 7 – strona 90"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 7",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_111.jpg",
+							"description": "Rozdział 7 – strona 91"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 7",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_112.jpg",
+							"description": "Rozdział 7 – strona 92"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 7",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_113.jpg",
+							"description": "Rozdział 7 – strona 93"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 7",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_114.jpg",
+							"description": "Rozdział 7 – strona 94"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 7",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_115.jpg",
+							"description": "Rozdział 7 – strona 95"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 7",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_116.jpg",
+							"description": "Rozdział 7 – strona 96"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 7",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_117.jpg",
+							"description": "Rozdział 7 – strona 97"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 7",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_118.jpg",
+							"description": "Rozdział 7 – strona 98"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 7",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_119.jpg",
+							"description": "Rozdział 7 – strona 99"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 7",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_120.jpg",
+							"description": "Rozdział 7 – strona 100"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 7",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_121.jpg",
+							"description": "Rozdział 7 – strona 101"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 7",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_122.jpg",
+							"description": "Rozdział 7 – strona 102"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 7",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_123.jpg",
+							"description": "Rozdział 7 – strona 103"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 7",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_124.jpg",
+							"description": "Rozdział 7 – strona 104"
+						}
+					]
+				},
+				{
+					"title": "Rozdział 8 – Skrytobójcy",
+					"type": "inline-folder",
+					"items": [
+						{
+							"title": "Poradnik Prima Guide – rozdział 8",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_125.jpg",
+							"description": "Rozdział 8"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 8",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_126.jpg",
+							"description": "Rozdział 8 – strona 106"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 8",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_127.jpg",
+							"description": "Rozdział 8 – strona 107"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 8",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_128.jpg",
+							"description": "Rozdział 8 – strona 108"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 8",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_129.jpg",
+							"description": "Rozdział 8 – strona 109"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 8",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_130.jpg",
+							"description": "Rozdział 8 – strona 110"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 8",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_131.jpg",
+							"description": "Rozdział 8 – strona 111"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 8",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_132.jpg",
+							"description": "Rozdział 8 – strona 112"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 8",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_133.jpg",
+							"description": "Rozdział 8 – strona 113"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 8",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_134.jpg",
+							"description": "Rozdział 8 – strona 114"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 8",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_135.jpg",
+							"description": "Rozdział 8 – strona 115"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 8",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_136.jpg",
+							"description": "Rozdział 8 – strona 116"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 8",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_137.jpg",
+							"description": "Rozdział 8 – strona 117"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 8",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_138.jpg",
+							"description": "Rozdział 8 – strona 118"
+						}
+					]
+				},
+				{
+					"title": "Rozdział 9 – Miecz",
+					"type": "inline-folder",
+					"items": [
+						{
+							"title": "Poradnik Prima Guide – rozdział 9",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_139.jpg",
+							"description": "Rozdział 9"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 9",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_140.jpg",
+							"description": "Rozdział 9 – strona 120"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 9",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_141.jpg",
+							"description": "Rozdział 9 – strona 121"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 9",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_142.jpg",
+							"description": "Rozdział 9 – strona 122"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 9",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_143.jpg",
+							"description": "Rozdział 9 – strona 123"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 9",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_144.jpg",
+							"description": "Rozdział 9 – strona 124"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 9",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_145.jpg",
+							"description": "Rozdział 9 – strona 125"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 9",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_146.jpg",
+							"description": "Rozdział 9 – strona 126"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 9",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_147.jpg",
+							"description": "Rozdział 9 – strona 127"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 9",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_148.jpg",
+							"description": "Rozdział 9 – strona 128"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 9",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_149.jpg",
+							"description": "Rozdział 9 – strona 129"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 9",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_150.jpg",
+							"description": "Rozdział 9 – strona 130"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 9",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_151.jpg",
+							"description": "Rozdział 9 – strona 131"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 9",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_152.jpg",
+							"description": "Rozdział 9 – strona 132"
+						}
+					]
+				},
+				{
+					"title": "Rozdział 10 – Nawiedzona Katedra",
+					"type": "inline-folder",
+					"items": [
+						{
+							"title": "Poradnik Prima Guide – rozdział 10",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_153.jpg",
+							"description": "Rozdział 10"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 10",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_154.jpg",
+							"description": "Rozdział 10 – strona 134"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 10",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_155.jpg",
+							"description": "Rozdział 10 – strona 135"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 10",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_156.jpg",
+							"description": "Rozdział 10 – strona 136"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 10",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_157.jpg",
+							"description": "Rozdział 10 – strona 137"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 10",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_158.jpg",
+							"description": "Rozdział 10 – strona 138"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 10",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_159.jpg",
+							"description": "Rozdział 10 – strona 139"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 10",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_160.jpg",
+							"description": "Rozdział 10 – strona 140"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 10",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_161.jpg",
+							"description": "Rozdział 10 – strona 141"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 10",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_162.jpg",
+							"description": "Rozdział 10 – strona 142"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 10",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_163.jpg",
+							"description": "Rozdział 10 – strona 143"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 10",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_164.jpg",
+							"description": "Rozdział 10 – strona 144"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 10",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_165.jpg",
+							"description": "Rozdział 10 – strona 145"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 10",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_166.jpg",
+							"description": "Rozdział 10 – strona 146"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 10",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_167.jpg",
+							"description": "Rozdział 10 – strona 147"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 10",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_168.jpg",
+							"description": "Rozdział 10 – strona 148"
+						}
+					]
+				},
+				{
+					"title": "Rozdział 11 – Zaginione Miasto",
+					"type": "inline-folder",
+					"items": [
+						{
+							"title": "Poradnik Prima Guide – rozdział 11",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_169.jpg",
+							"description": "Rozdział 11"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 11",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_170.jpg",
+							"description": "Rozdział 11 – strona 150"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 11",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_171.jpg",
+							"description": "Rozdział 11 – strona 151"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 11",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_172.jpg",
+							"description": "Rozdział 11 – strona 152"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 11",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_173.jpg",
+							"description": "Rozdział 11 – strona 153"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 11",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_174.jpg",
+							"description": "Rozdział 11 – strona 154"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 11",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_175.jpg",
+							"description": "Rozdział 11 – strona 155"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 11",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_176.jpg",
+							"description": "Rozdział 11 – strona 156"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 11",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_177.jpg",
+							"description": "Rozdział 11 – strona 157"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 11",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_178.jpg",
+							"description": "Rozdział 11 – strona 158"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 11",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_179.jpg",
+							"description": "Rozdział 11 – strona 159"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 11",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_180.jpg",
+							"description": "Rozdział 11 – strona 160"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 11",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_181.jpg",
+							"description": "Rozdział 11 – strona 161"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 11",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_182.jpg",
+							"description": "Rozdział 11 – strona 162"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 11",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_183.jpg",
+							"description": "Rozdział 11 – strona 163"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 11",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_184.jpg",
+							"description": "Rozdział 11 – strona 164"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 11",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_185.jpg",
+							"description": "Rozdział 11 – strona 165"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 11",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_186.jpg",
+							"description": "Rozdział 11 – strona 166"
+						}
+					]
+				},
+				{
+					"title": "Rozdział 12 – W przebraniu",
+					"type": "inline-folder",
+					"items": [
+						{
+							"title": "Poradnik Prima Guide – rozdział 12",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_187.jpg",
+							"description": "Rozdział 12"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 12",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_188.jpg",
+							"description": "Rozdział 12 – strona 168"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 12",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_189.jpg",
+							"description": "Rozdział 12 – strona 169"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 12",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_190.jpg",
+							"description": "Rozdział 12 – strona 170"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 12",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_191.jpg",
+							"description": "Rozdział 12 – strona 171"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 12",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_192.jpg",
+							"description": "Rozdział 12 – strona 172"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 12",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_193.jpg",
+							"description": "Rozdział 12 – strona 173"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 12",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_194.jpg",
+							"description": "Rozdział 12 – strona 174"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 12",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_195.jpg",
+							"description": "Rozdział 12 – strona 175"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 12",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_196.jpg",
+							"description": "Rozdział 12 – strona 176"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 12",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_197.jpg",
+							"description": "Rozdział 12 – strona 177"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 12",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_198.jpg",
+							"description": "Rozdział 12 – strona 178"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 12",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_199.jpg",
+							"description": "Rozdział 12 – strona 179"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 12",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_200.jpg",
+							"description": "Rozdział 12 – strona 180"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 12",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_201.jpg",
+							"description": "Rozdział 12 – strona 181"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 12",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_202.jpg",
+							"description": "Rozdział 12 – strona 182"
+						}
+					]
+				},
+				{
+					"title": "Rozdział 13 – Powrót do Katedry",
+					"type": "inline-folder",
+					"items": [
+						{
+							"title": "Poradnik Prima Guide – rozdział 13",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_203.jpg",
+							"description": "Rozdział 13"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 13",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_204.jpg",
+							"description": "Rozdział 13 – strona 184"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 13",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_205.jpg",
+							"description": "Rozdział 13 – strona 185"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 13",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_206.jpg",
+							"description": "Rozdział 13 – strona 186"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 13",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_207.jpg",
+							"description": "Rozdział 13 – strona 187"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 13",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_208.jpg",
+							"description": "Rozdział 13 – strona 188"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 13",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_209.jpg",
+							"description": "Rozdział 13 – strona 189"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 13",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_210.jpg",
+							"description": "Rozdział 13 – strona 190"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 13",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_211.jpg",
+							"description": "Rozdział 13 – strona 191"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 13",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_212.jpg",
+							"description": "Rozdział 13 – strona 192"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 13",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_213.jpg",
+							"description": "Rozdział 13 – strona 193"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 13",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_214.jpg",
+							"description": "Rozdział 13 – strona 194"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 13",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_215.jpg",
+							"description": "Rozdział 13 – strona 195"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 13",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_216.jpg",
+							"description": "Rozdział 13 – strona 196"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 13",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_217.jpg",
+							"description": "Rozdział 13 – strona 197"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 13",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_218.jpg",
+							"description": "Rozdział 13 – strona 198"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 13",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_219.jpg",
+							"description": "Rozdział 13 – strona 199"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 13",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_220.jpg",
+							"description": "Rozdział 13 – strona 200"
+						}
+					]
+				},
+				{
+					"title": "Rozdział 14 – Uciekaj!",
+					"type": "inline-folder",
+					"items": [
+						{
+							"title": "Poradnik Prima Guide – rozdział 13",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_221.jpg",
+							"description": "Rozdział 14"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 14",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_222.jpg",
+							"description": "Rozdział 14 – strona 202"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 14",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_223.jpg",
+							"description": "Rozdział 14 – strona 203"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 14",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_224.jpg",
+							"description": "Rozdział 14 – strona 204"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 14",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_225.jpg",
+							"description": "Rozdział 14 – strona 205"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 14",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_226.jpg",
+							"description": "Rozdział 14 – strona 206"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 14",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_227.jpg",
+							"description": "Rozdział 14 – strona 207"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 14",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_228.jpg",
+							"description": "Rozdział 14 – strona 208"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 14",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_229.jpg",
+							"description": "Rozdział 14 – strona 209"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 14",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_230.jpg",
+							"description": "Rozdział 14 – strona 210"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 14",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_231.jpg",
+							"description": "Rozdział 14 – strona 211"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 14",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_232.jpg",
+							"description": "Rozdział 14 – strona 212"
+						}
+					]
+				},
+				{
+					"title": "Rozdział 15 – Niespodziewani sojusznicy",
+					"type": "inline-folder",
+					"items": [
+						{
+							"title": "Poradnik Prima Guide – rozdział 15",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_233.jpg",
+							"description": "Rozdział 15"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 15",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_234.jpg",
+							"description": "Rozdział 15 – strona 214"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 15",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_235.jpg",
+							"description": "Rozdział 15 – strona 215"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 15",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_236.jpg",
+							"description": "Rozdział 15 – strona 216"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 15",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_237.jpg",
+							"description": "Rozdział 15 – strona 217"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 15",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_238.jpg",
+							"description": "Rozdział 15 – strona 218"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 15",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_239.jpg",
+							"description": "Rozdział 15 – strona 219"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 15",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_240.jpg",
+							"description": "Rozdział 15 – strona 220"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 15",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_241.jpg",
+							"description": "Rozdział 15 – strona 221"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 15",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_242.jpg",
+							"description": "Rozdział 15 – strona 222"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 15",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_243.jpg",
+							"description": "Rozdział 15 – strona 223"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 15",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_244.jpg",
+							"description": "Rozdział 15 – strona 224"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 15",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_245.jpg",
+							"description": "Rozdział 15 – strona 225"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 15",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_246.jpg",
+							"description": "Rozdział 15 – strona 226"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 15",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_247.jpg",
+							"description": "Rozdział 15 – strona 227"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 15",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_248.jpg",
+							"description": "Rozdział 15 – strona 228"
+						}
+					]
+				},
+				{
+					"title": "Rozdział 16 – W Paszczy Chaosu",
+					"type": "inline-folder",
+					"items": [
+						{
+							"title": "Poradnik Prima Guide – rozdział 16",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_249.jpg",
+							"description": "Rozdział 16"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 16",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_250.jpg",
+							"description": "Rozdział 16 – strona 230"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 16",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_251.jpg",
+							"description": "Rozdział 16 – strona 231"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 16",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_252.jpg",
+							"description": "Rozdział 16 – strona 232"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 16",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_253.jpg",
+							"description": "Rozdział 16 – strona 233"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 16",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_254.jpg",
+							"description": "Rozdział 16 – strona 234"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 16",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_255.jpg",
+							"description": "Rozdział 16 – strona 235"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 16",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_256.jpg",
+							"description": "Rozdział 16 – strona 236"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 16",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_257.jpg",
+							"description": "Rozdział 16 – strona 237"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 16",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_258.jpg",
+							"description": "Rozdział 16 – strona 238"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 16",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_259.jpg",
+							"description": "Rozdział 16 – strona 239"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 16",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_260.jpg",
+							"description": "Rozdział 16 – strona 240"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 16",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_261.jpg",
+							"description": "Rozdział 16 – strona 241"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 16",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_262.jpg",
+							"description": "Rozdział 16 – strona 242"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 16",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_263.jpg",
+							"description": "Rozdział 16 – strona 243"
+						},
+						{
+							"title": "Poradnik Prima Guide – rozdział 16",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_264.jpg",
+							"description": "Rozdział 16 – strona 244"
+						}
+					]
+				},
+				{
+					"title": "Dodatek",
+					"type": "inline-folder",
+					"items": [
+						{
+							"title": "Poradnik Prima Guide – dodatek",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_265.jpg",
+							"description": "Dodatek"
+						},
+						{
+							"title": "Poradnik Prima Guide – dodatek",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_266.jpg",
+							"description": "Dodatek – strona 266"
+						},
+						{
+							"title": "Poradnik Prima Guide – dodatek",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_267.jpg",
+							"description": "Dodatek – strona 267"
+						},
+						{
+							"title": "Poradnik Prima Guide – dodatek",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_268.jpg",
+							"description": "Dodatek – strona 268"
+						},
+						{
+							"title": "Poradnik Prima Guide – dodatek",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_269.jpg",
+							"description": "Dodatek – strona 269"
+						},
+						{
+							"title": "Poradnik Prima Guide – dodatek",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_270.jpg",
+							"description": "Dodatek – strona 270"
+						},
+						{
+							"title": "Poradnik Prima Guide – dodatek",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_271.jpg",
+							"description": "Dodatek – strona 271"
+						},
+						{
+							"title": "Poradnik Prima Guide – dodatek",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_272.jpg",
+							"description": "Dodatek – strona 272"
+						},
+						{
+							"title": "Poradnik Prima Guide – dodatek",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_273.jpg",
+							"description": "Dodatek – strona 273"
+						},
+						{
+							"title": "Poradnik Prima Guide – dodatek",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_274.jpg",
+							"description": "Dodatek – strona 274"
+						},
+						{
+							"title": "Poradnik Prima Guide – dodatek",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_275.jpg",
+							"description": "Dodatek – strona 275"
+						},
+						{
+							"title": "Poradnik Prima Guide – dodatek",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_276.jpg",
+							"description": "Dodatek – strona 276"
+						},
+						{
+							"title": "Poradnik Prima Guide – dodatek",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_277.jpg",
+							"description": "Dodatek – strona 277"
+						},
+						{
+							"title": "Poradnik Prima Guide – dodatek",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_278.jpg",
+							"description": "Dodatek – strona 278"
+						},
+						{
+							"title": "Poradnik Prima Guide – dodatek",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_279.jpg",
+							"description": "Dodatek – strona 279"
+						},
+						{
+							"title": "Poradnik Prima Guide – dodatek",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_280.jpg",
+							"description": "Dodatek – strona 280"
+						},
+						{
+							"title": "Poradnik Prima Guide – dodatek",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_281.jpg",
+							"description": "Dodatek – strona 281"
+						},
+						{
+							"title": "Poradnik Prima Guide – dodatek",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_282.jpg",
+							"description": "Dodatek – strona 282"
+						},
+						{
+							"title": "Poradnik Prima Guide – dodatek",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_283.jpg",
+							"description": "Dodatek – strona 283"
+						},
+						{
+							"title": "Poradnik Prima Guide – dodatek",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_284.jpg",
+							"description": "Dodatek – strona 284"
+						},
+						{
+							"title": "Poradnik Prima Guide – dodatek",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_285.jpg",
+							"description": "Dodatek – strona 285"
+						},
+						{
+							"title": "Poradnik Prima Guide – dodatek",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_286.jpg",
+							"description": "Dodatek – strona 286"
+						},
+						{
+							"title": "Poradnik Prima Guide – dodatek",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_287.jpg",
+							"description": "Dodatek – strona 287"
+						},
+						{
+							"title": "Poradnik Prima Guide – dodatek",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_288.jpg",
+							"description": "Dodatek – strona 288"
+						},
+						{
+							"title": "Poradnik Prima Guide – tylna okładka",
+							"type": "image",
+							"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_Back.jpg",
+							"description": "Tylna okładka"
+						}
+					]
+				}
+			]
+		},
+		{
+			"title": "Poradnik Prima Guide do Thief Gold",
+			"type": "folder",
+			"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_Gold_PrimaGuide_cover.jpg",
+			"description": "Poradnik Prima Guide do Thief Gold",
+			"items": [
+				{
+					"title": "Poradnik Prima Guide do Thief Gold – przód",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_Gold_PrimaGuide_000.jpg",
+					"description": "Przednia okładka"
+				},
+				{
+					"title": "Poradnik Prima Guide do Thief Gold – tył",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_Gold_PrimaGuide_Back.jpg",
+					"description": "Tylna okładka"
+				}
+			]
+		}
+	]
+}

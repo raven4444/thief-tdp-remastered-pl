@@ -1,5 +1,45 @@
 # Changelog
 
+## 1.3 — 2026-12-05
+
+### Tłumaczenie
+
+- Polskie napisy do filmów (`movies\*_pl.srt`): odprawy misji 1–7 i 9–17
+  oraz przerywniki `cs06`, `cs11`, `cs14`. Tekst odczytany z napisów wypalonych
+  w filmach *Thief Antologia*, łącznie z cytatami z plansz na początku odpraw
+  i kwestiami, których brakuje w angielskich napisach remastera.
+  „Strażnik” (Keeper) zmieniony na „Opiekun”, jak w reszcie spolszczenia.
+- Skarbiec (Vault) po polsku: nazwy działów, opisy grafik, wydań, czasopism,
+  filmów i nieużywanych kwestii głosowych (3202 teksty). Kwestie, które są
+  w grze, mają tekst z polskich napisów. Działa tylko przy języku polskim.
+- Tytuł misji 1 zmieniony na „Szkolenie Opiekuna”.
+- Ekran ostrzeżenia o epilepsji przy starcie gry po polsku (tylko przy języku
+  polskim).
+- Poprawione napisy: 6 kwestii, które zostały po angielsku (m.in. Młotodzierżcy
+  przy świeczniku w „W przebraniu”), błędne tłumaczenia (m.in. błogosławieństwa
+  Młotodzierżców, „Jestem nietknięty”, „Nie ma łyżki”) i literówki
+  („Murus”, „Ramireza”).
+
+### Narzędzia
+
+- `gamefiles/` — luźne pliki kopiowane 1:1 do folderu gry.
+- `tools/movies/` — wykrywanie wypalonych napisów w filmach Antologii
+  i składanie plików `.srt`.
+- `tools/vault/` — tłumaczenie Skarbca (tabela EN→PL, generowanie JSON-ów).
+- `tools/warn/` — polski ekran ostrzeżenia o epilepsji.
+
+### Zmiany
+
+- Hook montuje dodatkowo `lang\<język>\*.kpf` według języka gry (`g_language`
+  z `kexengine.cfg`) — miejsce na pliki, które mają być polskie tylko przy
+  języku polskim (Skarbiec).
+- Mapy misji przeniesione do podfolderu języka polskiego
+  (`intrface/missN/pl/` zamiast `english/`): polskie mapy pokazują się tylko
+  przy języku polskim, po przełączeniu gry na angielski wracają oryginalne.
+- To samo dla znaków w więzieniu Cragscleft (`fam/mine/pl/`, `fam/_ND/mine/pl/`).
+  Pozostałe tekstury nie mają podfolderów języka i są polskie niezależnie
+  od wybranego języka.
+
 ## 1.2 — 2026-12-05
 
 ### Tłumaczenie

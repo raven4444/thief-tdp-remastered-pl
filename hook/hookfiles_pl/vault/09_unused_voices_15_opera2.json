@@ -1,0 +1,131 @@
+{
+	"$schema": "./vault_schema.json",
+	"items": [
+		{
+			"title": "Kung Fu 1",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Opera2_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Opera2/kungfuA1.wav",
+			"description": "kungfuA1.wav Nieużywane efekty dźwiękowe „Kungfu”."
+		},
+		{
+			"title": "Kung Fu 2",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Opera2_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Opera2/kungfuA2.wav",
+			"description": "kungfuA2.wav. Nieużywane efekty dźwiękowe „Kungfu”."
+		},
+		{
+			"title": "Kung Fu 3",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Opera2_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Opera2/kungfuA3.wav",
+			"description": "kungfuA3.wav. Nieużywane efekty dźwiękowe „Kungfu”."
+		},
+		{
+			"title": "Kung Fu 4",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Opera2_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Opera2/kungfuA4.wav",
+			"description": "kungfuA4.wav. Nieużywane efekty dźwiękowe „Kungfu”."
+		},
+		{
+			"title": "Kung Fu 5",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Opera2_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Opera2/kungfuA5.wav",
+			"description": "kungfuA5.wav. Nieużywane efekty dźwiękowe „Kungfu”."
+		},
+		{
+			"title": "Kung Fu 6",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Opera2_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Opera2/kungfuA6.wav",
+			"description": "kungfuA6.wav. Nieużywane efekty dźwiękowe „Kungfu”."
+		},
+		{
+			"title": "Kung Fu 7",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Opera2_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Opera2/kungfuA7.wav",
+			"description": "kungfuA7.wav. Nieużywane efekty dźwiękowe „Kungfu”."
+		},
+		{
+			"title": "„Bijcie na alarm!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Opera2_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Opera2/op2alma1.wav",
+			"description": "op2alma1.wav. Na pewnym etapie prac przeciwnicy mogli wzywać się nawzajem do uruchomienia alarmu, jeśli był w pobliżu."
+		},
+		{
+			"title": "„Oof...”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Opera2_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Opera2/op2diea3.wav",
+			"description": "op2diea3.wav. Nieużywana kwestia „cicha śmierć”."
+		},
+		{
+			"title": "„Aaargh!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Opera2_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Opera2/op2diec3.wav",
+			"description": "op2diec3.wav. Nieużywana kwestia „głośna śmierć”."
+		},
+		{
+			"title": "„Co za bałagan! Straż!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Opera2_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Opera2/op2lar_1.wav",
+			"description": "op2lar_1.wav. Nieużywane kwestie na wypadek odkrycia czegoś."
+		},
+		{
+			"title": "„Cóż to za włamanie? Straż!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Opera2_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Opera2/op2mis_1.wav",
+			"description": "op2mis_1.wav. Postacie mogły komentować brak przedmiotów, ale wygląda na to, że nigdy tego nie robią."
+		},
+		{
+			"title": "„Okradziony, mówię ci! Gdzieś tu jest włamywacz!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Opera2_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Opera2/op2rmis1.wav",
+			"description": "op2rmis1.wav. Postacie mogły komentować brak przedmiotów, ale wygląda na to, że nigdy tego nie robią."
+		},
+		{
+			"title": "„Pomocy! Między nami jest łotr!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Opera2_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Opera2/op2sec_1.wav",
+			"description": "op2sec_1.wav. Nieużywane kwestie na wypadek wykrycia włamania."
+		},
+		{
+			"title": "„Hmmm... Dziwne.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Opera2_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Opera2/op2sma_1.wav",
+			"description": "op2sma_1.wav. Rzadko słyszane kwestie na wypadek odkrycia czegoś."
+		},
+		{
+			"title": "„Natknęłam się na niego!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Opera2_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Opera2/op2telc1.wav",
+			"description": "op2telc1.wav. Kwestie informujące straż o ponownym znalezieniu gracza, słyszane rzadko, o ile w ogóle."
+		},
+		{
+			"title": "„Straż! Tu jest!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Opera2_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Opera2/op2telc2.wav",
+			"description": "op2telc2.wav. Kwestie informujące straż o ponownym znalezieniu gracza, słyszane rzadko, o ile w ogóle."
+		},
+		{
+			"title": "„Czy mogłabym wziąć pański płaszcz? Momencik... Pomocy! Złodziej!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Opera2_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Opera2/op212700.wav",
+			"description": "op212700.wav. Kwestia prawdopodobnie przeznaczona dla szatniarki, ale nigdy nieużyta."
+		}
+	]
+}

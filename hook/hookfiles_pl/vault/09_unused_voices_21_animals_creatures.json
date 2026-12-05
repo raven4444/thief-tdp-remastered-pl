@@ -1,0 +1,40 @@
+{
+	"$schema": "./vault_schema.json",
+	"items": [
+		{
+			"title": "Burrick: atak fizyczny (1)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Burrick_icon.png",
+			"sound": "/vault/Sounds/Characters/Burrick/BK1ATT_1.WAV",
+			"description": "BK1ATT_1.WAV. W ostatecznej wersji gry burricki nie atakują fizycznie, ale odgłosy tych ataków wciąż są w plikach gry."
+		},
+		{
+			"title": "Burrick: atak fizyczny (2)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Burrick_icon.png",
+			"sound": "/vault/Sounds/Characters/Burrick/BK1ATT_2.WAV",
+			"description": "BK1ATT_2.WAV. W ostatecznej wersji gry burricki nie atakują fizycznie, ale odgłosy tych ataków wciąż są w plikach gry."
+		},
+		{
+			"title": "Burrick: atak fizyczny (3)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Burrick_icon.png",
+			"sound": "/vault/Sounds/Characters/Burrick/BK1ATT_3.WAV",
+			"description": "BK1ATT_3.WAV. W ostatecznej wersji gry burricki nie atakują fizycznie, ale odgłosy tych ataków wciąż są w plikach gry."
+		},
+		{
+			"title": "Żabostwór: trafienie przy wysokim zdrowiu (1)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Frog_icon.png",
+			"sound": "/vault/Sounds/Characters/Frog/fb1hhi_1.wav",
+			"description": "fb1hhi_1.wav. Żabostwór ma odgłosy otrzymywania obrażeń, których nie da się usłyszeć w grze, bo ma bardzo mało punktów zdrowia i wybucha przy jakichkolwiek obrażeniach."
+		},
+		{
+			"title": "Żabostwór: trafienie przy wysokim zdrowiu (2)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Frog_icon.png",
+			"sound": "/vault/Sounds/Characters/Frog/fb1hhi_2.wav",
+			"description": "fb1hhi_1.wav. Żabostwór ma odgłosy otrzymywania obrażeń, których nie da się usłyszeć w grze, bo ma bardzo mało punktów zdrowia i wybucha przy jakichkolwiek obrażeniach."
+		}
+	]
+}

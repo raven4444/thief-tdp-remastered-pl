@@ -1,0 +1,187 @@
+{
+	"$schema": "./vault_schema.json",
+	"items": [
+		{
+			"title": "„Wszcząć alarm!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard2/SG2ALMA1.WAV",
+			"description": "SG2ALMA1.WAV. Na pewnym etapie prac przeciwnicy mogli wzywać się nawzajem do uruchomienia alarmu, jeśli taki był w pobliżu."
+		},
+		{
+			"title": "„Biegiem, wszcząć alarm!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard2/SG2ALMA2.WAV",
+			"description": "SG2ALMA2.WAV. Na pewnym etapie prac przeciwnicy mogli wzywać się nawzajem do uruchomienia alarmu, jeśli taki był w pobliżu."
+		},
+		{
+			"title": "„Na alarm!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard2/SG2ALMA3.WAV",
+			"description": "SG2ALMA3.WAV. Na pewnym etapie prac przeciwnicy mogli wzywać się nawzajem do uruchomienia alarmu, jeśli taki był w pobliżu."
+		},
+		{
+			"title": "„Szybko! Wszcząć alarm!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard2/SG2ALMW1.WAV",
+			"description": "SG2ALMW1.WAV. Na pewnym etapie prac przeciwnicy mogli wzywać się nawzajem do uruchomienia alarmu, jeśli taki był w pobliżu."
+		},
+		{
+			"title": "„Bijcie na alarm!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard2/SG2ALMW2.WAV",
+			"description": "SG2ALMW2.WAV. Na pewnym etapie prac przeciwnicy mogli wzywać się nawzajem do uruchomienia alarmu, jeśli taki był w pobliżu."
+		},
+		{
+			"title": "„Przegrywa!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard2/SG2ATWW1.WAV",
+			"description": "SG2ATWW1.WAV. Kwestie nagrano na wypadek, gdy przeciwnik zablokuje cios miecza Garretta, ale wygląda na to, że nigdy się nie uruchamiają."
+		},
+		{
+			"title": "„Lepiej spróbuj raz jeszcze!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard2/SG2BLK_1.WAV",
+			"description": "SG2BLK_1.WAV. Kwestie nagrano na wypadek, gdy przeciwnik zablokuje cios miecza Garretta, ale wygląda na to, że nigdy nie są używane."
+		},
+		{
+			"title": "„Musisz być szybszy, niż to!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard2/SG2BLK_2.WAV",
+			"description": "SG2BLK_2.WAV. Kwestie nagrano na wypadek, gdy przeciwnik zablokuje cios miecza Garretta, ale wygląda na to, że nigdy nie są używane."
+		},
+		{
+			"title": "„Nie dzisiaj, koleżko!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard2/SG2BLK_3.WAV",
+			"description": "SG2BLK_3.WAV. Kwestie nagrano na wypadek, gdy przeciwnik zablokuje cios miecza Garretta, ale wygląda na to, że nigdy nie są używane."
+		},
+		{
+			"title": "Nucenie z pogłosem (1)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard2/SG2HUM1.WAV",
+			"description": "SG2HUM1.WAV. Różne melodie nucone w miejscu z silnym pogłosem."
+		},
+		{
+			"title": "Nucenie z pogłosem (2)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard2/SG2HUM2.WAV",
+			"description": "SG2HUM2.WAV. Różne melodie nucone w miejscu z silnym pogłosem."
+		},
+		{
+			"title": "Nucenie z pogłosem (3)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard2/SG2HUM3.WAV",
+			"description": "SG2HUM3.WAV. Różne melodie nucone w miejscu z silnym pogłosem."
+		},
+		{
+			"title": "„Spójrz na to! Ratunku! Tędy!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard2/SG2LAR_1.WAV",
+			"description": "SG2LAR_1.WAV. Nieużywane kwestie wypowiadane po odkryciu czegoś niepokojącego."
+		},
+		{
+			"title": "„Co do diabła? Kto to był? Ratunku!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard2/SG2LAR_2.WAV",
+			"description": "SG2LAR_2.WAV. Nieużywane kwestie wypowiadane po odkryciu czegoś niepokojącego."
+		},
+		{
+			"title": "„Co to wszystko ma znaczyć?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard2/SG2LAR_3.WAV",
+			"description": "SG2LAR_3.WAV. Nieużywane kwestie wypowiadane po odkryciu czegoś niepokojącego."
+		},
+		{
+			"title": "„Hej - hep - przyjacielu! Co się dzieje się?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard2/Sg2m02d1.wav",
+			"description": "Sg2m02d1.wav. Kwestia pijanego strażnika. Nieużywana, ale przywrócona w remasterze."
+		},
+		{
+			"title": "„Świetnie. Pana nie ma, reszta pewnie dobrze się bawi na górze... a ja utknąłem tu na dole i pilnuję piwa... zamiast je pić!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard2/Sg2m0201.wav",
+			"description": "Sg2m0201.wav. „Świetnie. Pana nie ma, reszta pewnie dobrze się bawi na górze... a ja utknąłem tu na dole i pilnuję piwa... zamiast je pić!”"
+		},
+		{
+			"title": "„Bandyci! Pomocy!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard2/Sg2m0202.wav",
+			"description": "Sg2m0202.wav. Kwestia o trwającym ataku, prawdopodobnie nigdy nieużywana."
+		},
+		{
+			"title": "„Gdzie mógł czmychnąć? Złodziej, złodziej!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard2/SG2MIS_1.WAV",
+			"description": "SG2MIS_1.WAV. Strażnicy mogli komentować brak przedmiotów w świecie gry, ale wygląda na to, że nigdy tego nie robią."
+		},
+		{
+			"title": "„Gdzie berło?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard2/SG2MIS_2.WAV",
+			"description": "SG2MIS_2.WAV. Strażnicy mogli komentować brak przedmiotów w świecie gry, ale wygląda na to, że nigdy tego nie robią."
+		},
+		{
+			"title": "„Niedobrze, Gdzie on poszedł?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard2/SG2MIS_3.WAV",
+			"description": "SG2MIS_3.WAV. Strażnicy mogli komentować brak przedmiotów w świecie gry, ale wygląda na to, że nigdy tego nie robią."
+		},
+		{
+			"title": "„Złodziej! Miecz zaginął!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard2/SG2MIS_4.WAV",
+			"description": "SG2MIS_4.WAV. Strażnicy mogli komentować brak przedmiotów w świecie gry, ale wygląda na to, że nigdy tego nie robią."
+		},
+		{
+			"title": "„Rozpuść słowo! Okradziono nas!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard2/SG2RMIS1.WAV",
+			"description": "SG2RMIS1.WAV. Strażnicy mogli komentować brak przedmiotów w świecie gry, ale wygląda na to, że nigdy tego nie robią."
+		},
+		{
+			"title": "„Lord został okradziony! Zodziej w budynku!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard2/SG2RMIS2.WAV",
+			"description": "SG2RMIS2.WAV. Strażnicy mogli komentować brak przedmiotów w świecie gry, ale wygląda na to, że nigdy tego nie robią."
+		},
+		{
+			"title": "„Skradziono berło!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard2/SG2RMIS3.WAV",
+			"description": "SG2RMIS3.WAV. Strażnicy mogli komentować brak przedmiotów w świecie gry, ale wygląda na to, że nigdy tego nie robią."
+		},
+		{
+			"title": "„Dosłownie przed chwilą był tu złodziej!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "vault/Sounds/Characters/Guard2/SG2RMIS4.WAV",
+			"description": "SG2RMIS4.WAV. Strażnicy mogli komentować brak przedmiotów w świecie gry, ale wygląda na to, że nigdy tego nie robią."
+		}
+	]
+}

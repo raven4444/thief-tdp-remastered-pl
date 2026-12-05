@@ -1,0 +1,201 @@
+{
+	"$schema": "./vault_schema.json",
+	"items": [
+		{
+			"title": "Zjawa: podejrzliwość",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Appar_icon.png",
+			"sound": "/vault/Sounds/Characters/Appar/Appa1__2.wav",
+			"description": "Appa1__2.wav. Dziwny, alternatywny odgłos podejrzliwej zjawy."
+		},
+		{
+			"title": "Zjawa: poziom czujności 3 (1)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Appar_icon.png",
+			"sound": "/vault/Sounds/Characters/Appar/appa3__1.wav",
+			"description": "appa3__1.wav. Nieużywany odgłos atakującej zjawy."
+		},
+		{
+			"title": "Zjawa: poziom czujności 3 (2)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Appar_icon.png",
+			"sound": "/vault/Sounds/Characters/Appar/appa3__2.wav",
+			"description": "appa3__2.wav. Nieużywany odgłos atakującej zjawy."
+		},
+		{
+			"title": "Zjawa: poziom czujności 3 (3)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Appar_icon.png",
+			"sound": "/vault/Sounds/Characters/Appar/appa3__3.wav",
+			"description": "appa3__3.wav. Nieużywany odgłos atakującej zjawy."
+		},
+		{
+			"title": "Tajemniczy głos: „Ten, kto pragnie skraść me serce...”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Mystery_icon.png",
+			"sound": "/vault/Sounds/Characters/MISC_VOS/Hh1m0401.wav",
+			"description": "Hh1m0401.wav. Pierwotnie miał być użyty w Kościelisku przy Sercu Mistyka, ale ostatecznie go nie wykorzystano. „Ten, kto pragnie skraść me serce, pierwej musi pokonać me kości.”"
+		},
+		{
+			"title": "Tajemniczy głos: „Moje podziękowanie, nieznajomy.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Goldman_icon.png",
+			"sound": "/vault/Sounds/Characters/MISC_VOS/Gh1gold.wav",
+			"description": "Gh1gold.wav. Miał być odtwarzany po złożeniu złotego szkieletu, ale go wyłączono. Przywrócony w remasterze."
+		},
+		{
+			"title": "Kamienna twarz: złowieszczy śmiech",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/StoneFace_icon.png",
+			"sound": "/vault/Sounds/Characters/MISC_VOS/Fac002.wav",
+			"description": "Fac002.wav. Twarz ostrzegała Garretta, by trzymał się od niej z daleka, a po uruchomieniu pułapki miała się złowieszczo zaśmiać – ten śmiech najwyraźniej nie trafił do gry."
+		},
+		{
+			"title": "Oko: „Jam... Okiem”.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TheEye_icon.png",
+			"sound": "/vault/Sounds/Characters/Eye/EYE03.WAV",
+			"description": "Przemowa Oka o tym, czym jest. Najwyraźniej nigdy nie użyta w ostatecznej wersji gry."
+		},
+		{
+			"title": "Oko: „Biedny Murus. Wciąż ze mną walczy...”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TheEye_icon.png",
+			"sound": "/vault/Sounds/Characters/Eye/EYE07.WAV",
+			"description": "Kwestia o tym, jak Murus wciąż walczy z Okiem."
+		},
+		{
+			"title": "Oko: „Mistrzu! Strzeż się! Coś jest nie tak!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TheEye_icon.png",
+			"sound": "/vault/Sounds/Characters/Eye/EYE09.WAV",
+			"description": "Wyłączona kwestia Oka, która miała paść w komnacie rytualnej."
+		},
+		{
+			"title": "Zombie: spokój (1)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Zombie_icon.png",
+			"sound": "/vault/Sounds/Characters/Zombie/ZM1A0__1.WAV",
+			"description": "ZM1A0__1.WAV. Nieużywane jęki zombie – poziom 0 (spokój)"
+		},
+		{
+			"title": "Zombie: spokój (2)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Zombie_icon.png",
+			"sound": "/vault/Sounds/Characters/Zombie/ZM1A0__2.WAV",
+			"description": "ZM1A0__2.WAV. Nieużywane jęki zombie – poziom 0 (spokój)"
+		},
+		{
+			"title": "Zombie: spokój (3)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Zombie_icon.png",
+			"sound": "/vault/Sounds/Characters/Zombie/ZM1A0__3.WAV",
+			"description": "ZM1A0__3.WAV. Nieużywane jęki zombie – poziom 0 (spokój)"
+		},
+		{
+			"title": "Zombie: spokój (4)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Zombie_icon.png",
+			"sound": "/vault/Sounds/Characters/Zombie/ZM1A0__5.WAV",
+			"description": "ZM1A0__5.WAV. Nieużywane jęki zombie – poziom 0 (spokój)"
+		},
+		{
+			"title": "Zombie: spokój (5)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Zombie_icon.png",
+			"sound": "/vault/Sounds/Characters/Zombie/ZM1A0__6.WAV",
+			"description": "ZM1A0__6.WAV. Nieużywane jęki zombie – poziom 0 (spokój)"
+		},
+		{
+			"title": "Zombie: spokój (6)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Zombie_icon.png",
+			"sound": "/vault/Sounds/Characters/Zombie/ZM1A0__7.WAV",
+			"description": "ZM1A0__7.WAV. Nieużywane jęki zombie – poziom 0 (spokój)"
+		},
+		{
+			"title": "Zombie: spokój (7)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Zombie_icon.png",
+			"sound": "/vault/Sounds/Characters/Zombie/ZM1A0__8.WAV",
+			"description": "ZM1A0__8.WAV. Nieużywane jęki zombie – poziom 0 (spokój)"
+		},
+		{
+			"title": "Zombie: czujność (1)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Zombie_icon.png",
+			"sound": "/vault/Sounds/Characters/Zombie/ZM1ATT_1.WAV",
+			"description": "ZM1ATT_1.WAV. Nieużywane jęki zombie – poziom 1 (podejrzliwość)"
+		},
+		{
+			"title": "Zombie: czujność (2)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Zombie_icon.png",
+			"sound": "/vault/Sounds/Characters/Zombie/ZM1ATT_2.WAV",
+			"description": "ZM1ATT_2.WAV. Nieużywane jęki zombie – poziom 1 (podejrzliwość)"
+		},
+		{
+			"title": "Zombie: czujność (3)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Zombie_icon.png",
+			"sound": "/vault/Sounds/Characters/Zombie/ZM1ATT_3.WAV",
+			"description": "ZM1ATT_3.WAV. Nieużywane jęki zombie – poziom 1 (podejrzliwość)"
+		},
+		{
+			"title": "Zombie: czujność (4)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Zombie_icon.png",
+			"sound": "/vault/Sounds/Characters/Zombie/ZM1ATT_4.WAV",
+			"description": "ZM1ATT_4.WAV. Nieużywane jęki zombie – poziom 1 (podejrzliwość)"
+		},
+		{
+			"title": "Zombie: umieranie (1)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Zombie_icon.png",
+			"sound": "/vault/Sounds/Characters/Zombie/ZM1DIE_1.WAV",
+			"description": "ZM1DIE_1.WAV. Nieużywany odgłos umierającego zombie."
+		},
+		{
+			"title": "Zombie: umieranie (2)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Zombie_icon.png",
+			"sound": "/vault/Sounds/Characters/Zombie/ZM1DIE_2.WAV",
+			"description": "ZM1DIE_2.WAV. Nieużywany odgłos umierającego zombie."
+		},
+		{
+			"title": "Zombie: umieranie (3)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Zombie_icon.png",
+			"sound": "/vault/Sounds/Characters/Zombie/ZM1DIE_3.WAV",
+			"description": "ZM1DIE_3.WAV. Nieużywany odgłos umierającego zombie."
+		},
+		{
+			"title": "Zombie: trafienie przy niskim zdrowiu (1)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Zombie_icon.png",
+			"sound": "/vault/Sounds/Characters/Zombie/ZM1HLO_1.WAV",
+			"description": "ZM1HLO_1.WAV. Nieużywany odgłos zombie „trafiony przy niskim zdrowiu”."
+		},
+		{
+			"title": "Zombie: trafienie przy niskim zdrowiu (2)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Zombie_icon.png",
+			"sound": "/vault/Sounds/Characters/Zombie/ZM1HLO_2.WAV",
+			"description": "ZM1HLO_2.WAV. Nieużywany odgłos zombie „trafiony przy niskim zdrowiu”."
+		},
+		{
+			"title": "Zombie: umieranie (1)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Zombie_icon.png",
+			"sound": "/vault/Sounds/Characters/Zombie/zm2die_1.wav",
+			"description": "zm2die_1.wav. Nieużywany odgłos umierającego zombie."
+		},
+		{
+			"title": "Zombie: umieranie (2)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Zombie_icon.png",
+			"sound": "/vault/Sounds/Characters/Zombie/zm2die_2.wav",
+			"description": "zm2die_2.wav. Nieużywany odgłos umierającego zombie."
+		}
+	]
+}

@@ -1,0 +1,152 @@
+{
+	"$schema": "./vault_schema.json",
+	"items": [
+		{
+			"title": "Intro",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/german/tg-ger-intro.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-ger-intro.jpg?pixelated=true",
+			"description": "Niemiecka wersja intra z Thief Gold."
+		},
+		{
+			"title": "Odprawa: „Szkolenie Opiekuna”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/german/tg-ger-b01.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-b01.jpg?pixelated=true",
+			"description": "Niemiecka wersja odprawy: „Szkolenie Opiekuna”."
+		},
+		{
+			"title": "Odprawa: „Posiadłość Lorda Bafforda”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/german/tg-ger-b02.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-b02.jpg?pixelated=true",
+			"description": "Niemiecka wersja odprawy: „Posiadłość Lorda Bafforda”."
+		},
+		{
+			"title": "Odprawa: „Ucieczka z Więzienia Rozpadlin”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/german/tg-ger-b03.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-b03.jpg?pixelated=true",
+			"description": "Niemiecka wersja odprawy: „Ucieczka z Więzienia Rozpadlin”."
+		},
+		{
+			"title": "Odprawa: „W głąb Kościeliska”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/german/tg-ger-b04.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-b04.jpg?pixelated=true",
+			"description": "Niemiecka wersja odprawy: „W głąb Kościeliska”."
+		},
+		{
+			"title": "Odprawa: „Skrytobójcy”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/german/tg-ger-b05.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-b05.jpg?pixelated=true",
+			"description": "Niemiecka wersja odprawy: „Skrytobójcy”."
+		},
+		{
+			"title": "Odprawa: „Gildia Złodziei”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/german/tg-ger-b15.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-b15.jpg?pixelated=true",
+			"description": "Niemiecka wersja odprawy: „Gildia Złodziei”."
+		},
+		{
+			"title": "Odprawa: „Miecz”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/german/tg-ger-b06.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-b06.jpg?pixelated=true",
+			"description": "Niemiecka wersja odprawy: „Miecz”."
+		},
+		{
+			"title": "Garrett spotyka klienta",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/german/tg-ger-cs06.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-cs06.jpg?pixelated=true",
+			"description": "Garrett zdobył Miecz, po który go wysłano, i spotyka się z kupcem..."
+		},
+		{
+			"title": "Odprawa: „Nawiedzona Katedra”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/german/tg-ger-b07.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-b07.jpg?pixelated=true",
+			"description": "Niemiecka wersja odprawy: „Nawiedzona Katedra”."
+		},
+		{
+			"title": "Odprawa: „Wieże Magów”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/german/tg-ger-b16.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-b16.jpg?pixelated=true",
+			"description": "Niemiecka wersja odprawy: „Wieże Magów”."
+		},
+		{
+			"title": "Odprawa: „Zaginione Miasto”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/german/tg-ger-b09.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-b09.jpg?pixelated=true",
+			"description": "Niemiecka wersja odprawy: „Zaginione Miasto”."
+		},
+		{
+			"title": "Odprawa: „Pieśń jaskiń”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/german/tg-ger-b17.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-b17.jpg?pixelated=true",
+			"description": "Niemiecka wersja odprawy: „Pieśń jaskiń”."
+		},
+		{
+			"title": "Odprawa: „W przebraniu”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/german/tg-ger-b10.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-b10.jpg?pixelated=true",
+			"description": "Niemiecka wersja odprawy: „W przebraniu”."
+		},
+		{
+			"title": "Odprawa: „Powrót do Katedry”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/german/tg-ger-b11.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-b11.jpg?pixelated=true",
+			"description": "Niemiecka wersja odprawy: „Powrót do Katedry”."
+		},
+		{
+			"title": "Garrett oddaje Oko",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/german/tg-ger-cs11.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-cs11.jpg?pixelated=true",
+			"description": "Garrett oddaje Oko Konstantynowi."
+		},
+		{
+			"title": "Odprawa: „Uciekaj!”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/german/tg-ger-b12.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-b12.jpg?pixelated=true",
+			"description": "Niemiecka wersja odprawy: „Uciekaj!”."
+		},
+		{
+			"title": "Odprawa: „Niespodziewani sojusznicy”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/german/tg-ger-b13.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-b13.jpg?pixelated=true",
+			"description": "Niemiecka wersja odprawy: „Niespodziewani sojusznicy”."
+		},
+		{
+			"title": "Odprawa: „W Paszczy Chaosu”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/german/tg-ger-b14.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-b14.jpg?pixelated=true",
+			"description": "Niemiecka wersja odprawy: „W Paszczy Chaosu”."
+		},
+		{
+			"title": "Zakończenie",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/german/tg-ger-cs14.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-cs14.jpg?pixelated=true",
+			"description": "Garrett decyduje o swojej przyszłości i otrzymuje ostrzeżenie..."
+		},
+		{
+			"title": "Film „Misja ukończona”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/german/tg-ger-success.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-ger-success.jpg?pixelated=true",
+			"description": "Niemiecka wersja filmu „Misja ukończona”."
+		}
+	]
+}

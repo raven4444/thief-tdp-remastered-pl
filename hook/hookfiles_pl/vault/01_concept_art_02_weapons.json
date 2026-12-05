@@ -1,0 +1,130 @@
+{
+	"$schema": "./vault_schema.json",
+	"items": [
+		{
+			"title": "Pałka",
+			"type": "image",
+			"image": "/vault/Concept_Art/Weapons/blackjack_1.jpg",
+			"description": "Grafika koncepcyjna / ilustracja z instrukcji: pałka."
+		},
+		{
+			"title": "Strzała ogniowa",
+			"type": "inline-folder",
+			"image": "/vault/Concept_Art/Weapons/firearrow_1.jpg",
+			"items": [
+				{
+					"title": "Strzała ogniowa (1)",
+					"type": "image",
+					"image": "/vault/Concept_Art/Weapons/firearrow_1.jpg",
+					"description": "Grafika koncepcyjna / ilustracja z instrukcji: strzała ogniowa."
+				},
+				{
+					"title": "Strzała ogniowa (2)",
+					"type": "image",
+					"image": "/vault/Concept_Art/Weapons/firearrow_2.png",
+					"description": "Grafika koncepcyjna / ilustracja z instrukcji: strzała ogniowa."
+				}
+			]
+		},
+		{
+			"title": "Strzała gazowa",
+			"type": "inline-folder",
+			"image": "/vault/Concept_Art/Weapons/ropearrow_1.jpg",
+			"items": [
+				{
+					"title": "Strzała gazowa (1)",
+					"type": "image",
+					"image": "/vault/Concept_Art/Weapons/gasarrow_1.jpg",
+					"description": "Grafika koncepcyjna / ilustracja z instrukcji: strzała gazowa."
+				},
+				{
+					"title": "Strzała gazowa (2)",
+					"type": "image",
+					"image": "/vault/Concept_Art/Weapons/gasarrow_2.png",
+					"description": "Grafika koncepcyjna / ilustracja z instrukcji: strzała gazowa."
+				}
+			]
+		},
+		{
+			"title": "Strzała mchowa",
+			"type": "inline-folder",
+			"image": "/vault/Concept_Art/Weapons/mossarrow_1.jpg",
+			"items": [
+				{
+					"title": "Strzała mchowa (1)",
+					"type": "image",
+					"image": "/vault/Concept_Art/Weapons/mossarrow_1.jpg",
+					"description": "Grafika koncepcyjna / ilustracja z instrukcji: strzała mchowa."
+				},
+				{
+					"title": "Strzała mchowa (2)",
+					"type": "image",
+					"image": "/vault/Concept_Art/Weapons/mossarrow_2.png",
+					"description": "Grafika koncepcyjna / ilustracja z instrukcji: strzała mchowa."
+				}
+			]
+		},
+		{
+			"title": "Strzała hałasująca",
+			"type": "image",
+			"image": "/vault/Concept_Art/Weapons/noisemakerarrow_2.png",
+			"description": "Ilustracja z instrukcji: strzała hałasująca."
+		},
+		{
+			"title": "Strzała linowa",
+			"type": "inline-folder",
+			"image": "/vault/Concept_Art/Weapons/ropearrow_1.jpg",
+			"items": [
+				{
+					"title": "Strzała linowa (1)",
+					"type": "image",
+					"image": "/vault/Concept_Art/Weapons/ropearrow_1.jpg",
+					"description": "Grafika koncepcyjna / ilustracja z instrukcji: strzała linowa."
+				},
+				{
+					"title": "Strzała linowa (2)",
+					"type": "image",
+					"image": "/vault/Concept_Art/Weapons/ropearrow_2.png",
+					"description": "Grafika koncepcyjna / ilustracja z instrukcji: strzała linowa."
+				}
+			]
+		},
+		{
+			"title": "Strzała wodna / strzała ze święconą wodą",
+			"type": "inline-folder",
+			"image": "/vault/Concept_Art/Weapons/waterarrow_1.jpg",
+			"items": [
+				{
+					"title": "Strzała wodna / strzała ze święconą wodą",
+					"type": "image",
+					"image": "/vault/Concept_Art/Weapons/waterarrow_1.jpg",
+					"description": "Grafika koncepcyjna / ilustracja z instrukcji: strzała wodna i strzała ze święconą wodą."
+				},
+				{
+					"title": "Strzała wodna",
+					"type": "image",
+					"image": "/vault/Concept_Art/Weapons/waterarrow_2.png",
+					"description": "Grafika koncepcyjna / ilustracja z instrukcji: strzała wodna i strzała ze święconą wodą."
+				}
+			]
+		},
+		{
+			"title": "Granat błyskowy",
+			"type": "image",
+			"image": "/vault/Concept_Art/Weapons/flashbomb_1.png",
+			"description": "Grafika koncepcyjna / ilustracja z instrukcji: granat błyskowy."
+		},
+		{
+			"title": "Mina",
+			"type": "image",
+			"image": "/vault/Concept_Art/Weapons/mine_1.png",
+			"description": "Grafika koncepcyjna / ilustracja z instrukcji: mina."
+		},
+		{
+			"title": "Mina gazowa",
+			"type": "image",
+			"image": "/vault/Concept_Art/Weapons/gasmine_1.png",
+			"description": "Grafika koncepcyjna / ilustracja z instrukcji: mina gazowa."
+		}
+	]
+}

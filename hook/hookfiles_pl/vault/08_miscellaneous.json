@@ -1,0 +1,88 @@
+{
+	"items": [
+		{
+			"title": "Podpisane pudełko Thief Gold",
+			"type": "inline-folder",
+			"items": [
+				{
+					"title": "Podpisane pudełko Thief Gold – przód",
+					"type": "image",
+					"image": "/vault/Miscellaneous/Thief_Gold_Signed_Box_Front.png",
+					"description": "Z podpisami zespołu Looking Glass pracującego nad Thiefem. Udostępnione dzięki uprzejmości Petru-Andreia Băleanu."
+				},
+				{
+					"title": "Podpisane pudełko Thief Gold – przód",
+					"type": "image",
+					"image": "/vault/Miscellaneous/Thief_Gold_Signed_Box_Angle.png",
+					"description": "Z podpisami zespołu Looking Glass pracującego nad Thiefem. Udostępnione dzięki uprzejmości Petru-Andreia Băleanu."
+				}
+			]
+		},
+		{
+			"title": "Tapeta pulpitu",
+			"type": "image",
+			"image": "/vault/Miscellaneous/Desktop_Wallpapers/wallpaper.png",
+			"description": "Tapeta 1024×663 z motywu pulpitu dołączonego do płyty Thief Gold."
+		},
+		{
+			"title": "Obraz z instalatora Thief: The Dark Project",
+			"type": "image",
+			"image": "/vault/Miscellaneous/Installer_Image/TDP_setup.png",
+			"description": "Obraz z instalatora Thief: The Dark Project."
+		},
+		{
+			"title": "Obraz z instalatora Thief Gold",
+			"type": "image",
+			"image": "/vault/Miscellaneous/Installer_Image/Gold_setup.png",
+			"description": "Obraz z instalatora Thief Gold."
+		},
+		{
+			"title": "Obraz Thiefa w wysokiej jakości",
+			"type": "image",
+			"image": "/vault/Miscellaneous/Thief_TDP_Flat.png",
+			"description": "Znaleziony na zarchiwizowanej płycie. Bardzo czysty obraz logo z Garrettem."
+		},
+		{
+			"title": "Karta skrótów w wysokiej jakości",
+			"type": "image",
+			"image": "/vault/Miscellaneous/Thief_HQ_Ref_Card.png",
+			"description": "Obraz karty skrótów w wysokiej jakości z zarchiwizowanej płyty."
+		},
+		{
+			"title": "Tło instrukcji w wysokiej jakości",
+			"type": "image",
+			"image": "/vault/Miscellaneous/Thief_Manual_Background.png",
+			"description": "Grafika użyta w instrukcji, w wysokiej jakości."
+		},
+		{
+			"title": "„Wiktoria”",
+			"type": "image",
+			"image": "/vault/Miscellaneous/Vicky.jpg",
+			"description": "Obraz, który Robb Waters namalował dla Warrena Spectora."
+		},
+		{
+			"title": "Strona Looking Glass – 1998",
+			"type": "image",
+			"image": "/vault/Miscellaneous/ScreenCapture-lglass-com-19980209.png",
+			"description": "Zrzut strony Looking Glass prezentującej The Dark Project."
+		},
+		{
+			"title": "Naklejka Thief od Looking Glass Studios",
+			"type": "image",
+			"image": "/vault/Miscellaneous/Thief_LGS_Sticker.jpg",
+			"description": "Naklejka od jednego z pracowników Looking Glass Studios."
+		},
+		{
+			"title": "Grafika z tyłu pudełka",
+			"type": "image",
+			"image": "/vault/Miscellaneous/Thief_TDP_Back.png",
+			"description": "Grafika z tyłu pudełka używana w niektórych krajach."
+		},
+		{
+			"title": "Jorge",
+			"type": "image",
+			"image": "/vault/Miscellaneous/Jorge.png",
+			"description": "To Jorge! Jeśli jakaś powierzchnia w grze nie miała przypisanej tekstury, pokazywał się na niej Jorge. Miał rzucać się w oczy, żeby twórcy od razu zauważyli brak i przypisali właściwą teksturę."
+		}
+	]
+}

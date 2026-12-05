@@ -22,15 +22,34 @@ przetłumaczone na nowo.
    D3DCOMPILER_47.dll
    lang\thief_pl.kpf
    mods\thief_pl_mod.kpf
+   movies\b01_pl.srt  (i pozostałe napisy do filmów *_pl.srt)
    ```
 3. Uruchom grę — powinna od razu wystartować po polsku. Jeśli nie, wybierz
    **Polski** w *Options → Game → Language*.
 4. Włącz mod `thief_pl_mod` (polskie mapy misji i tekstury z napisami) w menu **Dodatki → Mody**.
    Najlepiej ustaw go jako ostatni na liście.
 
+### Steam Deck / Linux (Proton)
+
+1. Wypakuj zip do folderu gry tak samo jak na Windowsie. Folder gry otworzysz
+   w Steamie: gra → **⚙ → Zarządzaj → Przeglądaj pliki lokalne**
+   (na Steam Decku w trybie pulpitu).
+2. W Steamie: gra → **⚙ → Właściwości → Ogólne → Opcje uruchamiania** wpisz:
+   ```
+   WINEDLLOVERRIDES="d3dcompiler_47=n,b" %command%
+   ```
+   Bez tego Proton może użyć własnej biblioteki `d3dcompiler_47` zamiast tej
+   ze spolszczenia i polski język się nie pojawi.
+3. Uruchom grę i wybierz **Polski** w *Options → Game → Language*, potem
+   zrestartuj grę (Skarbiec przełącza się na polski dopiero po restarcie).
+
+Czy spolszczenie się załadowało, sprawdzisz w pliku `lang/langhook.log`
+w folderze gry — powinien powstać przy każdym uruchomieniu.
+
 ### Odinstalowanie
 
-Usuń z folderu gry `D3DCOMPILER_47.dll`, folder `lang\` oraz `mods\thief_pl_mod.kpf`.
+Usuń z folderu gry `D3DCOMPILER_47.dll`, folder `lang\`, `mods\thief_pl_mod.kpf`
+oraz pliki `movies\*_pl.srt`.
 
 Spolszczenie nie modyfikuje żadnych plików gry, więc aktualizacje i weryfikacja
 plików w Steam go nie usuwają.
@@ -39,8 +58,7 @@ plików w Steam go nie usuwają.
 
 Obecnie po angielsku pozostają:
 
-- kampania **The Tarnished Mirror**,
-- napisy do filmów.
+- kampania **The Tarnished Mirror** (wraz z jej filmami).
 
 Kolejne elementy będą sukcesywnie dodawane.
 
@@ -57,6 +75,13 @@ Dlatego w `hook/` jest proxy `D3DCOMPILER_47.dll`, które przy starcie gry montu
 archiwa `lang\*.kpf` razem z archiwami wbudowanymi. Język z naszego archiwum jest
 wtedy widoczny tak samo jak wbudowane.
 
+Dodatkowo hook czyta język gry (`g_language` z
+`Zapisane gry\Nightdive Studios\Thief Remastered\kexengine.cfg`) i montuje
+`lang\<język>\*.kpf` — u nas `lang\pl\thief_pl.kpf` z plikami, które nie mają
+w grze mechanizmu wielu języków (Skarbiec, ekran ostrzeżenia o epilepsji —
+gra dla nieznanego języka bierze `gfx/warn_english_*.dds`). Po zmianie języka w menu ta część
+przełącza się dopiero po restarcie gry.
+
 ### Struktura repo
 
 ```
@@ -65,16 +90,23 @@ hook/
   hookfiles/      pliki dla silnika Kex → pakowane do lang/thief_pl.kpf
     localization/loc_polish.txt   tłumaczenie (UTF-8, końce linii CRLF)
     fonts/                        czcionki z polskimi znakami
+  hookfiles_pl/   pliki dla Kex tylko przy języku pl → lang/pl/thief_pl.kpf (np. vault/)
 modfiles/         pliki dla silnika Dark → pakowane do mods/thief_pl_mod.kpf
+gamefiles/        luźne pliki → kopiowane 1:1 do folderu gry (np. movies/*_pl.srt)
 tools/pack_kpf.py pakowanie katalogu do .kpf
 tools/maps/       podmiana napisów na mapach HD (opis w tools/maps/README.md)
 tools/textures/   podmiana napisów na teksturach HD (hdsign.py) i bez HD (build_textures.py)
+tools/movies/     napisy do filmów: odczytane teksty (pl/*.pl.tsv) → gamefiles/movies/*_pl.srt
+tools/vault/      Skarbiec: tabela EN→PL (vault_pl.tsv) → hook/hookfiles_pl/vault/*.json
+tools/warn/       ekran ostrzeżenia o epilepsji → hook/hookfiles_pl/gfx/warn_english_*.dds
 build.sh          buduje całą paczkę
 ```
 
 - **`hook/hookfiles/`** — wszystko, co czyta silnik Kex z `base.kpf`: tłumaczenia
   interfejsu, napisów, książek i celów misji (`localization/`), czcionki (`fonts/`).
   Ścieżki muszą odpowiadać ścieżkom w `base.kpf`.
+- **`hook/hookfiles_pl/`** — podmiany plików Kex, które mają działać tylko przy
+  polskim języku (np. `vault/*.json` z `t1vault.kpf`). Ścieżki jak w archiwach gry.
 - **`modfiles/`** — zwykły mod silnika Dark: tekstury, obiekty, dźwięki, pliki
   `.dml` itp. Wrzucaj je **zachowując ścieżki** takie jak w grze
   (np. `obj/txt16/...`, `intrface/...`, `snd/...`). `modinfo.json` opisuje mod w menu Dodatki → Mody (title, author, version, description); jeśli go nie ma,
@@ -83,6 +115,10 @@ build.sh          buduje całą paczkę
   i `obj/txt16/...`). Podmieniając je, wrzuć też kopie plików `.mtl`/`.inc`
   danej tekstury, a **nie** wrzucaj starych PCX/GIF o tej samej nazwie —
   wyłączają one materiał HD.
+- **`gamefiles/`** — pliki, których gra nie czyta z archiwów, tylko luzem z folderu
+  gry (np. napisy do filmów `movies/<film>_pl.srt`). Struktura katalogu = struktura
+  folderu gry; `build.sh` kopiuje je 1:1 do paczki. Każdy dodany tu plik dopisz też
+  do instrukcji odinstalowania.
 
 ### Budowanie
 
@@ -114,6 +150,8 @@ Podmieniono vtable ...
 AddArchive("base.kpf", 0x0) -> ...
 AddArchive("t1vault.kpf", 0x10) -> ...
 Montuje lang\thief_pl.kpf (flags 0x10) -> ...
+Jezyk gry (g_language): "pl"
+Montuje lang\pl\thief_pl.kpf (flags 0x10) -> ...
 ```
 
 Jeśli po aktualizacji gry hook nie znajdzie potrzebnego kodu, zapisze błąd w logu
@@ -124,7 +162,8 @@ i nic nie zmieni — gra uruchomi się normalnie, tylko bez polskiego języka.
 `lea rdx, "t1vault.kpf"; lea rcx, g_pakFile; call [rax+0x28]` — stąd ma adres
 obiektu systemu plików i slot metody `AddArchive(this, name, flags)` w vtable.
 Podmienia ten wpis w vtable (kod exe zostaje nietknięty) i po zamontowaniu
-`t1vault.kpf` montuje każdy `lang\*.kpf` z tymi samymi flagami.
+`t1vault.kpf` montuje każdy `lang\*.kpf` z tymi samymi flagami, a potem
+`lang\<g_language>\*.kpf`.
 
 ## Licencja
 
@@ -133,7 +172,9 @@ Projekt fanowski, niekomercyjny. Każdy element należy do swojego właściciela
 - **Kod** (`hook/src`, `tools/`, skrypty budowania, workflow GitHub Actions) —
   licencja [MIT](LICENSE). Każda kopia lub przeróbka (np. hooka w innym projekcie)
   musi zachować notę licencyjną wraz z adresem tego repozytorium.
-- **Tłumaczenie** (`hook/hookfiles/localization`) — bazuje na tłumaczeniu
+- **Tłumaczenie** (`hook/hookfiles/localization`, napisy do filmów
+  `gamefiles/movies`, `tools/movies/pl`, Skarbiec `tools/vault`,
+  `hook/hookfiles_pl`) — bazuje na tłumaczeniu
   z polskiego wydania *Thief Antologia*; prawa do niego należą do ich właścicieli.
   Poprawki są dziełem społeczności [thief-forum.pl](https://thief-forum.pl).
   Licencja MIT nie obejmuje tłumaczenia.

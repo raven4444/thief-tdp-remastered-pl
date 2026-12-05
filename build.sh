@@ -1,8 +1,10 @@
 #!/bin/sh
 # Składa paczkę do skopiowania do folderu gry:
 #   dist/package/D3DCOMPILER_47.dll
-#   dist/package/lang/thief_pl.kpf        (z hook/hookfiles)
+#   dist/package/lang/thief_pl.kpf        (z hook/hookfiles, montowane zawsze)
+#   dist/package/lang/pl/thief_pl.kpf     (z hook/hookfiles_pl, tylko przy języku pl)
 #   dist/package/mods/thief_pl_mod.kpf    (z modfiles, jeśli nie jest pusty)
+#   dist/package/<ścieżka>                (luźne pliki z gamefiles, 1:1)
 # oraz dist/thief-tdp-remastered-pl.zip (stała nazwa — link "latest/download" w README)
 #
 # Zmienne: CC (kompilator MinGW), PYTHON
@@ -22,11 +24,31 @@ OUT="../$PKG/D3DCOMPILER_47.dll" sh hook/build.sh
 echo "== lang/thief_pl.kpf"
 "$PYTHON" tools/pack_kpf.py hook/hookfiles "$PKG/lang/thief_pl.kpf"
 
+# hook/hookfiles_pl/: montowane przez hook tylko przy języku pl (np. Skarbiec)
+if [ -d hook/hookfiles_pl ] && [ -n "$(find hook/hookfiles_pl -type f ! -name '.*' | head -1)" ]; then
+    echo "== lang/pl/thief_pl.kpf"
+    mkdir -p "$PKG/lang/pl"
+    "$PYTHON" tools/pack_kpf.py hook/hookfiles_pl "$PKG/lang/pl/thief_pl.kpf"
+fi
+
 if [ -d modfiles ] && [ -n "$(find modfiles -type f ! -name '.*' | head -1)" ]; then
     echo "== mods/thief_pl_mod.kpf"
     "$PYTHON" tools/pack_kpf.py modfiles "$PKG/mods/thief_pl_mod.kpf" --modinfo
 else
     echo "== modfiles pusty — pomijam mods/thief_pl_mod.kpf"
+fi
+
+# gamefiles/: luźne pliki kopiowane 1:1 do folderu gry (np. movies/*_pl.srt)
+if [ -d gamefiles ] && [ -n "$(find gamefiles -type f ! -name '.*' | head -1)" ]; then
+    echo "== gamefiles"
+    (cd gamefiles && find . -type f ! -name '.*' | sort) | while read -r f; do
+        f="${f#./}"
+        mkdir -p "$PKG/$(dirname "$f")"
+        cp "gamefiles/$f" "$PKG/$f"
+        echo "  $f"
+    done
+else
+    echo "== gamefiles pusty — pomijam"
 fi
 
 echo "== $NAME.zip"

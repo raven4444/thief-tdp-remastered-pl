@@ -1,0 +1,607 @@
+{
+	"$schema": "./vault_schema.json",
+	"items": [
+		{
+			"title": "Nieużywane nucenie",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1A0HU4.WAV",
+			"description": "HM1A0HU4.WAV. Nucenie Młotodzierżcy, którego nigdy nie użyto."
+		},
+		{
+			"title": "„Niech metal Budowniczego zadźwięczy na twą zgubę!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1ALMA1.WAV",
+			"description": "HM1ALMA1.WAV. Na pewnym etapie prac przeciwnicy mogli wzywać się nawzajem do uruchomienia alarmu, jeśli był w pobliżu."
+		},
+		{
+			"title": "„Przemów, alarm wznieś i ładunki twe przygotuj!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1ALMA2.WAV",
+			"description": "HM1ALMA2.WAV. Na pewnym etapie prac przeciwnicy mogli wzywać się nawzajem do uruchomienia alarmu, jeśli był w pobliżu."
+		},
+		{
+			"title": "„Pędź y bijże na alarm!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1ALMW1.WAV",
+			"description": "HM1ALMW1.WAV. Na pewnym etapie prac przeciwnicy mogli wzywać się nawzajem do uruchomienia alarmu, jeśli był w pobliżu."
+		},
+		{
+			"title": "„Budowniczy! Użycz mi sił!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1ATL_1.WAV",
+			"description": "HM1ATL_1.WAV. Kwestia przy atakowaniu Garretta, gdy postać przegrywa walkę."
+		},
+		{
+			"title": "„Budowniczy! Błogosław cios mój!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1ATL_2.WAV",
+			"description": "HM1ATL_2.WAV. Kwestia przy atakowaniu Garretta, gdy postać przegrywa walkę."
+		},
+		{
+			"title": "„Haaaa!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1ATL_3.WAV",
+			"description": "HM1ATL_3.WAV. Kwestia przy atakowaniu Garretta, gdy postać przegrywa walkę."
+		},
+		{
+			"title": "„Haaaa!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1ATL_4.WAV",
+			"description": "HM1ATL_4.WAV. Kwestia przy atakowaniu Garretta, gdy postać przegrywa walkę."
+		},
+		{
+			"title": "„Huuuu!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1ATL_5.WAV",
+			"description": "HM1ATL_5.WAV. Kwestia przy atakowaniu Garretta, gdy postać przegrywa walkę."
+		},
+		{
+			"title": "„Hoooo!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1ATL_6.WAV",
+			"description": "HM1ATL_6.WAV. Kwestia przy atakowaniu Garretta, gdy postać przegrywa walkę."
+		},
+		{
+			"title": "„Dłoń Budowniczego zmiażdży cię na znak mój!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/Hm1atp_1.wav",
+			"description": "Hm1atp_1.wav. Rzadko słyszane kwestie bojowe."
+		},
+		{
+			"title": "„O zgubę cię przyprawię!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/Hm1atp_2.wav",
+			"description": "Hm1atp_2.wav. Rzadko słyszane kwestie bojowe."
+		},
+		{
+			"title": "„Budowniczy, powal ów łotra!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/Hm1atp_3.wav",
+			"description": "Hm1atp_3.wav. Rzadko słyszane kwestie bojowe."
+		},
+		{
+			"title": "„Budowniczy wnet zwycięstwo mi ześle!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1ATW_1.WAV",
+			"description": "HM1ATW_1.WAV. Rzadko słyszane kwestie bojowe."
+		},
+		{
+			"title": "„Teraz z sił opadasz!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1ATW_2.WAV",
+			"description": "HM1ATW_2.WAV. Rzadko słyszane kwestie bojowe."
+		},
+		{
+			"title": "„Jeszcze jedno uderzenie, Bracie mój!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1ATWW1.WAV",
+			"description": "HM1ATWW1.WAV. Rzadko słyszane kwestie bojowe."
+		},
+		{
+			"title": "„Ciosy niczym woda!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1BLK_1.WAV",
+			"description": "HM1BLK_1.WAV. Kwestie nagrano na wypadek, gdy przeciwnik zablokuje cios miecza Garretta, ale wygląda na to, że nigdy nie są używane."
+		},
+		{
+			"title": "„Nie myślże, iże zranić mnie zdołasz!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1BLK_2.WAV",
+			"description": "HM1BLK_2.WAV. Kwestie nagrano na wypadek, gdy przeciwnik zablokuje cios miecza Garretta, ale wygląda na to, że nigdy nie są używane."
+		},
+		{
+			"title": "„Nie zdołasz zdominować!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1BLK_3.WAV",
+			"description": "HM1BLK_3.WAV. Kwestie nagrano na wypadek, gdy przeciwnik zablokuje cios miecza Garretta, ale wygląda na to, że nigdy nie są używane."
+		},
+		{
+			"title": "„Łotr wolnym jest! Ha, ha!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1BLKW1.WAV",
+			"description": "HM1BLKW1.WAV. Kwestie nagrano na wypadek, gdy przeciwnik zablokuje cios miecza Garretta, ale wygląda na to, że nigdy nie są używane."
+		},
+		{
+			"title": "„Wiadomo nam to. Fellondeen to heretycy y rozkruszą się jako stare drewno.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1C0311.WAV",
+			"description": "HM1C0311.WAV. Nieużywana przemowa lub rozmowa. „Wiadomo nam to. Fellondeen to heretycy y rozkruszą się jako stare drewno.”"
+		},
+		{
+			"title": "„Złodzieje niczego nie szanują. Boskość, nawet fałszywa, jest dla nich jako błoto pod stopami. Nie wiedzą, iże to glina, którą ukształtuje Ręka Budowniczego.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1C0312.WAV",
+			"description": "HM1C0312.WAV. Nieużywana przemowa lub rozmowa. „Złodzieje niczego nie szanują. Boskość, nawet fałszywa, jest dla nich jako błoto pod stopami. Nie wiedzą, iże to glina, którą ukształtuje Ręka Budowniczego.”"
+		},
+		{
+			"title": "„Nie, mury nasze z najgrubszych kamieni wykute, bramy nasze z litego żelaza. Kto siłę swą przeciw ich sile wystawi, ten własnym wysiłkiem sam się roztrzaska, jako owoc spadający z drzewa rozbija się o skałę.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1C0313.WAV",
+			"description": "HM1C0313.WAV. Nieużywana przemowa lub rozmowa. „Nie, mury nasze z najgrubszych kamieni wykute, bramy nasze z litego żelaza. Kto siłę swą przeciw ich sile wystawi, ten własnym wysiłkiem sam się roztrzaska, jako owoc spadający z drzewa rozbija się o skałę.”"
+		},
+		{
+			"title": "„Budowniczy stawia przed tobą wyzwania jako schody z ciosanego kamienia na wieżę twego żywota. Gdy pragniesz dokładać wyzwań, by pychę swą zaspokoić, zaśmiecasz zamysł schodów y wprowadzasz pęknięcia y słabości, przez które Szachraj może wejść y przywieść cię do zguby!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1C0314.WAV",
+			"description": "HM1C0314.WAV. Nieużywana przemowa lub rozmowa. „Budowniczy stawia przed tobą wyzwania jako schody z ciosanego kamienia na wieżę twego żywota. Gdy pragniesz dokładać wyzwań, by pychę swą zaspokoić, zaśmiecasz zamysł schodów y wprowadzasz pęknięcia y słabości, przez które Szachraj może wejść y przywieść cię do zguby!”"
+		},
+		{
+			"title": "„Baczże, byś tak czynił.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1C0315.WAV",
+			"description": "HM1C0315.WAV. Nieużywana przemowa lub rozmowa."
+		},
+		{
+			"title": "„Raczej by umocnić naszą obronę.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1C0321.WAV",
+			"description": "HM1C0321.WAV. Nieużywana rozmowa. Odpowiedzi nigdy nie nagrano."
+		},
+		{
+			"title": "„Nie, nie oni wyznaczają plan bitwy. Wykonują jeno wolę Barona, a Baron nie zamierza przypuszczać ataku.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1C0322.WAV",
+			"description": "HM1C0322.WAV. Nieużywana rozmowa. Odpowiedzi nigdy nie nagrano. „Nie, nie oni wyznaczają plan bitwy. Wykonują jeno wolę Barona, a Baron nie zamierza przypuszczać ataku.”"
+		},
+		{
+			"title": "„Głupcze. Myślisz, iże Baron pragnie pokonać Mętny Ruczaj?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1C0323.WAV",
+			"description": "HM1C0323.WAV. Nieużywana rozmowa. Odpowiedzi nigdy nie nagrano. „Głupcze. Myślisz, iże Baron pragnie pokonać Mętny Ruczaj?”"
+		},
+		{
+			"title": "„Jak sądzisz? Wojna daje Baronowi kryzys, przed którym może się puszyć, y przynosi mu wiele podatków, których inaczej by nie ujrzał.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1C0324.WAV",
+			"description": "HM1C0324.WAV. Nieużywana rozmowa. Odpowiedzi nigdy nie nagrano. „Jak sądzisz? Wojna daje Baronowi kryzys, przed którym może się puszyć, y przynosi mu wiele podatków, których inaczej by nie ujrzał.”"
+		},
+		{
+			"title": "„Ha, dziecię! Taka prawda. Y jako dłuto nie zna woli ręki, której służy, tak nie winno sądzić, czy znak, który czyni, na dobre jest czy na złe. Dosyć, by narzędzie ostre było y dobrze wykute. Jeno tak może służyć Budowniczemu.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1C0325.WAV",
+			"description": "HM1C0325.WAV. Nieużywana rozmowa. Odpowiedzi nigdy nie nagrano. „Ha, dziecię! Taka prawda. Y jako dłuto nie zna woli ręki, której służy, tak nie winno sądzić, czy znak, który czyni, na dobre jest czy na złe. Dosyć, by narzędzie ostre było y dobrze wykute. Jeno tak może służyć Budowniczemu.”"
+		},
+		{
+			"title": "„Czyż ten głód nigdy się nie skończy? Kupcy z Kamiennego Targu żądają znowu piątą część więcej niż ledwie miesiąc temu. A przecie zdaje mi się, iże mało na tym zyskują.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1C0331.WAV",
+			"description": "HM1C0331.WAV. Nieużywana rozmowa. Odpowiedzi nigdy nie nagrano. „Czyż ten głód nigdy się nie skończy? Kupcy z Kamiennego Targu żądają znowu piątą część więcej niż ledwie miesiąc temu. A przecie zdaje mi się, iże mało na tym zyskują.”"
+		},
+		{
+			"title": "„Sam bym rzekł, iże to przez wojnę między Cyric a Bohn. Linie bitwy przetaczają się przez to, co niegdyś było polami y zagrodami.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1C0332.WAV",
+			"description": "HM1C0332.WAV. Nieużywana rozmowa. Odpowiedzi nigdy nie nagrano. „Sam bym rzekł, iże to przez wojnę między Cyric a Bohn. Linie bitwy przetaczają się przez to, co niegdyś było polami y zagrodami.”"
+		},
+		{
+			"title": "„Twoje argumenty są przekonujące y świadczą o oddaniu, lecz zdaje mi się, iże nazbyt upraszczasz.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1C0333.WAV",
+			"description": "HM1C0333.WAV. Nieużywana rozmowa. Odpowiedzi nigdy nie nagrano. „Twoje argumenty są przekonujące y świadczą o oddaniu, lecz zdaje mi się, iże nazbyt upraszczasz.”"
+		},
+		{
+			"title": "„Hmm...”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1C0334.WAV",
+			"description": "HM1C0334.WAV. Nieużywana rozmowa. Odpowiedzi nigdy nie nagrano."
+		},
+		{
+			"title": "„Niczegoś się nie nauczył? To imię kala twe usta.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1C0351.WAV",
+			"description": "HM1C0351.WAV. Nieużywana rozmowa. Odpowiedzi nigdy nie nagrano."
+		},
+		{
+			"title": "„Nie, prostaku. Nie wiesz, iże mówić 'łacher' to wypowiadać imię pokonanego przeciwnika, Szachraja? To skażenie... zasłona, co go uznaje bez zamiaru... y daje mu wejście do twych myśli.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1C0352.WAV",
+			"description": "HM1C0352.WAV. Nieużywana rozmowa. Odpowiedzi nigdy nie nagrano. „Nie, prostaku. Nie wiesz, iże mówić »łacher« to wypowiadać imię pokonanego przeciwnika, Szachraja? To skażenie... zasłona, co go uznaje bez zamiaru... y daje mu wejście do twych myśli.”"
+		},
+		{
+			"title": "„Z wrogiem najlepiej mierzyć się w świetle, nie w cieniu! Nie pozwól nikomu tak się przed tobą skrywać, byś sam nie osunął się w cień... y tak się zatracił.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1C0353.WAV",
+			"description": "HM1C0353.WAV. Nieużywana rozmowa. Odpowiedzi nigdy nie nagrano. „Z wrogiem najlepiej mierzyć się w świetle, nie w cieniu! Nie pozwól nikomu tak się przed tobą skrywać, byś sam nie osunął się w cień... y tak się zatracił.”"
+		},
+		{
+			"title": "„Aaargh!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1DIEC4.WAV",
+			"description": "HM1DIEC4.WAV. Nieużywany głośny odgłos śmierci."
+		},
+		{
+			"title": "Nieużywany odgłos ogłuszenia (1)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/hm1dies1.wav",
+			"description": "hm1dies1.wav. Nieużywany cichy odgłos śmierci/ogłuszenia."
+		},
+		{
+			"title": "Nieużywany odgłos ogłuszenia (2)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/hm1dies2.wav",
+			"description": "hm1dies2.wav. Nieużywany cichy odgłos śmierci/ogłuszenia."
+		},
+		{
+			"title": "Nieużywany odgłos ogłuszenia (3)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/hm1dies3.wav",
+			"description": "hm1dies3.wav. Nieużywany cichy odgłos śmierci/ogłuszenia."
+		},
+		{
+			"title": "Nieużywany odgłos ogłuszenia (4)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/hm1dies4.wav",
+			"description": "hm1dies4.wav. Nieużywany cichy odgłos śmierci/ogłuszenia."
+		},
+		{
+			"title": "Nieużywany odgłos krztuszenia się (1)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/hm1gag_1.wav",
+			"description": "hm1gag_1.wav. Nieużywany odgłos krztuszenia się."
+		},
+		{
+			"title": "Nieużywany odgłos krztuszenia się (2)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/hm1gag_2.wav",
+			"description": "hm1gag_2.wav. Nieużywany odgłos krztuszenia się."
+		},
+		{
+			"title": "Nieużywany odgłos krztuszenia się (3)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/hm1gag_3.wav",
+			"description": "hm1gag_3.wav. Nieużywany odgłos krztuszenia się."
+		},
+		{
+			"title": "„Krew yego zaprawą Budowniczego!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1HIT_1.WAV",
+			"description": "HM1HIT_1.WAV. Rzadko słyszana kwestia bojowa."
+		},
+		{
+			"title": "„Poczuj, jak siła twa uchodzi!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1HIT_2.WAV",
+			"description": "HM1HIT_2.WAV. Rzadko słyszana kwestia bojowa."
+		},
+		{
+			"title": "„Ból twą nauczką!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1HIT_3.WAV",
+			"description": "HM1HIT_3.WAV. Rzadko słyszana kwestia bojowa."
+		},
+		{
+			"title": "„Poczuj, jakże się kruszysz!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1HIT_4.WAV",
+			"description": "HM1HIT_4.WAV. Rzadko słyszana kwestia bojowa."
+		},
+		{
+			"title": "„Wszak łotr się ugina!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1HITW1.WAV",
+			"description": "HM1HITW1.WAV. Rzadko słyszana kwestia bojowa."
+		},
+		{
+			"title": "„Niechaj uderzenie twe memu wtóruje, Bracie!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1HITW2.WAV",
+			"description": "HM1HITW2.WAV. Rzadko słyszana kwestia bojowa."
+		},
+		{
+			"title": "„Wszak pomyłkę tę życiem przypłacisz!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1HND_1.WAV",
+			"description": "HM1HND_1.WAV. Unikalne kwestie na wypadek, gdy Młotodzierżca zostanie trafiony, ale nie odniesie obrażeń."
+		},
+		{
+			"title": "„Spójrz, albowiem Łaska Budowniczego mą zbroją!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1HND_2.WAV",
+			"description": "HM1HND_2.WAV. Unikalne kwestie na wypadek, gdy Młotodzierżca zostanie trafiony, ale nie odniesie obrażeń."
+		},
+		{
+			"title": "„Sądzisz, iże ból mi to sprawia?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1HND_3.WAV",
+			"description": "HM1HND_3.WAV. Unikalne kwestie na wypadek, gdy Młotodzierżca zostanie trafiony, ale nie odniesie obrażeń."
+		},
+		{
+			"title": "„Młody nowicjuszu, czyż nie masz jakowejś pracy, którą zająć się winieneś?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/hm1m1002.wav",
+			"description": "hm1m1002.wav. Kwestie do misji „W przebraniu”, ale prawdopodobnie nigdy nieużywane. „Młody nowicjuszu, czyż nie masz jakowejś pracy, którą zająć się winieneś?”"
+		},
+		{
+			"title": "„Nowicjuszu! Potrzebuję twej posługi. Przynieś, proszę, świecznik pozostawiony w jadalni, jak najrychlej zdołasz.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/hm1m1004.wav",
+			"description": "hm1m1004.wav. Kwestie do misji „W przebraniu”, ale prawdopodobnie nigdy nieużywane. „Nowicjuszu! Potrzebuję twej posługi. Przynieś, proszę, świecznik pozostawiony w jadalni, jak najrychlej zdołasz.”"
+		},
+		{
+			"title": "„Ach, nowicjuszu. Ostawże jeno świecznik na posadzce przy ołtarzu, dobry z ciebie chłopiec.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/hm1m1005.wav",
+			"description": "hm1m1005.wav. Kwestie do misji „W przebraniu”, ale prawdopodobnie nigdy nieużywane. „Ach, nowicjuszu. Ostawże jeno świecznik na posadzce przy ołtarzu, dobry z ciebie chłopiec.”"
+		},
+		{
+			"title": "„Cóż za wyjątkowe zagrożenie ów cię pogania? Zwolnijże, nowicjuszu.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/hm1m1006.wav",
+			"description": "hm1m1006.wav. Kwestie do misji „W przebraniu”, ale prawdopodobnie nigdy nieużywane. „Cóż za wyjątkowe zagrożenie ów cię pogania? Zwolnijże, nowicjuszu.”"
+		},
+		{
+			"title": "„Witaj, nowicjuszu.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/hm1m1007.wav",
+			"description": "hm1m1007.wav. Kwestie do misji „W przebraniu”, ale prawdopodobnie nigdy nieużywane."
+		},
+		{
+			"title": "„Siła Budowniczego z tobą, nowicjuszu.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/hm1m1008.wav",
+			"description": "hm1m1008.wav. Kwestie do misji „W przebraniu”, ale prawdopodobnie nigdy nieużywane."
+		},
+		{
+			"title": "„Cóżże tu porabiasz, nowicjuszu? Stój! Tyś nie jest... Zatrzymaj się tam, łotrze!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/hm1m1011.wav",
+			"description": "hm1m1011.wav. Kwestie do misji „W przebraniu”, ale prawdopodobnie nigdy nieużywane. „Cóżże tu porabiasz, nowicjuszu? Stój! Tyś nie jest... Zatrzymaj się tam, łotrze!”"
+		},
+		{
+			"title": "„Ach, tyś to, mistrzu złodzieyski. Wszak niewiele czasu na wyjaśnienia. Plugawe bestyje Szachraja naszego Arcykapłana pojmały. Jeżeliż żywym do nas nie wróci, będziemy zgubieni. Na ratunek próbować nie odważylim się... zasię zdolności podstępu i twych perfidii nie mamy. Bestyje, nasze śmiałe poczynania widząc, pewnikiem zabiją go. Przyprowadź go do nas żywym, a rozważymy, jak samego Szachraja pokonać. Arcykapłan więziony yest gdzieś w jaskiniach y komnatach za tym przejściem. Niechże sam Budowniczy krokami twemi kieruje.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/hm1m1301.wav",
+			"description": "hm1m1301.wav. Znacznie dłuższa kwestia do misji „Niespodziewani sojusznicy”, ale w grze ta rozmowa jest podzielona na krótsze fragmenty. „Ach, tyś to, mistrzu złodzieyski. Wszak niewiele czasu na wyjaśnienia. Plugawe bestyje Szachraja naszego Arcykapłana pojmały. Jeżeliż żywym do nas nie wróci, będziemy zgubieni. Na ratunek próbować nie odważylim się... zasię zdolności podstępu i twych perfidii nie mamy. Bestyje, nasze śmiałe poczynania widząc, pewnikiem zabiją go. Przyprowadź go do nas żywym, a rozważymy, jak samego Szachraja pokonać. Arcykapłan więziony yest gdzieś w jaskiniach y komnatach za tym przejściem. Niechże sam Budowniczy krokami twemi kieruje.”"
+		},
+		{
+			"title": "„Nie marnujże więcej czasu. Sprowadź do nas z powrotem Arcykapłana.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1M1302.WAV",
+			"description": "HM1M1302.WAV. Prawdopodobnie nieużywana kwestia dotycząca misji z arcykapłanem."
+		},
+		{
+			"title": "„Stój! Tyś złą drogą podążasz!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1M1303.WAV",
+			"description": "HM1M1303.WAV. Prawdopodobnie nieużywana kwestia dotycząca misji z arcykapłanem."
+		},
+		{
+			"title": "„Dzięki niech będą Budowniczemu! Nasz Arcykapłan wciąż żyje!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1M1304.WAV",
+			"description": "HM1M1304.WAV. Prawdopodobnie nieużywana kwestia dotycząca misji z arcykapłanem."
+		},
+		{
+			"title": "„Ocaliłeś naszego Arcykapłana, lecz nie przyniosłeś nam Dłuta. Odzyskaj naszą najświętszą relikwię, bo inaczej zginiemy.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1M1310.WAV",
+			"description": "HM1M1310.WAV.  Prawdopodobnie nieużywana kwestia dotycząca misji z arcykapłanem. „Ocaliłeś naszego Arcykapłana, lecz nie przyniosłeś nam Dłuta. Odzyskaj naszą najświętszą relikwię, bo inaczej zginiemy.”"
+		},
+		{
+			"title": "„Dzięki ci, żeś tego nie zabił.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1M1311.WAV",
+			"description": "HM1M1311.WAV. Prawdopodobnie nieużywana kwestia dotycząca misji z arcykapłanem."
+		},
+		{
+			"title": "„Odzyskanie Dłuta jest opatrznościowe, lecz musimy mieć naszego Arcykapłana. Pośpiesz się!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1M1312.WAV",
+			"description": "HM1M1312.WAV. Prawdopodobnie nieużywana kwestia dotycząca misji z arcykapłanem. „Odzyskanie Dłuta jest opatrznościowe, lecz musimy mieć naszego Arcykapłana. Pośpiesz się!”"
+		},
+		{
+			"title": "„Dzięki niech będą Budowniczemu. Nie tylko zwróciłeś nam Jego Dłuto, ale dzięki twym staraniom nasz Arcykapłan wciąż żyje.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1M1313.WAV",
+			"description": "HM1M1313.WAV. Prawdopodobnie nieużywana kwestia dotycząca misji z arcykapłanem. „Dzięki niech będą Budowniczemu. Nie tylko zwróciłeś nam Jego Dłuto, ale dzięki twym staraniom nasz Arcykapłan wciąż żyje.”"
+		},
+		{
+			"title": "„Ktoś zrabował przedmiot, któreń nie yego.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1MIS_1.WAV",
+			"description": "HM1MIS_1.WAV. Przeciwnicy mogli komentować brak przedmiotów w świecie gry, ale wygląda na to, że nigdy tego nie robią."
+		},
+		{
+			"title": "„Złodziey! Rabuś!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1MIS_2.WAV",
+			"description": "HM1MIS_2.WAV. Przeciwnicy mogli komentować brak przedmiotów w świecie gry, ale wygląda na to, że nigdy tego nie robią."
+		},
+		{
+			"title": "Mamrotanie z pogłosem (1)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1MUTT1.WAV",
+			"description": "HM1MUTT1.WAV. Nieużywane mamrotanie z pogłosem."
+		},
+		{
+			"title": "Mamrotanie z pogłosem (2)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1MUTT2.WAV",
+			"description": "HM1MUTT2.WAV. Nieużywane mamrotanie z pogłosem."
+		},
+		{
+			"title": "Mamrotanie z pogłosem (3)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1MUTT3.WAV",
+			"description": "HM1MUTT3.WAV. Nieużywane mamrotanie z pogłosem."
+		},
+		{
+			"title": "„Przekaż Mistrzowi Forgerowi, iże ten obrabowany został.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1RMIS1.WAV",
+			"description": "HM1RMIS1.WAV. Przeciwnicy mogli komentować brak przedmiotów w świecie gry, ale wygląda na to, że nigdy tego nie robią."
+		},
+		{
+			"title": "„Któż tędy przeszedł?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1SEC_1.WAV",
+			"description": "HM1SEC_1.WAV. Kwestie na wypadek „naruszenia bezpieczeństwa”, słyszane rzadko, o ile w ogóle."
+		},
+		{
+			"title": "„Intruz stanąłże naprzeciw nas!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1SEC_2.WAV",
+			"description": "HM1SEC_2.WAV. Kwestie na wypadek „naruszenia bezpieczeństwa”, słyszane rzadko, o ile w ogóle."
+		},
+		{
+			"title": "„Uważaj na intruza!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1SEC_3.WAV",
+			"description": "HM1SEC_3.WAV. Kwestie na wypadek „naruszenia bezpieczeństwa”, słyszane rzadko, o ile w ogóle."
+		},
+		{
+			"title": "„Któż tu szpieguje?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1SMA_1.WAV",
+			"description": "HM1SMA_1.WAV. Kwestie na wypadek „drobnej anomalii”, słyszane rzadko, o ile w ogóle."
+		},
+		{
+			"title": "„Ten nieporządek źle wróży.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1SMA_2.WAV",
+			"description": "HM1SMA_2.WAV. Kwestie na wypadek „drobnej anomalii”, słyszane rzadko, o ile w ogóle."
+		},
+		{
+			"title": "„Do mnie! Za nim!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1TELC1.WAV",
+			"description": "HM1TELC1.WAV. Kwestie typu „powiadom towarzysza – potwierdzenie”, słyszane rzadko, o ile w ogóle."
+		},
+		{
+			"title": "„Tędy! Intruz umyka!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1TELC2.WAV",
+			"description": "HM1TELC2.WAV. Kwestie typu „powiadom towarzysza – potwierdzenie”, słyszane rzadko, o ile w ogóle."
+		},
+		{
+			"title": "„Intruz yest tutaj!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1TELC3.WAV",
+			"description": "HM1TELC3.WAV. Kwestie typu „powiadom towarzysza – potwierdzenie”, słyszane rzadko, o ile w ogóle."
+		},
+		{
+			"title": "„Mamy intruza! Prędko! Do mnie!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1TELR1.WAV",
+			"description": "HM1TELR1.WAV. Kwestie typu „powiadom towarzysza – wykrycie”, słyszane rzadko, o ile w ogóle."
+		},
+		{
+			"title": "„Intruz stanął naprzeciw nas!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1TELR2.WAV",
+			"description": "HM1TELR2.WAV. Kwestie typu „powiadom towarzysza – wykrycie”, słyszane rzadko, o ile w ogóle."
+		},
+		{
+			"title": "„Uważaj na ów tego... ów tego łotra!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Hammer1/HM1TELR3.WAV",
+			"description": "HM1TELR3.WAV. Kwestie typu „powiadom towarzysza – wykrycie”, słyszane rzadko, o ile w ogóle."
+		}
+	]
+}

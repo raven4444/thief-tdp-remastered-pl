@@ -1,0 +1,236 @@
+{
+	"$schema": "./vault_schema.json",
+	"items": [
+		{
+			"title": "„Szef domyślał się, że możesz spróbować czegoś tak głupiego!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Thief_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Thief1/TH1A3NA5.WAV",
+			"description": "TH1A3NA5.WAV. Nieużywana kwestia przejścia na 3. poziom czujności."
+		},
+		{
+			"title": "„Wszcząć alarm!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Thief_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Thief1/TH1ALMA1.WAV",
+			"description": "TH1ALMA1.WAV. Na pewnym etapie prac przeciwnicy mogli wzywać się nawzajem do uruchomienia alarmu, jeśli taki był w pobliżu."
+		},
+		{
+			"title": "„Bij na alarm! Ja go powstrzymam!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Thief_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Thief1/TH1ALMW1.WAV",
+			"description": "TH1ALMW1.WAV. Na pewnym etapie prac przeciwnicy mogli wzywać się nawzajem do uruchomienia alarmu, jeśli taki był w pobliżu."
+		},
+		{
+			"title": "„Jasna cholera, to Garrett! Bijcie na alarm!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Thief_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Thief1/TH1ALMW2.WAV",
+			"description": "TH1ALMW2.WAV. Na pewnym etapie prac przeciwnicy mogli wzywać się nawzajem do uruchomienia alarmu, jeśli taki był w pobliżu."
+		},
+		{
+			"title": "„Jesteś strasznie wolny!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Thief_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Thief1/TH1BLK_1.WAV",
+			"description": "TH1BLK_1.WAV. Kwestie nagrano na wypadek, gdy przeciwnik zablokuje cios miecza Garretta, ale wygląda na to, że nigdy nie są używane."
+		},
+		{
+			"title": "„Wygląda na to, że musisz jeszcze poćwiczyć, Garrett!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Thief_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Thief1/TH1BLK_2.WAV",
+			"description": "TH1BLK_2.WAV. Kwestie nagrano na wypadek, gdy przeciwnik zablokuje cios miecza Garretta, ale wygląda na to, że nigdy nie są używane."
+		},
+		{
+			"title": "„Nie dorasta do swojej sławy, co?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Thief_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Thief1/TH1BLKW1.WAV",
+			"description": "TH1BLKW1.WAV. Kwestie nagrano na wypadek, gdy przeciwnik zablokuje cios miecza Garretta, ale wygląda na to, że nigdy nie są używane."
+		},
+		{
+			"title": "„Twoje dni są policzone, Garrett!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Thief_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Thief1/TH1HIT_1.WAV",
+			"description": "TH1HIT_1.WAV. Prawdopodobnie nieużywane kwestie bojowe złodzieja, który trafia przeciwnika."
+		},
+		{
+			"title": "„Nie zapomnę okraść twojego grobu, głupcze!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Thief_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Thief1/TH1HIT_2.WAV",
+			"description": "TH1HIT_2.WAV. Prawdopodobnie nieużywane kwestie bojowe złodzieja, który trafia przeciwnika."
+		},
+		{
+			"title": "„Już nie jesteś taki twardy, Garrett!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Thief_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Thief1/TH1HIT_3.WAV",
+			"description": "TH1HIT_3.WAV. Prawdopodobnie nieużywane kwestie bojowe złodzieja, który trafia przeciwnika."
+		},
+		{
+			"title": "„Mamy cię już!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Thief_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Thief1/TH1HITW1.WAV",
+			"description": "TH1HITW1.WAV. Prawdopodobnie nieużywane kwestie bojowe złodzieja, który trafia przeciwnika."
+		},
+		{
+			"title": "„Jesteś sam, Garrett!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Thief_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Thief1/TH1HITW2.WAV",
+			"description": "TH1HITW2.WAV. Prawdopodobnie nieużywane kwestie bojowe złodzieja, który trafia przeciwnika."
+		},
+		{
+			"title": "„Ha! Och, proszę!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Thief_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Thief1/TH1HND_1.WAV",
+			"description": "TH1HND_1.WAV. Unikalne kwestie na wypadek, gdy złodziej zostaje trafiony, ale nie odnosi obrażeń."
+		},
+		{
+			"title": "„Musisz się bardziej postarać!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Thief_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Thief1/TH1HND_2.WAV",
+			"description": "TH1HND_2.WAV. Unikalne kwestie na wypadek, gdy złodziej zostaje trafiony, ale nie odnosi obrażeń."
+		},
+		{
+			"title": "„Ha! Nie możemy trafić mocniej?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Thief_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Thief1/TH1HND_3.WAV",
+			"description": "TH1HND_3.WAV. Unikalne kwestie na wypadek, gdy złodziej zostaje trafiony, ale nie odnosi obrażeń."
+		},
+		{
+			"title": "„Ktoś mi podbiera szmal!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Thief_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Thief1/TH1MIS_1.WAV",
+			"description": "TH1MIS_1.WAV. Przeciwnicy mogli komentować brak przedmiotów w świecie gry, ale wygląda na to, że nigdy tego nie robią."
+		},
+		{
+			"title": "„Hej, gdzie do diabła on polazł?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Thief_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Thief1/TH1MIS_2.WAV",
+			"description": "TH1MIS_2.WAV. Przeciwnicy mogli komentować brak przedmiotów w świecie gry, ale wygląda na to, że nigdy tego nie robią."
+		},
+		{
+			"title": "„Ktoś staje się chciwy. Miejcie oczy otwarte!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Thief_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Thief1/TH1RMIS1.WAV",
+			"description": "TH1RMIS1.WAV. Przeciwnicy mogli komentować brak przedmiotów w świecie gry, ale wygląda na to, że nigdy tego nie robią."
+		},
+		{
+			"title": "„Mają nasze rzeczy!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Thief_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Thief1/TH1RMIS2.WAV",
+			"description": "TH1RMIS2.WAV. Przeciwnicy mogli komentować brak przedmiotów w świecie gry, ale wygląda na to, że nigdy tego nie robią."
+		},
+		{
+			"title": "„Waza zaginęła! Rzeczy mają się coraz gorzej!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Thief_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Thief1/TH1RMIS3.WAV",
+			"description": "TH1RMIS3.WAV. Przeciwnicy mogli komentować brak przedmiotów w świecie gry, ale wygląda na to, że nigdy tego nie robią."
+		},
+		{
+			"title": "„Ktoś wciska swój nos, gdzie nie powinien!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Thief_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Thief1/TH1SEC_1.WAV",
+			"description": "TH1SEC_1.WAV. Kwestie „naruszenia bezpieczeństwa”, słyszane rzadko, jeśli w ogóle."
+		},
+		{
+			"title": "„Zdecydowanie mamy tutaj intruza!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Thief_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Thief1/TH1SEC_2.WAV",
+			"description": "TH1SEC_2.WAV. Kwestie „naruszenia bezpieczeństwa”, słyszane rzadko, jeśli w ogóle."
+		},
+		{
+			"title": "„Hej, a co to?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Thief_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Thief1/TH1SMA_1.WAV",
+			"description": "TH1SMA_1.WAV. Kwestie „drobnej anomalii”, słyszane rzadko, jeśli w ogóle."
+		},
+		{
+			"title": "„Hej, co to?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Thief_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Thief1/TH1SMA_2.WAV",
+			"description": "TH1SMA_2.WAV. Kwestie „drobnej anomalii”, słyszane rzadko, jeśli w ogóle."
+		},
+		{
+			"title": "„Coś nie tak.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Thief_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Thief1/TH1SMA_3.WAV",
+			"description": "TH1SMA_3.WAV. Kwestie „drobnej anomalii”, słyszane rzadko, jeśli w ogóle."
+		},
+		{
+			"title": "„Znalazłem go!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Thief_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Thief1/TH1TELC1.WAV",
+			"description": "TH1TELC1.WAV. Kwestie „powiadomienia towarzysza przez potwierdzenie”, słyszane rzadko, jeśli w ogóle."
+		},
+		{
+			"title": "„Hej, tam jest!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Thief_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Thief1/TH1TELC2.WAV",
+			"description": "TH1TELC2.WAV. Kwestie „powiadomienia towarzysza przez potwierdzenie”, słyszane rzadko, jeśli w ogóle."
+		},
+		{
+			"title": "„Prędko, on ucieka!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Thief_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Thief1/TH1TELC3.WAV",
+			"description": "TH1TELC3.WAV. Kwestie „powiadomienia towarzysza przez potwierdzenie”, słyszane rzadko, jeśli w ogóle."
+		},
+		{
+			"title": "„Hej, mam tutaj intruza!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Thief_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Thief1/TH1TELR1.WAV",
+			"description": "TH1TELR1.WAV. Kwestie „powiadomienia towarzysza przez odkrycie”, słyszane rzadko, jeśli w ogóle."
+		},
+		{
+			"title": "„Chodźcie tu! To Garrett!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Thief_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Thief1/TH1TELR2.WAV",
+			"description": "TH1TELR2.WAV. Kwestie „powiadomienia towarzysza przez odkrycie”, słyszane rzadko, jeśli w ogóle."
+		},
+		{
+			"title": "„Znalazłem go!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Thief_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Thief1/TH1TELR3.WAV",
+			"description": "TH1TELR3.WAV. Kwestie „powiadomienia towarzysza przez odkrycie”, słyszane rzadko, jeśli w ogóle."
+		},
+		{
+			"title": "„Hej, tu jest!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Thief_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Thief1/TH1TELR4.WAV",
+			"description": "TH1TELR4.WAV. Kwestie „powiadomienia towarzysza przez odkrycie”, słyszane rzadko, jeśli w ogóle."
+		},
+		{
+			"title": "„Garrett jest w kryjówce!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Thief_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Thief1/TH1TELR5.WAV",
+			"description": "TH1TELR5.WAV. Kwestie „powiadomienia towarzysza przez odkrycie”, słyszane rzadko, jeśli w ogóle."
+		}
+	]
+}
