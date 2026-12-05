@@ -1,0 +1,858 @@
+{
+	"items": [
+		{
+			"title": "„Te drzwi są zaryglowane i nie da się ich otworzyć.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar001.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Zamknięte. Potrzebuję klucza.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar002.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Zamknięte. Mogę spróbować otworzyć zamek wytrychem albo znaleźć właściwy klucz.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar003.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta. „Zamknięte. Mogę spróbować otworzyć zamek wytrychem albo znaleźć właściwy klucz.”"
+		},
+		{
+			"title": "„Aaaa, mam!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar004.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„W takim pojemniku może być coś wartościowego.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar005.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Za wysoko.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar006.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Kryształy przydają się do wzmacniania strzał.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar007.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„To się przyda.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar008.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Strzały linowe wbijają się tylko w drewno.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar009.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Zawsze dobrze coś zwędzić.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar010.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„No, to jest warte ceny biletu.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar011.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Teraz łuk będzie strzelał strzałami ogniowymi.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar012.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Teraz łuk będzie strzelał strzałami wodnymi.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar013.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Teraz łuk będzie strzelał strzałami mchowymi.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar014.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Teraz łuk będzie strzelał strzałami gazowymi.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar015.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Wolałbym nie wychodzić na światło.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar016.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Jeśli będę się trzymał blisko ścian, mam szansę, że mnie nie zauważą.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar017.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta. „Jeśli będę się trzymał blisko ścian, mam szansę, że mnie nie zauważą.”"
+		},
+		{
+			"title": "„Lepiej poczekam, aż się odwróci.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar018.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Za dużo ich na raz.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar019.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta. „Za dużo ich na raz.”"
+		},
+		{
+			"title": "„Nie powinienem zostawiać tu ciała.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar021.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Doskonale. Tylko jeden i patrzy w drugą stronę.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar022.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Patrz dalej w tamtą stronę.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar023.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Chyba go zgubiłem.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar024.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Nie znoszę ślepych zaułków. Nigdy nie wiadomo, na co się wpadnie.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar025.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta. „Nie znoszę ślepych zaułków. Nigdy nie wiadomo, na co się wpadnie.”"
+		},
+		{
+			"title": "„Prawie zawsze opłaca się podsłuchać pod drzwiami, zanim się je otworzy.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar026.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta. „Prawie zawsze opłaca się podsłuchać pod drzwiami, zanim się je otworzy.”"
+		},
+		{
+			"title": "„Jeśli trafię go pałką, zanim mnie zauważy, padnie bez jednego dźwięku.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar027.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta. „Jeśli trafię go pałką, zanim mnie zauważy, padnie bez jednego dźwięku.”"
+		},
+		{
+			"title": "„Krwawo wyszło. Powinienem przenieść ciało, ale jeśli ktoś tędy przejdzie, może się domyślić, że coś jest nie tak.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar028.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta. „Krwawo wyszło. Powinienem przenieść ciało, ale jeśli ktoś tędy przejdzie, może się domyślić, że coś jest nie tak.”"
+		},
+		{
+			"title": "„Uuh! This is not good.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar029.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Mógłbym go zdjąć strzałą, ale jeśli chybię, zdradzę się.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar030.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta. „Mógłbym go zdjąć strzałą, ale jeśli chybię, zdradzę się.”"
+		},
+		{
+			"title": "„Dużo fajerwerków, ale mało dyskrecji. Muszę na nie uważać.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar031.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta. „Dużo fajerwerków, ale mało dyskrecji. Muszę na nie uważać.”"
+		},
+		{
+			"title": "„Strzały wodne najlepiej nadają się do gaszenia pochodni.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar032.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Strzałami mchowymi strzela się w głośne podłoże, żeby móc po nim chodzić bez hałasu.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar033.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta. „Strzałami mchowymi strzela się w głośne podłoże, żeby móc po nim chodzić bez hałasu.”"
+		},
+		{
+			"title": "„Nie ma sensu strzelać nimi w podłogę.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar034.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta. „Nie ma sensu strzelać nimi w podłogę.”"
+		},
+		{
+			"title": "„Muszę pamiętać, że chlapanie w wodzie robi sporo hałasu.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar035.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta. „Muszę pamiętać, że chlapanie w wodzie robi sporo hałasu.”"
+		},
+		{
+			"title": "„Nie mogę zostać za długo pod wodą, bo się utopię!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar036.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta. Kwestię wykorzystano później w Thief 2."
+		},
+		{
+			"title": "„Zostało mi powietrza na kilka sekund!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar037.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Nie dam rady płynąć pod ten prąd!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar038.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta. Prawdopodobnie miała trafić do misji „Ucieczka z Więzienia Rozpadlin”."
+		},
+		{
+			"title": "„Takie beczki to w razie czego dobra osłona.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar039.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Za takimi skrzyniami łatwo się ukryć.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar040.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Każdy klucz pasuje do jakiegoś zamka.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar041.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Ach! Na tych kafelkach jestem zbyt głośny.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar043.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Walking over metal is noisy.... I have to be careful.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar044.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Hmmm... Interesujące.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar046.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Ciekawe, co tu się wydarzyło?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar047.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„To nie funkcjonuje już od wielu lat.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar048.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„W jaki sposób mógłbym się tam dostać?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar049.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Hmmm... Gdzieś tu musi być droga w dół.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar050.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Tu się nie poszczęściło.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar100.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Nie otworzę tego.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar101.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Nie mogę tędy przejść.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar102.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Nie mogę pójść tą drogą.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar103.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Nie tędy droga.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar104.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Ach, no point in going here.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar105.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Tu nie ma po co się fatygować.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar106.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Tędy nic ciekawego.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar107.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Nic tu nie ma, co by mnie interesowało.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar108.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„To nie funkcjonuje.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar110.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Niezbyt pożyteczne.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar111.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Hmm. Teraz nie da się tego otworzyć.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar120.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Wygląda na to, że nie da się tego otworzyć.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar121.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Ciemna noc!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar06100.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„To pokryje czynsz.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar06101.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Fuj! Kanały to zdecydowanie nie jest najbardziej efektowna część tej roboty.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar06103.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta. „Fuj! Kanały to zdecydowanie nie jest najbardziej efektowna część tej roboty.”"
+		},
+		{
+			"title": "„To właśnie chciałem usłyszeć.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar06107.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Kocham to uczucie, gdy pieniążki kleją mi się do rąk.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar06108.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Cóż za niespodzianka.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar12107.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Wymknę się przez okno.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar99100.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Lepiej brać się do roboty.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar99102.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Łacher?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar99103.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Lepiej skryję się w cieniu, zanim mnie zobaczą.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar99104.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Nie mogę się tu chować w nieskończoność.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar99105.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Ten facet powinien trochę schudnąć!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar99106.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„To zamknie mu mordę!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar99107.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Ci panowie nie mają za grosz poczucia humoru.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar99108.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Ach... Mój ulubiony rocznik!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar99109.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta. Kwestię wykorzystano później w Thief 2."
+		},
+		{
+			"title": "„Pokojówka musi mieć wolny wieczór.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Gar99110.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Hmmm...”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/GARHMMM.WAV",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Hmmm... Zbyt wielu, nie przejdę.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Garm0201.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta. W remasterze przywrócona na poziomie trudności Normalny."
+		},
+		{
+			"title": "„Tylko jeden strażnik. Mimo wszystko dobrze byłoby go ogłuszyć.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Garm0202.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Ha! Czy mógłbyś być nieco bardziej pomocny?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Garm0204.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta. W remasterze przywrócona na poziomie trudności Normalny."
+		},
+		{
+			"title": "„Lepiej nie zostawiać za sobą zbyt wielu ciał.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/Garm0205.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Powinienem być już blisko wejścia do więzienia.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/GARM0301.WAV",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta, zapewne z misji „Ucieczka z Więzienia Rozpadlin”."
+		},
+		{
+			"title": "„Nie zobaczy mnie, dopóki trzymam się cienia, ale żeby dojść do schodów, będę musiał przejść przez światło.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/GARM0302.WAV",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta. „Nie zobaczy mnie, dopóki trzymam się cienia, ale żeby dojść do schodów, będę musiał przejść przez światło.”"
+		},
+		{
+			"title": "„Zablokowane z drugiej strony.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/GARM0304.WAV",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Lepiej, żeby nikt nie uderzył w ten gong, bo zbiegnie się więcej gości, niż dam radę obsłużyć.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/GARM0305.WAV",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta. „Lepiej, żeby nikt nie uderzył w ten gong, bo zbiegnie się więcej gości, niż dam radę obsłużyć.”"
+		},
+		{
+			"title": "„Naprawdę ostatnie, czego ten świat potrzebuje, to jeszcze więcej Młotów!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/GARM0306.WAV",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Więcej niż jeden. To komplikuje nieco sprawę.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/GARM0307.WAV",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Jestem na właściwej ścieżce.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/GARM0308.WAV",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Nie znoszę ślepych zaułków. Nigdy nie wiadomo, na co się wpadnie.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/GARM0309.WAV",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta. „Nie znoszę ślepych zaułków. Nigdy nie wiadomo, na co się wpadnie.”"
+		},
+		{
+			"title": "„Lepiej pozostać w cieniu. Jeśli mnie zauważą, będę miał kłopoty.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/GARM0311.WAV",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta. „Lepiej pozostać w cieniu. Jeśli mnie zauważą, będę miał kłopoty.”"
+		},
+		{
+			"title": "„Tak... Cela czwarta. Kusy, lepiej, żebyś to docenił.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/GARM0312.WAV",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„To jest zbyt łatwe.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/GARM0313.WAV",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Ilu oni mają tutaj strażników?!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/GARM0314.WAV",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Który z nich to Kusy? I jak przesunę kraty?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/GARM0315.WAV",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta. „Który z nich to Kusy? I jak przesunę kraty?”"
+		},
+		{
+			"title": "„Patrz dalej w tamtą stronę.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/GARM0316.WAV",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Założę się, że tam jest mechanizm otwierający drzwi.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/GARM0317.WAV",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Cóż, sprawa przegrana. Czas się wynosić, zanim wyląduję w sąsiedniej celi.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/GARM0318.WAV",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta. „Cóż, sprawa przegrana. Czas się wynosić, zanim wyląduję w sąsiedniej celi.”"
+		},
+		{
+			"title": "„No point going that way...it'll be crawling with Hammers.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/GARM0321.WAV",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Oni traktują to wszystko zdecydowanie zbyt poważnie.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/GARM0322.WAV",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Jeśli będę dalej szedł w górę, skończy mi się budynek.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/GARM0323.WAV",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Ta droga nie jest najlepszym pomysłem... Brakuje miejsc do ukrycia.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/GARM0324.WAV",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Koniec końców potrafię pływać lepiej niż człowiek z ogromnym młotem.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/GARM0327.WAV",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta. „Koniec końców potrafię pływać lepiej niż człowiek z ogromnym młotem.”"
+		},
+		{
+			"title": "„Interesująca przechadzka. Ciekawe, czy Młotki daliby radę.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/GARM0329.WAV",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Niezbyt eleganckie wejście, ale działa!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/GARM0401.WAV",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Cholera, tam musi być inne wejście.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/GARM0403.WAV",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Co to za dźwięk?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/GARM0404.WAV",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Ty tego już ze sobą nie weźmiesz. Ja owszem.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/GARM0405.WAV",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Zatem to jest ten słynny Róg Kwintusa. Mam nadzieję, że nikt nie będzie miał przeciwko, gdy zabiorę go ze sobą.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/GARM0407.WAV",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta. „Zatem to jest ten słynny Róg Kwintusa. Mam nadzieję, że nikt nie będzie miał przeciwko, gdy zabiorę go ze sobą.”"
+		},
+		{
+			"title": "„To tyle, jeśli chodzi o Felixa.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/GARM0408.WAV",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Heh.... How rude!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/garm0410.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Ładny widok. Ciekawe, czy i śmierć by to doceniła.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/garm0412.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Jestem coraz bliżej.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/garm0414.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Heh... Chłopaki nie wyglądają zbyt poważnie.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/garm0415.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Nawet tego nie skomentuję...”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/garOT01.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Nazwałbym to \\\"błędem\\\".”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/garOT02.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Hej, wracaj tu!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/garOT03.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Oooo tak. On już przepadł.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/garOT04.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta. Kwestię wykorzystano później w Thief 2."
+		},
+		{
+			"title": "„Niech ktoś zapali zapałkę.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/garOT05.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Co do diabła w ogóle oznacza \\\"łacher\\\"?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/garOT06.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Nie cierpię nowoczesnych trendów.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/garOT07.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Bafford chyba ma nie po kolei w głowie.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/garOT08.wav",
+			"description": "Prawdopodobnie nieużywana kwestia Garretta."
+		},
+		{
+			"title": "„Tego tylko światu trzeba... więcej e-maili!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Garrett/new_mail.wav",
+			"description": "Użyta w motywie pulpitu Windows 98."
+		}
+	]
+}

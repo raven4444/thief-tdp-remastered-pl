@@ -1,0 +1,432 @@
+{
+	"$schema": "./vault_schema.json",
+	"items": [
+		{
+			"title": "„(nuci)”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3A0HU4.WAV",
+			"description": "HM3A0HU4.WAV. Nucenie Młotodzierżcy, którego nigdy nie użyto."
+		},
+		{
+			"title": "„(nuci)”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3A0HU5.WAV",
+			"description": "HM3A0HU5.WAV. Nucenie Młotodzierżcy, którego nigdy nie użyto."
+		},
+		{
+			"title": "„(nuci)”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3A0HU6.WAV",
+			"description": "HM3A0HU6.WAV. Nucenie Młotodzierżcy, którego nigdy nie użyto."
+		},
+		{
+			"title": "„Odnoszę wrażenie, jakobyż wszystko wokół nie funkcjonowało tak, jakoż winno funkcjonować. A porządek być musi...”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3A0MU4.WAV",
+			"description": "HM3A0MU4.WAV. Nieużywane mamrotanie. „Odnoszę wrażenie, jakobyż wszystko wokół nie funkcjonowało tak, jakoż winno funkcjonować. A porządek być musi...”"
+		},
+		{
+			"title": "„Zmuszony jestem wykonywać wszystko wedle uznania własnego y najlepiej, jak tylko potrafię, bez dodatkowej pomocy, nie polegając na innych...”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3A0MU5.WAV",
+			"description": "HM3A0MU5.WAV. Nieużywane mamrotanie. „Zmuszony jestem wykonywać wszystko wedle uznania własnego y najlepiej, jak tylko potrafię, bez dodatkowej pomocy, nie polegając na innych...”"
+		},
+		{
+			"title": "„Bijże na alarm! Do broni!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3ALMA1.WAV",
+			"description": "HM3ALMA1.WAV. Na pewnym etapie prac przeciwnicy mogli wzywać się nawzajem do uruchomienia alarmu, jeśli był w pobliżu."
+		},
+		{
+			"title": "„Złodziey! Niech alarm twą zgubę zapowie!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3ALMA2.WAV",
+			"description": "HM3ALMA2.WAV. Na pewnym etapie prac przeciwnicy mogli wzywać się nawzajem do uruchomienia alarmu, jeśli był w pobliżu."
+		},
+		{
+			"title": "„Bijże na alarm przeciw ów łotrowi!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3ALMW1.WAV",
+			"description": "HM3ALMW1.WAV. Na pewnym etapie prac przeciwnicy mogli wzywać się nawzajem do uruchomienia alarmu, jeśli był w pobliżu."
+		},
+		{
+			"title": "„Budowniczy, błogosław ów cios!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3ATL_1.WAV",
+			"description": "HM3ATL_1.WAV. Kwestia przy atakowaniu Garretta, gdy postać przegrywa walkę."
+		},
+		{
+			"title": "„Budowniczy, powal ów łotra!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3ATL_2.WAV",
+			"description": "HM3ATL_2.WAV. Kwestia przy atakowaniu Garretta, gdy postać przegrywa walkę."
+		},
+		{
+			"title": "„Yah!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3ATL_3.WAV",
+			"description": "HM3ATL_3.WAV. Kwestia przy atakowaniu Garretta, gdy postać przegrywa walkę."
+		},
+		{
+			"title": "„Aah!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3ATL_4.WAV",
+			"description": "HM3ATL_4.WAV. Kwestia przy atakowaniu Garretta, gdy postać przegrywa walkę."
+		},
+		{
+			"title": "„Yeeaa... Aaah!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3ATL_5.WAV",
+			"description": "HM3ATL_5.WAV. Kwestia przy atakowaniu Garretta, gdy postać przegrywa walkę."
+		},
+		{
+			"title": "„Haa... Aaah!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3ATL_6.WAV",
+			"description": "HM3ATL_6.WAV. Kwestia przy atakowaniu Garretta, gdy postać przegrywa walkę."
+		},
+		{
+			"title": "„Na strzępy cię rozerwę, intruzie!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3ATN_1.WAV",
+			"description": "HM3ATN_1.WAV. Kwestia przy ataku."
+		},
+		{
+			"title": "„Pzygotuj się na uzasadnienie przed Budowniczym swej przykrej egzystencyi!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3ATN_2.WAV",
+			"description": "HM3ATN_2.WAV. Kwestia przy ataku."
+		},
+		{
+			"title": "„Tyś jest gwoździem!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3ATN_6.WAV",
+			"description": "HM3ATN_6.WAV. Kwestia przy ataku."
+		},
+		{
+			"title": "„Tyś szpetnym stworzeniem!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3ATN_7.WAV",
+			"description": "HM3ATN_7.WAV. Kwestia przy ataku."
+		},
+		{
+			"title": "„Ów oddech był twym ostatnim, złodzieju!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3ATN_8.WAV",
+			"description": "HM3ATN_8.WAV. Kwestia przy ataku."
+		},
+		{
+			"title": "„Budowniczy! Jam wzywam gniew Twój!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3ATP_1.WAV",
+			"description": "HM3ATP_1.WAV. Kwestia przy atakowaniu Garretta, gdy postać wygrywa walkę."
+		},
+		{
+			"title": "„Padnij przed mą chwałą, łotrze!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3ATP_2.WAV",
+			"description": "HM3ATP_2.WAV. Kwestia przy atakowaniu Garretta, gdy postać wygrywa walkę."
+		},
+		{
+			"title": "„Tłucz go, młocie mój!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3ATP_3.WAV",
+			"description": "HM3ATP_3.WAV. Kwestia przy atakowaniu Garretta, gdy postać wygrywa walkę."
+		},
+		{
+			"title": "„Rozgromienie cię jest tak banalne!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3ATW_1.WAV",
+			"description": "HM3ATW_1.WAV. Rzadko słyszane kwestie bojowe."
+		},
+		{
+			"title": "„Dostrzegam strach w oczach twych!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3ATW_2.WAV",
+			"description": "HM3ATW_2.WAV. Rzadko słyszane kwestie bojowe."
+		},
+		{
+			"title": "„Przybijże ze mną ten gwóźdź, bracie mój!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3ATWW1.WAV",
+			"description": "HM3ATWW1.WAV. Rzadko słyszane kwestie bojowe."
+		},
+		{
+			"title": "„Nigdy nie zdołasz zapanować!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3BLK_1.WAV",
+			"description": "HM3BLK_1.WAV. Kwestie nagrano na wypadek, gdy przeciwnik zablokuje cios miecza Garretta, ale wygląda na to, że nigdy nie są używane."
+		},
+		{
+			"title": "„Wszystek twych sił ci służy.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3BLK_2.WAV",
+			"description": "HM3BLK_2.WAV. Kwestie nagrano na wypadek, gdy przeciwnik zablokuje cios miecza Garretta, ale wygląda na to, że nigdy nie są używane."
+		},
+		{
+			"title": "„W prawość przeciw tobie uzbrojony jestem.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3BLK_3.WAV",
+			"description": "HM3BLK_3.WAV. Kwestie nagrano na wypadek, gdy przeciwnik zablokuje cios miecza Garretta, ale wygląda na to, że nigdy nie są używane."
+		},
+		{
+			"title": "„Nieporuszonymi stoymy przeciw niemu.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3BLKW1.WAV",
+			"description": "HM3BLKW1.WAV. Kwestie nagrano na wypadek, gdy przeciwnik zablokuje cios miecza Garretta, ale wygląda na to, że nigdy nie są używane."
+		},
+		{
+			"title": "„Chwiej się y upadnij, łotrze!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3HIT_1.WAV",
+			"description": "HM3HIT_1.WAV. Rzadko słyszana kwestia bojowa."
+		},
+		{
+			"title": "„Twa śmierć na ciebie pogląda!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3HIT_2.WAV",
+			"description": "HM3HIT_2.WAV. Rzadko słyszana kwestia bojowa."
+		},
+		{
+			"title": "„Nadal nie jest ci przykro?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3HIT_3.WAV",
+			"description": "HM3HIT_3.WAV. Rzadko słyszana kwestia bojowa."
+		},
+		{
+			"title": "„Pogódź się ze swą porażką!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3HIT_4.WAV",
+			"description": "HM3HIT_4.WAV. Rzadko słyszana kwestia bojowa."
+		},
+		{
+			"title": "„Mamy łotra!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3HITW1.WAV",
+			"description": "HM3HITW1.WAV. Rzadko słyszana kwestia bojowa."
+		},
+		{
+			"title": "„Tłuczże! Tłuczże, Bracie!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3HITW2.WAV",
+			"description": "HM3HITW2.WAV. Rzadko słyszana kwestia bojowa."
+		},
+		{
+			"title": "„Ach! Kruszę się, Bracie!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3HLOW1.WAV",
+			"description": "HM3HLOW1.WAV. Rzadko słyszana kwestia bojowa."
+		},
+		{
+			"title": "„Spróbuj raz jeszcze, łotrze! Snadź mnie trafisz!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3HND_1.WAV",
+			"description": "HM3HND_1.WAV. Unikalne kwestie na wypadek, gdy Młotodzierżca zostanie trafiony, ale nie odniesie obrażeń."
+		},
+		{
+			"title": "„Czyże był to twój najlepszy cios?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3HND_2.WAV",
+			"description": "HM3HND_2.WAV. Unikalne kwestie na wypadek, gdy Młotodzierżca zostanie trafiony, ale nie odniesie obrażeń."
+		},
+		{
+			"title": "„Broń twa niczym przeciwko mnie!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3HND_3.WAV",
+			"description": "HM3HND_3.WAV. Unikalne kwestie na wypadek, gdy Młotodzierżca zostanie trafiony, ale nie odniesie obrażeń."
+		},
+		{
+			"title": "„Nowicjuszu, próżnujesz. Nie masz nic do roboty?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3M1002.WAV",
+			"description": "HM3M1002.WAV. Kwestie do misji „W przebraniu”, ale prawdopodobnie nigdy nieużywane."
+		},
+		{
+			"title": "„Nie winno ci w barakach przebywać, Bracie. Pamiętaj, iże nowicjuszom jest to wzbronione!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3M1003.WAV",
+			"description": "HM3M1003.WAV. Kwestie do misji „W przebraniu”, ale prawdopodobnie nigdy nieużywane. „Nie winno ci w barakach przebywać, Bracie. Pamiętaj, iże nowicjuszom jest to wzbronione!”"
+		},
+		{
+			"title": "„Ach! W samą porę przybywasz. Świecznik z ołtarza zapodziano w jadalni. Przynieśże mi go, proszę, co rychlej.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3M1004.WAV",
+			"description": "HM3M1004.WAV. Kwestie do misji „W przebraniu”, ale prawdopodobnie nigdy nieużywane. „Ach! W samą porę przybywasz. Świecznik z ołtarza zapodziano w jadalni. Przynieśże mi go, proszę, co rychlej.”"
+		},
+		{
+			"title": "„Dzięki ci za trud. Zostaw świecznik na podłodze przy ołtarzu.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3M1005.WAV",
+			"description": "HM3M1005.WAV. Kwestie do misji „W przebraniu”, ale prawdopodobnie nigdy nieużywane. „Dzięki ci za trud. Zostaw świecznik na podłodze przy ołtarzu.”"
+		},
+		{
+			"title": "„Natychmiast przestań biegać. Drwisz z Pokoju Budowniczego.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3M1006.WAV",
+			"description": "HM3M1006.WAV. Kwestie do misji „W przebraniu”, ale prawdopodobnie nigdy nieużywane. „Natychmiast przestań biegać. Drwisz z Pokoju Budowniczego.”"
+		},
+		{
+			"title": "„Witaj, chłopcze.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3M1007.WAV",
+			"description": "HM3M1007.WAV. Kwestie do misji „W przebraniu”, ale prawdopodobnie nigdy nieużywane."
+		},
+		{
+			"title": "„Dobrego dnia.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3M1008.WAV",
+			"description": "HM3M1008.WAV. Kwestie do misji „W przebraniu”, ale prawdopodobnie nigdy nieużywane."
+		},
+		{
+			"title": "„Podnieść bramę!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3M1009.WAV",
+			"description": "HM3M1009.WAV. Kwestie do misji „W przebraniu”, ale prawdopodobnie nigdy nieużywane."
+		},
+		{
+			"title": "„Masz dla mnie listy uwierzytelniające, Nowicjuszu?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3M1010.WAV",
+			"description": "HM3M1010.WAV. Kwestie do misji „W przebraniu”, ale prawdopodobnie nigdy nieużywane."
+		},
+		{
+			"title": "„Stój, nowicjuszu. Pokażże mi to... Zaraz, tyś nie jest prawdziwym nowicjuszem! Zapłacisz za swe wtargnięcie!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/hm3m1011.wav",
+			"description": "hm3m1011.wav. Kwestie do misji „W przebraniu”, ale prawdopodobnie nigdy nieużywane. „Stój, nowicjuszu. Pokażże mi to... Zaraz, tyś nie jest prawdziwym nowicjuszem! Zapłacisz za swe wtargnięcie!”"
+		},
+		{
+			"title": "„Strzeżcie się! Ograbiono nas!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3RMIS1.WAV",
+			"description": "HM3RMIS1.WAV. Przeciwnicy mogli komentować brak przedmiotów w świecie gry, ale wygląda na to, że nigdy tego nie robią."
+		},
+		{
+			"title": "„Policzone są twe chwile, rzezimieszku, jam na tropie twym.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3SEC_1.WAV",
+			"description": "HM3SEC_1.WAV. Kwestie na wypadek „naruszenia bezpieczeństwa”, słyszane rzadko, o ile w ogóle. „Policzone są twe chwile, rzezimieszku, jam na tropie twym.”"
+		},
+		{
+			"title": "„Odszukaj obcego w naszych szeregach.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3SEC_2.WAV",
+			"description": "HM3SEC_2.WAV. Kwestie na wypadek „naruszenia bezpieczeństwa”, słyszane rzadko, o ile w ogóle."
+		},
+		{
+			"title": "„Potęga intruza niczym woda przeciw skale!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3SEC_3.WAV",
+			"description": "HM3SEC_3.WAV. Kwestie na wypadek „naruszenia bezpieczeństwa”, słyszane rzadko, o ile w ogóle."
+		},
+		{
+			"title": "„Wszak, to się nie godzi.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3SMA_1.WAV",
+			"description": "HM3SMA_1.WAV. Kwestie na wypadek „drobnej anomalii”, słyszane rzadko, o ile w ogóle."
+		},
+		{
+			"title": "„Zaprawdę to mi się nie podoba. Coś kroczy.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3SMA_2.WAV",
+			"description": "HM3SMA_2.WAV. Kwestie na wypadek „drobnej anomalii”, słyszane rzadko, o ile w ogóle."
+		},
+		{
+			"title": "„Ujmij go!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3TELC1.WAV",
+			"description": "HM3TELC1.WAV. Kwestie typu „powiadom towarzysza – potwierdzenie”, słyszane rzadko, o ile w ogóle."
+		},
+		{
+			"title": "„Do mnie! Powstrzymajcie go, nim dalej zbezcześci to miejsce!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3TELC2.WAV",
+			"description": "HM3TELC2.WAV. Kwestie typu „powiadom towarzysza – potwierdzenie”, słyszane rzadko, o ile w ogóle."
+		},
+		{
+			"title": "„Tutaj! Bądź ostrożny! Wszak on uzbrojony!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3TELC3.WAV",
+			"description": "HM3TELC3.WAV. Kwestie typu „powiadom towarzysza – potwierdzenie”, słyszane rzadko, o ile w ogóle."
+		},
+		{
+			"title": "„Między nami jest złodziey. Do mnie! Do mnie!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3TELR1.WAV",
+			"description": "HM3TELR1.WAV. Kwestie typu „powiadom towarzysza – wykrycie”, słyszane rzadko, o ile w ogóle."
+		},
+		{
+			"title": "„Tegoż intruza się strzeżcie!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3TELR2.WAV",
+			"description": "HM3TELR2.WAV. Kwestie typu „powiadom towarzysza – wykrycie”, słyszane rzadko, o ile w ogóle."
+		},
+		{
+			"title": "„Wąż we własnej osobie się ukazał!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"sound": "/vault/Sounds/Characters/Hammer3/HM3TELR3.WAV",
+			"description": "HM3TELR3.WAV. Kwestie typu „powiadom towarzysza – wykrycie”, słyszane rzadko, o ile w ogóle."
+		}
+	]
+}

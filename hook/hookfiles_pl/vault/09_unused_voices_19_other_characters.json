@@ -1,0 +1,276 @@
+{
+	"$schema": "./vault_schema.json",
+	"items": [
+		{
+			"title": "Kusy",
+			"type": "folder",
+			"image": "/vault/Sounds/Characters/Cutty_icon.png",
+			"description": "Stary Kusy miał kilka nieużywanych kwestii.",
+			"items": [
+				{
+					"title": "Alternatywna kwestia: „Szczekaj, szczekaj, szczeniaku!”",
+					"type": "sound",
+					"image": "/vault/Sounds/Characters/Cutty_icon.png",
+					"sound": "/vault/Sounds/Characters/Cutty/asterisk.wav",
+					"description": "Nagrana przez innego aktora głosowego. Wykorzystana w oficjalnym motywie pulpitu Thief dla Windows 98."
+				},
+				{
+					"title": "„Uuuurrrgh...”",
+					"type": "sound",
+					"image": "/vault/Sounds/Characters/Cutty_icon.png",
+					"sound": "/vault/Sounds/Characters/Cutty/CUTC0108.WAV",
+					"description": "Nieużywana kwestia umierającego Kusego. Ostatecznie po prostu się przewraca."
+				},
+				{
+					"title": "„Garrett, czy to ty?! Tutaj! Podejdź szczeniaku.”",
+					"type": "sound",
+					"image": "/vault/Sounds/Characters/Cutty_icon.png",
+					"sound": "/vault/Sounds/Characters/Cutty/CUTM0301.WAV",
+					"description": "Kwestia, która miała zapewne pomóc graczowi ustalić, gdzie jest Kusy, gdy przechodził w pobliżu."
+				},
+				{
+					"title": "„Garrett, przestań w koło łacherować. Stary Kusy nie na się nabrać na twoje sztuczki.”",
+					"type": "sound",
+					"image": "/vault/Sounds/Characters/Cutty_icon.png",
+					"sound": "/vault/Sounds/Characters/Cutty/CUTM0302.WAV",
+					"description": "Kwestia, która miała zapewne pomóc graczowi ustalić, gdzie jest Kusy, gdy przechodził w pobliżu."
+				}
+			]
+		},
+		{
+			"title": "Instruktor Opiekunów",
+			"type": "folder",
+			"image": "/vault/Sounds/Characters/Keeper_icon.png",
+			"description": "Nieużywane kwestie instruktora Opiekunów.",
+			"items": [
+				{
+					"title": "„Dalej synu, kontynuuj szkolenie. Powiedz, jeśli mam powtórzyć instrukcje.”",
+					"type": "sound",
+					"image": "/vault/Sounds/Characters/Keeper_icon.png",
+					"sound": "/vault/Sounds/Characters/Keeper1/KE1M0101.WAV",
+					"description": "hmta1__1.wav. Nieużywana kwestia Opiekuna."
+				},
+				{
+					"title": "„Nie trzymasz się zasad, młody człowieku.”",
+					"type": "sound",
+					"image": "/vault/Sounds/Characters/Keeper_icon.png",
+					"sound": "/vault/Sounds/Characters/Keeper1/KE1M0102.WAV",
+					"description": "hmta1h_1.wav. Nieużywana kwestia Opiekuna."
+				},
+				{
+					"title": "„Jestem pod wrażeniem chłopcze. Żywię nadzieję, iż wykorzystasz swój talent z taką samą rozwagą, jak umiejętności.”",
+					"type": "sound",
+					"image": "/vault/Sounds/Characters/Keeper_icon.png",
+					"sound": "/vault/Sounds/Characters/Keeper1/KE1M0143.WAV",
+					"description": "KE1M0143.WAV. Nieużywana kwestia Opiekuna."
+				}
+			]
+		},
+		{
+			"title": "Raoul / Pustelnik",
+			"type": "folder",
+			"image": "/vault/Sounds/Characters/Raoul_icon.png",
+			"description": "Przystojny młody właściciel opery miał kilka nieużywanych kwestii.",
+			"items": [
+				{
+					"title": "„Hę?”",
+					"type": "sound",
+					"image": "/vault/Sounds/Characters/Raoul_icon.png",
+					"sound": "/vault/Sounds/Characters/Hermit/hmta1__1.wav",
+					"description": "hmta1__1.wav. Raoul może od początku być wrogo nastawiony do gracza – nagrano dla niego kwestie na tę okoliczność."
+				},
+				{
+					"title": "„Dźwięk... dźwięk?”",
+					"type": "sound",
+					"image": "/vault/Sounds/Characters/Raoul_icon.png",
+					"sound": "/vault/Sounds/Characters/Hermit/hmta1h_1.wav",
+					"description": "hmta1h_1.wav. Raoul może od początku być wrogo nastawiony do gracza – nagrano dla niego kwestie na tę okoliczność."
+				},
+				{
+					"title": "„Hmmm... Czy oczy me mnie zwodzą?”",
+					"type": "sound",
+					"image": "/vault/Sounds/Characters/Raoul_icon.png",
+					"sound": "/vault/Sounds/Characters/Hermit/hmta1v_1.wav",
+					"description": "hmta1v_1.wav. Raoul może od początku być wrogo nastawiony do gracza – nagrano dla niego kwestie na tę okoliczność."
+				},
+				{
+					"title": "„Kto ta jest?”",
+					"type": "sound",
+					"image": "/vault/Sounds/Characters/Raoul_icon.png",
+					"sound": "/vault/Sounds/Characters/Hermit/hmta2__1.wav",
+					"description": "hmta2__1.wav. Raoul może od początku być wrogo nastawiony do gracza – nagrano dla niego kwestie na tę okoliczność."
+				},
+				{
+					"title": "„Nie krzywdź... mnie... proszę!”",
+					"type": "sound",
+					"image": "/vault/Sounds/Characters/Raoul_icon.png",
+					"sound": "/vault/Sounds/Characters/Hermit/hmta3__1.wav",
+					"description": "hmta3__1.wav. Raoul może od początku być wrogo nastawiony do gracza – nagrano dla niego kwestie na tę okoliczność."
+				},
+				{
+					"title": "„Och!”",
+					"type": "sound",
+					"image": "/vault/Sounds/Characters/Raoul_icon.png",
+					"sound": "/vault/Sounds/Characters/Hermit/hmtbak_1.wav",
+					"description": "hmtbak_1.wav. Raoul może od początku być wrogo nastawiony do gracza – nagrano dla niego kwestie na tę okoliczność."
+				},
+				{
+					"title": "Trafienie przy wysokim zdrowiu (1)",
+					"type": "sound",
+					"image": "/vault/Sounds/Characters/Raoul_icon.png",
+					"sound": "/vault/Sounds/Characters/Hermit/hmthhi_1.wav",
+					"description": "hmthhi_1.wav. Raoul może od początku być wrogo nastawiony do gracza – nagrano dla niego kwestie na tę okoliczność."
+				},
+				{
+					"title": "Trafienie przy wysokim zdrowiu (2)",
+					"type": "sound",
+					"image": "/vault/Sounds/Characters/Raoul_icon.png",
+					"sound": "/vault/Sounds/Characters/Hermit/hmthhi_2.wav",
+					"description": "hmthhi_2.wav. Raoul może od początku być wrogo nastawiony do gracza – nagrano dla niego kwestie na tę okoliczność."
+				},
+				{
+					"title": "Trafienie przy niskim zdrowiu (1)",
+					"type": "sound",
+					"image": "/vault/Sounds/Characters/Raoul_icon.png",
+					"sound": "/vault/Sounds/Characters/Hermit/hmthlo_1.wav",
+					"description": "hmthlo_1.wav. Raoul może od początku być wrogo nastawiony do gracza – nagrano dla niego kwestie na tę okoliczność."
+				},
+				{
+					"title": "Trafienie przy niskim zdrowiu (2)",
+					"type": "sound",
+					"image": "/vault/Sounds/Characters/Raoul_icon.png",
+					"sound": "/vault/Sounds/Characters/Hermit/hmthlo_2.wav",
+					"description": "hmthlo_2.wav. Raoul może od początku być wrogo nastawiony do gracza – nagrano dla niego kwestie na tę okoliczność."
+				},
+				{
+					"title": "Trafienie przy niskim zdrowiu (3)",
+					"type": "sound",
+					"image": "/vault/Sounds/Characters/Raoul_icon.png",
+					"sound": "/vault/Sounds/Characters/Hermit/hmthlo_3.wav",
+					"description": "hmthlo_3.wav. Raoul może od początku być wrogo nastawiony do gracza – nagrano dla niego kwestie na tę okoliczność."
+				},
+				{
+					"title": "Trafienie przy niskim zdrowiu (4)",
+					"type": "sound",
+					"image": "/vault/Sounds/Characters/Raoul_icon.png",
+					"sound": "/vault/Sounds/Characters/Hermit/hmthlo_4.wav",
+					"description": "hmthlo_4.wav. Raoul może od początku być wrogo nastawiony do gracza – nagrano dla niego kwestie na tę okoliczność."
+				}
+			]
+		},
+		{
+			"title": "Murus",
+			"type": "folder",
+			"image": "/vault/Sounds/Characters/Murus_icon.png",
+			"description": "Murus mógł powiedzieć więcej, ale tych kwestii nie wykorzystano.",
+			"items": [
+				{
+					"title": "„Hmmm... Dlaczego nie mogę sobie przypomnieć, gdzie pozostawiłem swe rzeczy?”",
+					"type": "sound",
+					"image": "/vault/Sounds/Characters/Murus_icon.png",
+					"sound": "/vault/Sounds/Characters/Murus/MURA0MU1.WAV",
+					"description": "MURA0MU1.WAV. Po rozmowie z Garrettem Murus milknie albo znika, więc te kwestie najwyraźniej nigdy nie są odtwarzane."
+				},
+				{
+					"title": "„Och, miejsce to jest bezhołowiem. Dlaczegoż wtajemniczeni nie utrzymują go w czystości?”",
+					"type": "sound",
+					"image": "/vault/Sounds/Characters/Murus_icon.png",
+					"sound": "/vault/Sounds/Characters/Murus/MURA0MU2.WAV",
+					"description": "MURA0MU2.WAV. Po rozmowie z Garrettem Murus milknie albo znika, więc te kwestie najwyraźniej nigdy nie są odtwarzane."
+				},
+				{
+					"title": "„Hmmm... Zastanawia mnie, czego szuka szabrownik.”",
+					"type": "sound",
+					"image": "/vault/Sounds/Characters/Murus_icon.png",
+					"sound": "/vault/Sounds/Characters/Murus/MURA0MU3.WAV",
+					"description": "MURA0MU3.WAV. Po rozmowie z Garrettem Murus milknie albo znika, więc te kwestie najwyraźniej nigdy nie są odtwarzane."
+				},
+				{
+					"title": "„Czasami martwi mnie, iż tak długie uwięzienie w tym miejscu trzeźwo myśleć mi nie pozwala.”",
+					"type": "sound",
+					"image": "/vault/Sounds/Characters/Murus_icon.png",
+					"sound": "/vault/Sounds/Characters/Murus/MURA0MU4.WAV",
+					"description": "MURA0MU4.WAV. Po rozmowie z Garrettem Murus milknie albo znika, więc te kwestie najwyraźniej nigdy nie są odtwarzane. „Czasami martwi mnie, iż tak długie uwięzienie w tym miejscu trzeźwo myśleć mi nie pozwala.”"
+				},
+				{
+					"title": "„Mistrz Budowniczy dumny byłby z naszey chwalebnej Katedry.”",
+					"type": "sound",
+					"image": "/vault/Sounds/Characters/Murus_icon.png",
+					"sound": "/vault/Sounds/Characters/Murus/MURA0MU5.WAV",
+					"description": "MURA0MU5.WAV. Po rozmowie z Garrettem Murus milknie albo znika, więc te kwestie najwyraźniej nigdy nie są odtwarzane. „Mistrz Budowniczy dumny byłby z naszey chwalebnej Katedry.”"
+				},
+				{
+					"title": "„Mieszkańcy Miasta szanują Zakon Młota.”",
+					"type": "sound",
+					"image": "/vault/Sounds/Characters/Murus_icon.png",
+					"sound": "/vault/Sounds/Characters/Murus/MURA0MU6.WAV",
+					"description": "MURA0MU6.WAV. Po rozmowie z Garrettem Murus milknie albo znika, więc te kwestie najwyraźniej nigdy nie są odtwarzane. „Mieszkańcy Miasta szanują Zakon Młota.”"
+				},
+				{
+					"title": "Alternatywna kwestia: „Akolito, uwolniłeś mnie od niepokoju wiecznego...”",
+					"type": "sound",
+					"image": "/vault/Sounds/Characters/Murus_icon.png",
+					"sound": "/vault/Sounds/Characters/Murus/MURREN.WAV",
+					"description": "MURREN.WAV. Alternatywne nagranie kwestii o jego przyjaciołach. „Akolito, uwolniłeś mnie od niepokoju wiecznego. Lecz również y ja muszę pomóc swym przyjaciołom zza życia. Przygotowałem ych ostatnie miejsce pochówku, jednakoż potrzebuję złożyć ciała ych w grobie. Pierwszym jest Brat Renault. Odszedł z tego świata w piwnicach Katedry. Proszę, przynieś yego ciało i złóż w yego grobie.”"
+				}
+			]
+		},
+		{
+			"title": "Ramirez",
+			"type": "folder",
+			"image": "/vault/Sounds/Characters/Ramirez_icon.png",
+			"description": "Ramirez znów siedzi w piwnicy, a z nim kilka rzadko słyszanych kwestii.",
+			"items": [
+				{
+					"title": "„Nie będziesz tak pewny siebie, gdy moja straż przybędzie!”",
+					"type": "sound",
+					"image": "/vault/Sounds/Characters/Ramirez_icon.png",
+					"sound": "/vault/Sounds/Characters/Ramirez/rmzalma1.wav",
+					"description": "rmzalma1.wav. Ramirez mógł to mówić, biegnąc podnieść alarm, ale najwyraźniej nigdy tego nie robi."
+				},
+				{
+					"title": "„Uch, och! Pomóż mi idioto!”",
+					"type": "sound",
+					"image": "/vault/Sounds/Characters/Ramirez_icon.png",
+					"sound": "/vault/Sounds/Characters/Ramirez/rmzhlow1.wav",
+					"description": "rmzhlow1.wav. Ta kwestia ma niewielką szansę zostać odtworzona, jeśli w pobliżu jest strażnik, a Ramirez zostanie trafiony, zanim go zaalarmowano – co jest niemal niemożliwe."
+				},
+				{
+					"title": "„Straż, natychmiast wykonać: SZUKAĆ INTRUZA!”",
+					"type": "sound",
+					"image": "/vault/Sounds/Characters/Ramirez_icon.png",
+					"sound": "/vault/Sounds/Characters/Ramirez/rmzlar_1.wav",
+					"description": "rmzlar_1.wav. Kwestia „znaleziono dużą anomalię”."
+				},
+				{
+					"title": "„Kto to zabrał? Zobaczę, jak będzie płonął żywcem!”",
+					"type": "sound",
+					"image": "/vault/Sounds/Characters/Ramirez_icon.png",
+					"sound": "/vault/Sounds/Characters/Ramirez/rmzmis_1.wav",
+					"description": "rmzmis_1.wav. Kwestia „znaleziono brak przedmiotu”."
+				},
+				{
+					"title": "„Straż, w budynku jest intruz! Spójrzcie tu!”",
+					"type": "sound",
+					"image": "/vault/Sounds/Characters/Ramirez_icon.png",
+					"sound": "/vault/Sounds/Characters/Ramirez/rmzsec_1.wav",
+					"description": "rmzsec_1.wav. Kwestia „znaleziono naruszenie zabezpieczeń”."
+				},
+				{
+					"title": "„Hej... Co się tu dzieje?”",
+					"type": "sound",
+					"image": "/vault/Sounds/Characters/Ramirez_icon.png",
+					"sound": "/vault/Sounds/Characters/Ramirez/rmzsma_1.wav",
+					"description": "rmzsma_1.wav. Kwestia „znaleziono małą anomalię”."
+				}
+			]
+		},
+		{
+			"title": "Konstantyn: „Coś na orzeźwienie, panie Garrett?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/ConTrick_icon.png",
+			"sound": "/vault/Sounds/Characters/Constantine/question2.wav",
+			"description": "Wykorzystana w oficjalnym motywie pulpitu Thief dla Windows 98."
+		}
+	]
+}

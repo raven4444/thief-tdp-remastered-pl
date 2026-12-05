@@ -1,0 +1,117 @@
+{
+	"$schema": "./vault_schema.json",
+	"items": [
+		{
+			"title": "Kungfu 1",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Opera1_icon.png",
+			"sound": "/vault/Sounds/Characters/Opera1/kungfuB1.wav",
+			"description": "kungfuB1.wav Nieużywane efekty dźwiękowe „Kungfu”."
+		},
+		{
+			"title": "Kungfu 2",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Opera1_icon.png",
+			"sound": "/vault/Sounds/Characters/Opera1/kungfuB2.wav",
+			"description": "kungfuB2.wav. Nieużywane efekty dźwiękowe „Kungfu”."
+		},
+		{
+			"title": "Kung Fu 3",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Opera1_icon.png",
+			"sound": "/vault/Sounds/Characters/Opera1/kungfuB3.wav",
+			"description": "kungfuB3.wav. Nieużywane efekty dźwiękowe „Kungfu”."
+		},
+		{
+			"title": "Kungfu 4",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Opera1_icon.png",
+			"sound": "/vault/Sounds/Characters/Opera1/kungfuB4.wav",
+			"description": "kungfuB4.wav. Nieużywane efekty dźwiękowe „Kungfu”."
+		},
+		{
+			"title": "Kungfu 5",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Opera1_icon.png",
+			"sound": "/vault/Sounds/Characters/Opera1/kungfuB5.wav",
+			"description": "kungfuB5.wav. Nieużywane efekty dźwiękowe „Kungfu”."
+		},
+		{
+			"title": "Kungfu 6",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Opera1_icon.png",
+			"sound": "/vault/Sounds/Characters/Opera1/kungfuB6.wav",
+			"description": "kungfuB6.wav. Nieużywane efekty dźwiękowe „Kungfu”."
+		},
+		{
+			"title": "Kungfu 7",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Opera1_icon.png",
+			"sound": "/vault/Sounds/Characters/Opera1/kungfuB7.wav",
+			"description": "kungfuB7.wav. Nieużywane efekty dźwiękowe „Kungfu”."
+		},
+		{
+			"title": "„Straż!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Opera1_icon.png",
+			"sound": "/vault/Sounds/Characters/Opera1/op1a3s_3.wav",
+			"description": "op1a3s_3.wav. Dość słabe wołanie o straż."
+		},
+		{
+			"title": "„Alarm! Prędko!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Opera1_icon.png",
+			"sound": "/vault/Sounds/Characters/Opera1/OP1ALMA1.WAV",
+			"description": "OP1ALMA1.WAV. Na pewnym etapie prac przeciwnicy mogli wzywać się nawzajem do uruchomienia alarmu, jeśli był w pobliżu."
+		},
+		{
+			"title": "„Co to wszystko ma znaczyć? Straż!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Opera1_icon.png",
+			"sound": "/vault/Sounds/Characters/Opera1/OP1LAR_1.WAV",
+			"description": "OP1LAR_1.WAV. Rzadko słyszane kwestie na wypadek odkrycia czegoś."
+		},
+		{
+			"title": "„Hej! Ktoś musiał to ukraść! Straż!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Opera1_icon.png",
+			"sound": "/vault/Sounds/Characters/Opera1/OP1MIS_1.WAV",
+			"description": "OP1MIS_1.WAV. Postacie mogły komentować brak przedmiotów, ale wygląda na to, że nigdy tego nie robią."
+		},
+		{
+			"title": "„To zostało skradzione, mówię ci! Gdzieś kręci się tu złodziej!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Opera1_icon.png",
+			"sound": "/vault/Sounds/Characters/Opera1/OP1RMIS1.WAV",
+			"description": "OP1RMIS1.WAV. Postacie mogły komentować brak przedmiotów, ale wygląda na to, że nigdy tego nie robią."
+		},
+		{
+			"title": "„Ratunku! Złodzieje!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Opera1_icon.png",
+			"sound": "/vault/Sounds/Characters/Opera1/OP1SEC_1.WAV",
+			"description": "OP1SEC_1.WAV. Nieużywane kwestie na wypadek wykrycia włamania."
+		},
+		{
+			"title": "„Hmmm... Dziwne.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Opera1_icon.png",
+			"sound": "/vault/Sounds/Characters/Opera1/OP1SMA_1.WAV",
+			"description": "OP1SMA_1.WAV. Rzadko słyszane kwestie na wypadek odkrycia czegoś."
+		},
+		{
+			"title": "„Znalazłem go! Brać go!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Opera1_icon.png",
+			"sound": "/vault/Sounds/Characters/Opera1/OP1TELC1.WAV",
+			"description": "OP1TELC1.WAV. Kwestie informujące straż o ponownym znalezieniu gracza, słyszane rzadko, o ile w ogóle."
+		},
+		{
+			"title": "„Straż! On jest tutaj!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Opera1_icon.png",
+			"sound": "/vault/Sounds/Characters/Opera1/OP1TELC2.WAV",
+			"description": "OP1TELC2.WAV. Kwestie informujące straż o ponownym znalezieniu gracza, słyszane rzadko, o ile w ogóle."
+		}
+	]
+}

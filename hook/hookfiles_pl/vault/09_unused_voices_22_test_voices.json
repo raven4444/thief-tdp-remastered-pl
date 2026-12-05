@@ -1,0 +1,467 @@
+{
+	"$schema": "./vault_schema.json",
+	"items": [
+		{
+			"title": "Poziom 0",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1at0.WAV"
+		},
+		{
+			"title": "Poziom 1",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1at1.WAV"
+		},
+		{
+			"title": "Poziom 1 – sprawdzanie",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1at1in.wav"
+		},
+		{
+			"title": "Poziom 2",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1at2.WAV"
+		},
+		{
+			"title": "Poziom 2 – sprawdzanie",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1at2in.WAV"
+		},
+		{
+			"title": "Poziom 3",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1at3.WAV"
+		},
+		{
+			"title": "Poziom 3 – sprawdzanie",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1at3in.WAV"
+		},
+		{
+			"title": "Atak",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1att.wav"
+		},
+		{
+			"title": "Atak – N.F.",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1att_w.wav"
+		},
+		{
+			"title": "Atak – przegrywa",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1attl.WAV"
+		},
+		{
+			"title": "Atak – przegrywa – N.F.",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1attlw.WAV"
+		},
+		{
+			"title": "Atak – wygrywa",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1attw.WAV"
+		},
+		{
+			"title": "Atak – wygrywa – N.F.",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1attww.WAV"
+		},
+		{
+			"title": "Powrót na poziom 0",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1bak.WAV"
+		},
+		{
+			"title": "Zostałem zablokowany",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1blkd.WAV"
+		},
+		{
+			"title": "Zostałem zablokowany – N.F.",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1blkdw.WAV"
+		},
+		{
+			"title": "Wykryto blok",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1dblk.WAV"
+		},
+		{
+			"title": "Wykryto blok – N.F.",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1dblkw.WAV"
+		},
+		{
+			"title": "Śmierć – cicha",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1diea.WAV"
+		},
+		{
+			"title": "Śmierć – głośna",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1diec.wav"
+		},
+		{
+			"title": "Znaleziono ciało",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1fbody.WAV"
+		},
+		{
+			"title": "Znaleziono dużą anomalię",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1flg.WAV"
+		},
+		{
+			"title": "Znaleziono brak przedmiotu",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1fmiss.WAV"
+		},
+		{
+			"title": "Poza zasięgiem",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1frust.wav"
+		},
+		{
+			"title": "Znaleziono naruszenie zabezpieczeń",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1fsec.WAV"
+		},
+		{
+			"title": "Znaleziono małą anomalię",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1fsm.WAV"
+		},
+		{
+			"title": "Trafiony! Zasadzka!",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1hamb.WAV"
+		},
+		{
+			"title": "Trafiony! Zasadzka! – N.F.",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1hambw.WAV"
+		},
+		{
+			"title": "Uff! Trafiony przy wysokim zdrowiu",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1hhi.WAV"
+		},
+		{
+			"title": "Uff! Trafiony przy wysokim zdrowiu – N.F.",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1hhi_w.WAV"
+		},
+		{
+			"title": "Au! Trafiony przy niskim zdrowiu",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1hlo.WAV"
+		},
+		{
+			"title": "Au! Trafiony przy niskim zdrowiu – N.F.",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1hlo_w.WAV"
+		},
+		{
+			"title": "Trafiony! Bez obrażeń",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1hnod.WAV"
+		},
+		{
+			"title": "Utracono kontakt",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1lost.WAV"
+		},
+		{
+			"title": "Reakcja: alarm",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1ralrm.WAV"
+		},
+		{
+			"title": "Reakcja: alarm – N.F.",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1ralmw.WAV"
+		},
+		{
+			"title": "Niedawno: ciało",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1rcbod.WAV"
+		},
+		{
+			"title": "Reakcja: szarża",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1rchg.WAV"
+		},
+		{
+			"title": "Reakcja: szarża – N.F.",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1rchgw.WAV"
+		},
+		{
+			"title": "Niedawno: intruz",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1rcint.WAV"
+		},
+		{
+			"title": "Niedawno: brak przedmiotu",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1rcmis.WAV"
+		},
+		{
+			"title": "Niedawno: inne",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1rcoth.WAV"
+		},
+		{
+			"title": "Reakcja: ???",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1rrun.WAV"
+		},
+		{
+			"title": "Reakcja: strzał",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1shoot.WAV"
+		},
+		{
+			"title": "Śpi",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1sleep.WAV"
+		},
+		{
+			"title": "Gracz zauważony",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1spot.WAV"
+		},
+		{
+			"title": "Gracz zauważony – niesie ciało",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1spotb.WAV"
+		},
+		{
+			"title": "Gracz zauważony – N.F",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1spotw.WAV"
+		},
+		{
+			"title": "Gracz zauważony – N.F – ponowne namierzenie",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1spotr.WAV"
+		},
+		{
+			"title": "Udany blok",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1sublo.WAV"
+		},
+		{
+			"title": "Udany blok – N.F.",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1sublw.WAV"
+		},
+		{
+			"title": "Udane trafienie",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1suhit.WAV"
+		},
+		{
+			"title": "Udane trafienie – N.F.",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1suhiw.WAV"
+		},
+		{
+			"title": "Przejście na poziom 1",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1to1.WAV"
+		},
+		{
+			"title": "Przejście na poziom 1 – N.F.",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1to1_w.WAV"
+		},
+		{
+			"title": "Przejście na poziom 1 – słuch",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1to1h.WAV"
+		},
+		{
+			"title": "Przejście na poziom 1 – słuch – N.F.",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1to1hw.WAV"
+		},
+		{
+			"title": "Przejście na poziom 1 – wzrok",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1to1v.WAV"
+		},
+		{
+			"title": "Przejście na poziom 1 – wzrok – N.F.",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1to1vw.WAV"
+		},
+		{
+			"title": "Przejście na poziom 2",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1to2.WAV"
+		},
+		{
+			"title": "Przejście na poziom 2 – słuch",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1to2h.WAV"
+		},
+		{
+			"title": "Przejście na poziom 2 – wzrok",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1to2v.WAV"
+		},
+		{
+			"title": "Przejście na poziom 3",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1to3.WAV"
+		},
+		{
+			"title": "Reakcja: ostrzeżenie",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1warn.WAV"
+		},
+		{
+			"title": "Reakcja: ostrzeżenie 2",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1warn2.WAV"
+		},
+		{
+			"title": "Reakcja: ostatnie ostrzeżenie",
+			"description": "Te kwestie służyły do łatwego testowania poziomów czujności SI w grze.",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"sound": "/vault/Sounds/Test_Voices/ts1warnf.WAV"
+		}
+	]
+}

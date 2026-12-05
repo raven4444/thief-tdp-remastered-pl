@@ -41,8 +41,7 @@ plików w Steam go nie usuwają.
 
 Obecnie po angielsku pozostają:
 
-- kampania **The Tarnished Mirror** (wraz z jej filmami),
-- teksty w **Skarbcu** (Vault).
+- kampania **The Tarnished Mirror** (wraz z jej filmami).
 
 Kolejne elementy będą sukcesywnie dodawane.
 
@@ -80,6 +79,7 @@ tools/pack_kpf.py pakowanie katalogu do .kpf
 tools/maps/       podmiana napisów na mapach HD (opis w tools/maps/README.md)
 tools/textures/   podmiana napisów na teksturach HD (hdsign.py) i bez HD (build_textures.py)
 tools/movies/     napisy do filmów: odczytane teksty (pl/*.pl.tsv) → gamefiles/movies/*_pl.srt
+tools/vault/      Skarbiec: tabela EN→PL (vault_pl.tsv) → hook/hookfiles_pl/vault/*.json
 build.sh          buduje całą paczkę
 ```
 
@@ -154,7 +154,8 @@ Projekt fanowski, niekomercyjny. Każdy element należy do swojego właściciela
   licencja [MIT](LICENSE). Każda kopia lub przeróbka (np. hooka w innym projekcie)
   musi zachować notę licencyjną wraz z adresem tego repozytorium.
 - **Tłumaczenie** (`hook/hookfiles/localization`, napisy do filmów
-  `gamefiles/movies`, `tools/movies/pl`) — bazuje na tłumaczeniu
+  `gamefiles/movies`, `tools/movies/pl`, Skarbiec `tools/vault`,
+  `hook/hookfiles_pl`) — bazuje na tłumaczeniu
   z polskiego wydania *Thief Antologia*; prawa do niego należą do ich właścicieli.
   Poprawki są dziełem społeczności [thief-forum.pl](https://thief-forum.pl).
   Licencja MIT nie obejmuje tłumaczenia.

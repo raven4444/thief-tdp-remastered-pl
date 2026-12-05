@@ -1,0 +1,144 @@
+{
+	"items": [
+		{
+			"title": "„Kolejna noc, kolejna długa... samotna noc... łażenia w kółko...”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/ServMale/Sv1a0mu1.wav",
+			"description": "Sv1a0mu1.wav. Nieużywane rozmyślania służącego. „Kolejna noc, kolejna długa... samotna noc... łażenia w kółko...”"
+		},
+		{
+			"title": "„Nie... nie praca mi przeszkadza, tylko samotność, ja... chciałbym mieć czasem z kim... porozmawiać, tylko tyle...”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/ServMale/Sv1a0mu2.wav",
+			"description": "Sv1a0mu2.wav. Nieużywane rozmyślania służącego. „Nie... nie praca mi przeszkadza, tylko samotność, ja... chciałbym mieć czasem z kim... porozmawiać, tylko tyle...”"
+		},
+		{
+			"title": "„Kolejna noc, długa, samotna noc... łażenia w kółko... Uch, zimno mi...”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/ServMale/Sv1a0mu3.wav",
+			"description": "Sv1a0mu3.wav. Nieużywane rozmyślania służącego. „Kolejna noc, długa, samotna noc... łażenia w kółko... Uch, zimno mi...”"
+		},
+		{
+			"title": "„Hmm...”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/ServMale/Sv1a0mu4.wav",
+			"description": "Sv1a0mu4.wav. Nieużywane rozmyślania służącego."
+		},
+		{
+			"title": "Chrapanie (1)",
+			"type": "sound",
+			"sound": "/vault/Sounds/Characters/ServMale/SV1A0SN5.WAV",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"description": "SV1A0SN5.WAV. Nieużywane odgłosy chrapiącego służącego."
+		},
+		{
+			"title": "Chrapanie (2)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/ServMale/SV1A0SN6.WAV",
+			"description": "SV1A0SN6.WAV. Nieużywane odgłosy chrapiącego służącego."
+		},
+		{
+			"title": "Chrapanie (3)",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/ServMale/SV1A0SN7.WAV",
+			"description": "SV1A0SN7.WAV. Nieużywane odgłosy chrapiącego służącego."
+		},
+		{
+			"title": "„Biegnij, bij na alarm! Szybko!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/ServMale/SV1ALMW1.WAV",
+			"description": "SV1ALMW1.WAV. Służba mogła wołać o podniesienie alarmu, ale nigdy nie jest to używane."
+		},
+		{
+			"title": "„Co to wszystko ma znaczyć? Nie jest dobrze... Pomocy!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/ServMale/SV1LAR_1.WAV",
+			"description": "SV1LAR_1.WAV. Ta kwestia prawdopodobnie nigdy nie jest używana."
+		},
+		{
+			"title": "„Hej! Pomóżcie! Spójrzcie tu!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/ServMale/SV1LAR_2.WAV",
+			"description": "SV1LAR_2.WAV. Ta kwestia prawdopodobnie nigdy nie jest używana."
+		},
+		{
+			"title": "„Cholerstwo zgasło. Czyli na śniadanie zimna owsianka.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/ServMale/SV1M0201.WAV",
+			"description": "SV1M0201.WAV. Na pewnym etapie służba mogła komentować zgaszenie ognia, ale wygląda na to, że nigdy tego nie robi. „Cholerstwo zgasło. Czyli na śniadanie zimna owsianka.”"
+		},
+		{
+			"title": "„»Idź do roboty u Ramireza!« – mówiła... »Jest bogaty i potężny« – mówiła... Ostatni raz posłuchałem kobiety.”",
+			"type": "sound",
+			"sound": "/vault/Sounds/Characters/ServMale/SV1M0501.WAV",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"description": "SV1M0501.WAV. „»Idź do roboty u Ramireza!« – mówiła... »Jest bogaty i potężny« – mówiła... Ostatni raz posłuchałem kobiety.”"
+		},
+		{
+			"title": "„Dziwne... Gdzie on pobiegł?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/ServMale/SV1M0503.WAV",
+			"description": "SV1M0503.WAV. Służba mogła zauważać, że kogoś brakuje, ale wygląda na to, że nigdy nie jest to używane."
+		},
+		{
+			"title": "„Hej... Gdzie to...?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/ServMale/SV1MIS_1.WAV",
+			"description": "SV1MIS_1.WAV. Służba mogła komentować brak przedmiotów, ale wygląda na to, że nigdy tego nie robi."
+		},
+		{
+			"title": "„O nie! Mamy przełacherowane!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/ServMale/SV1MIS_2.WAV",
+			"description": "SV1MIS_2.WAV. Służba mogła komentować brak przedmiotów, ale wygląda na to, że nigdy tego nie robi."
+		},
+		{
+			"title": "„Berło zniknęło! O nie!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/ServMale/SV1MIS_3.WAV",
+			"description": "SV1MIS_3.WAV. Służba mogła komentować brak przedmiotów, ale wygląda na to, że nigdy tego nie robi."
+		},
+		{
+			"title": "„Skradziono kosztowności.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/ServMale/SV1RMIS1.WAV",
+			"description": "SV1RMIS1.WAV. Służba mogła komentować brak przedmiotów, ale wygląda na to, że nigdy tego nie robi."
+		},
+		{
+			"title": "„Oj, berło zniknęło! Lord nas zabije!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/ServMale/SV1RMIS2.WAV",
+			"description": "SV1RMIS2.WAV. Służba mogła komentować brak przedmiotów, ale wygląda na to, że nigdy tego nie robi."
+		},
+		{
+			"title": "„To nie jest w porządku.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/ServMale/SV1SMA_1.WAV",
+			"description": "SV1SMA_1.WAV. Prawdopodobnie nieużywane kwestie służby."
+		},
+		{
+			"title": "„Och... Będę miał przełacherowane, jeśli to nie będzie posprzątane.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/ServMale/SV1SMA_2.WAV",
+			"description": "SV1SMA_2.WAV. Prawdopodobnie nieużywane kwestie służby."
+		}
+	]
+}

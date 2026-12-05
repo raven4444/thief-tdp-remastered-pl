@@ -1,0 +1,390 @@
+{
+	"$schema": "./vault_schema.json",
+	"items": [
+		{
+			"title": "Strażnik 1 i strażnik 3: „Kamień czy moneta?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/Guard1-Guard3-0601-0616.wav",
+			"description": "Nieużywana rozmowa strażników z misji „Posiadłość Lorda Bafforda”."
+		},
+		{
+			"title": "Strażnik 1 i strażnik 2: „W tej robocie nigdy nic się nie dzieje...”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/Guard1-Guard2-0701-0707.wav",
+			"description": "Nieużywana rozmowa strażników z misji „Posiadłość Lorda Bafforda”."
+		},
+		{
+			"title": "Strażnik 1 i strażnik 2: „Dostałeś dziś trochę tego bażanta?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/Guard1-Guard2-0801-0807.wav",
+			"description": "Nieużywana rozmowa strażników."
+		},
+		{
+			"title": "Strażnik 1 i strażnik 2: „Gdzie dziś są Hal i Joss?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/Guard1-Guard2-1001-1005.wav",
+			"description": "Nieużywana rozmowa strażników z misji „Skrytobójcy”."
+		},
+		{
+			"title": "Strażnik 1 i strażnik 2: „Ci, co czyszczą kanały...”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/Guard1-Guard2-1801-1805.wav",
+			"description": "Nieużywana rozmowa strażników."
+		},
+		{
+			"title": "Strażnik 1 i strażnik 2: „Nie znoszę tutejszego jedzenia.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/Guard1-Guard2-2101-2103.wav",
+			"description": "Nieużywana rozmowa strażników."
+		},
+		{
+			"title": "Strażnik 1 i strażnik 2: „Nie wierzę, jak bardzo zeszło Przydroże.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/Guard1-Guard2-2601-2604.wav",
+			"description": "Nieużywana rozmowa strażników."
+		},
+		{
+			"title": "Strażnik 1 i strażnik 2: „Co słychać?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/Guard1-Guard2-3001-3002.wav",
+			"description": "Swobodna pogawędka strażników."
+		},
+		{
+			"title": "Strażnik 1 i strażnik 2: „Dobra warta.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/Guard1-Guard2-3101-3102.wav",
+			"description": "Swobodna pogawędka strażników."
+		},
+		{
+			"title": "Strażnik 1 i strażnik 3: „Nienawidzę nocnej warty.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/Guard1-Guard3-3701-3702.wav",
+			"description": "Swobodna pogawędka strażników."
+		},
+		{
+			"title": "Strażnik 2 i strażnik 3: „Skocz do studni i przynieś nam wody.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/Guard2-Guard3-1101-1102.wav",
+			"description": "Swobodna pogawędka strażników."
+		},
+		{
+			"title": "Strażnik 2 i strażnik 1: „Widziałeś, co noszą chłopcy Shemenova...”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/Guard2-Guard3-1301-1304.wav",
+			"description": "Swobodna pogawędka strażników. Przywrócona w remasterze."
+		},
+		{
+			"title": "Strażnik 2 i strażnik 3: „Słyszałem, że zbierasz zakłady.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/Guard2-Guard3-1601-1605.wav",
+			"description": "Swobodna pogawędka strażników."
+		},
+		{
+			"title": "Strażnik 2 i strażnik 3: „No więc... jak ci mówiłem wczoraj...”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/Guard2-Guard3-2001-2004.wav",
+			"description": "Swobodna pogawędka strażników."
+		},
+		{
+			"title": "Strażnik 2 i strażnik 3: „Chyba ci się spać chce!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/Guard2-Guard3-2501-2503.wav",
+			"description": "Swobodna pogawędka strażników."
+		},
+		{
+			"title": "Strażnik 2 i strażnik 1: „Zauważyłeś coś?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/Guard2-Guard1-3201-3202.wav",
+			"description": "Swobodna pogawędka strażników."
+		},
+		{
+			"title": "Strażnik 2 i strażnik 3: „Spokojna noc.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/Guard2-Guard3-3301-3302.wav",
+			"description": "Swobodna pogawędka strażników."
+		},
+		{
+			"title": "Strażnik 2 i strażnik 3: „U mnie wszystko w porządku.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/Guard2-Guard3-3401-3402.wav",
+			"description": "Swobodna pogawędka strażników."
+		},
+		{
+			"title": "Strażnik 3 i strażnik 2: „Pamiętasz, jak policja Barona...”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/Guard3-Guard2-1701-1704.wav",
+			"description": "Swobodna pogawędka strażników."
+		},
+		{
+			"title": "Strażnik 3 i strażnik 1: „Widziałeś nową komnatę z... drzewami?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/Guard3-Guard1-2401-2403.wav",
+			"description": "Swobodna pogawędka strażników."
+		},
+		{
+			"title": "Strażnik 3 i strażnik 2: „Czołem, towarzyszu broni!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/Guard3-Guard2-3501-3502.wav",
+			"description": "Swobodna pogawędka strażników."
+		},
+		{
+			"title": "Strażnik 3 i strażnik 1: „Co jest?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/Guard3-Guard1-3601-3602.wav",
+			"description": "Swobodna pogawędka strażników."
+		},
+		{
+			"title": "Strażnik 3 i strażnik 1: „Stać! Kto tam idzie?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/Guard3-Guard1-3801-3802.wav",
+			"description": "Swobodna pogawędka strażników."
+		},
+		{
+			"title": "Młotodzierżca 1 i 2: „Przeklęty ten pył!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/Hammer1-Hammer2-0701-0705.wav",
+			"description": "Nieużywana rozmowa Młotodzierżców."
+		},
+		{
+			"title": "Młotodzierżca 1 i 3: „Mistrz Kowal Dovetail ukończył...”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/Hammer1-Hammer3-1601-1603.wav",
+			"description": "Nieużywana rozmowa Młotodzierżców."
+		},
+		{
+			"title": "Młotodzierżca 1 i 2: „Niechaj Budowniczy kroczy z tobą.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/Hammer1-Hammer2-1701-1702.wav",
+			"description": "Swobodna pogawędka Młotodzierżców."
+		},
+		{
+			"title": "Młotodzierżca 1 i 2: „Dobrego wieczora.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/Hammer1-Hammer2-1801-1802.wav",
+			"description": "Swobodna pogawędka Młotodzierżców."
+		},
+		{
+			"title": "Młotodzierżca 1 i 3: „Czyż rzeźba twa gotowa?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/Hammer1-Hammer2-2501-2502.wav",
+			"description": "Swobodna pogawędka Młotodzierżców."
+		},
+		{
+			"title": "Młotodzierżca 1 i złodziej 2: „Na Budowniczego, odnajdę cię...”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammer_Thief_icon.png",
+			"sound": "/vault/Sounds/Characters/Conversations/Hammer1-Thief2-106500-106501.wav",
+			"description": "Wycięta scena z Młotodzierżcą i złodziejem w Więzieniu Rozpadlin."
+		},
+		{
+			"title": "Młotodzierżca 2 i 3: „Słyszałem, iże znowu wylały kanały...”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/Hammer2-Hammer3-1101-1104.wav",
+			"description": "Nieużywana rozmowa Młotodzierżców."
+		},
+		{
+			"title": "Młotodzierżca 2 i 1: „Chwała Budowniczemu.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/Hammer2-Hammer1-1901-1902.wav",
+			"description": "Swobodna pogawędka Młotodzierżców."
+		},
+		{
+			"title": "Młotodzierżca 2 i 3: „Niechaj młot twój celnie uderza.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/Hammer2-Hammer3-2001-2002.wav",
+			"description": "Swobodna pogawędka Młotodzierżców."
+		},
+		{
+			"title": "Młotodzierżca 2 i 3: „Witaj, Bracie!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/Hammer2-Hammer3-2101-2102.wav",
+			"description": "Swobodna pogawędka Młotodzierżców."
+		},
+		{
+			"title": "Młotodzierżca 3 i 2: „Łaska Budowniczego z tobą.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/Hammer3-Hammer2-2201-2202.wav",
+			"description": "Swobodna pogawędka Młotodzierżców."
+		},
+		{
+			"title": "Młotodzierżca 3 i 1: „Pozdrowienia.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/Hammer3-Hammer1-2301-2302.wav",
+			"description": "Swobodna pogawędka Młotodzierżców."
+		},
+		{
+			"title": "Młotodzierżca 3 i 1: „Niechaj Budowniczy prowadzi twą dłoń.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/Hammer3-Hammer1-2401-2402.wav",
+			"description": "Swobodna pogawędka Młotodzierżców."
+		},
+		{
+			"title": "Magowie: „Bibliotekarzu, zaczekaj! Cieszę się, że nasze ścieżki...”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Mages_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/Mage1-Mage2-10600-10607.wav",
+			"description": "Nieużywana rozmowa magów."
+		},
+		{
+			"title": "Służba: „Nie uwierzysz, co się dziś stało.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/ServM-ServF-0301-0304.wav",
+			"description": "Nieużywana rozmowa służby."
+		},
+		{
+			"title": "Służba: „Kucharz mówi, że jaśnie pan na niego wrzeszczy...”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/ServF-ServM-0401-0403.wav",
+			"description": "Nieużywana rozmowa służby."
+		},
+		{
+			"title": "Służba: „Chyba mięta w ogrodzie nie...”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/ServM-ServF-0501-0504.wav",
+			"description": "Nieużywana rozmowa służby."
+		},
+		{
+			"title": "Służba: „Pamiętasz, jak mówiłaś, że Baron...”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/ServF-ServM-0601-0606.wav",
+			"description": "Nieużywana rozmowa służby."
+		},
+		{
+			"title": "Służba: „Jak wracałam dziś rano z targu, to było...”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/ServM-ServF-0701-0705.wav",
+			"description": "Nieużywana rozmowa służby."
+		},
+		{
+			"title": "Służba: „Ja się tylko martwię, że mój Jobi nigdy nie wróci.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/ServF-ServM-0801-0805.wav",
+			"description": "Nieużywana rozmowa służby."
+		},
+		{
+			"title": "Służba: „Czujesz czasem, jakby ktoś... cię obserwował...”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/ServM-ServF-0901-0904.wav",
+			"description": "Nieużywana rozmowa służby."
+		},
+		{
+			"title": "Służba: „Co się stało z młodym Brennanem?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/ServM-ServF-1901-1903.wav",
+			"description": "Nieużywana rozmowa służby."
+		},
+		{
+			"title": "Służba: „Wszystko w porządku?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/ServM-ServF-1101-1102.wav",
+			"description": "Swobodna pogawędka służby."
+		},
+		{
+			"title": "Służba: „Jak twój dzień?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/ServM-ServF-1201-1202.wav",
+			"description": "Swobodna pogawędka służby."
+		},
+		{
+			"title": "Służba: „Widziałeś gdzieś kucharza?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/ServM-ServF-1301-1302.wav",
+			"description": "Swobodna pogawędka służby."
+		},
+		{
+			"title": "Służba: „Ciągle na nogach?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/ServM-ServF-1401-1402.wav",
+			"description": "Swobodna pogawędka służby."
+		},
+		{
+			"title": "Służba: „Długa noc?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/ServF-ServM-1501-1502.wav",
+			"description": "Swobodna pogawędka służby."
+		},
+		{
+			"title": "Służba: „Mam już dość tych zabłoconych butów.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/ServF-ServM-1601-1602.wav",
+			"description": "Swobodna pogawędka służby."
+		},
+		{
+			"title": "Służba: „Słyszałaś? Jaśnie pan powiedział, że dobrze pracuję!”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/ServF-ServM-1701-1702.wav",
+			"description": "Swobodna pogawędka służby."
+		},
+		{
+			"title": "Służba: „Zgubiłaś guzik? Znalazłam jeden w korytarzu.”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/ServF-ServM-1801-1802.wav",
+			"description": "Swobodna pogawędka służby."
+		},
+		{
+			"title": "Złodzieje: „Słyszałem, że jakiś wolny strzelec...”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Thieves_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/Thief1-Thief2-06600-06602.wav",
+			"description": "Swobodna pogawędka złodziei."
+		},
+		{
+			"title": "Złodzieje: „Hej, słyszałeś, co się stało z Gibsonem?”",
+			"type": "sound",
+			"image": "/vault/Sounds/Characters/Thieves_icon.jpg",
+			"sound": "/vault/Sounds/Characters/Conversations/Thief1-Thief2-06800-06812.wav",
+			"description": "Może warto mieć na oku tego Młotodzierżcę..."
+		}
+	]
+}

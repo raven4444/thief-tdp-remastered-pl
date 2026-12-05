@@ -9,12 +9,21 @@
   w filmach *Thief Antologia*, łącznie z cytatami z plansz na początku odpraw
   i kwestiami, których brakuje w angielskich napisach remastera.
   „Strażnik” (Keeper) zmieniony na „Opiekun”, jak w reszcie spolszczenia.
+- Skarbiec (Vault) po polsku: nazwy działów, opisy grafik, wydań, czasopism,
+  filmów i nieużywanych kwestii głosowych (3202 teksty). Kwestie, które są
+  w grze, mają tekst z polskich napisów. Działa tylko przy języku polskim.
+- Tytuł misji 1 zmieniony na „Szkolenie Opiekuna”.
+- Poprawione napisy: 6 kwestii, które zostały po angielsku (m.in. Młotodzierżcy
+  przy świeczniku w „W przebraniu”), błędne tłumaczenia (m.in. błogosławieństwa
+  Młotodzierżców, „Jestem nietknięty”, „Nie ma łyżki”) i literówki
+  („Murus”, „Ramireza”).
 
 ### Narzędzia
 
 - `gamefiles/` — luźne pliki kopiowane 1:1 do folderu gry.
 - `tools/movies/` — wykrywanie wypalonych napisów w filmach Antologii
   i składanie plików `.srt`.
+- `tools/vault/` — tłumaczenie Skarbca (tabela EN→PL, generowanie JSON-ów).
 
 ### Zmiany
 
