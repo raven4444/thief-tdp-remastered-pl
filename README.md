@@ -29,6 +29,23 @@ przetłumaczone na nowo.
 4. Włącz mod `thief_pl_mod` (polskie mapy misji i tekstury z napisami) w menu **Dodatki → Mody**.
    Najlepiej ustaw go jako ostatni na liście.
 
+### Steam Deck / Linux (Proton)
+
+1. Wypakuj zip do folderu gry tak samo jak na Windowsie. Folder gry otworzysz
+   w Steamie: gra → **⚙ → Zarządzaj → Przeglądaj pliki lokalne**
+   (na Steam Decku w trybie pulpitu).
+2. W Steamie: gra → **⚙ → Właściwości → Ogólne → Opcje uruchamiania** wpisz:
+   ```
+   WINEDLLOVERRIDES="d3dcompiler_47=n,b" %command%
+   ```
+   Bez tego Proton może użyć własnej biblioteki `d3dcompiler_47` zamiast tej
+   ze spolszczenia i polski język się nie pojawi.
+3. Uruchom grę i wybierz **Polski** w *Options → Game → Language*, potem
+   zrestartuj grę (Skarbiec przełącza się na polski dopiero po restarcie).
+
+Czy spolszczenie się załadowało, sprawdzisz w pliku `lang/langhook.log`
+w folderze gry — powinien powstać przy każdym uruchomieniu.
+
 ### Odinstalowanie
 
 Usuń z folderu gry `D3DCOMPILER_47.dll`, folder `lang\`, `mods\thief_pl_mod.kpf`
