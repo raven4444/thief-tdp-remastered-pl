@@ -7,6 +7,9 @@
 - Mapy misji przeniesione do podfolderu języka polskiego
   (`intrface/missN/pl/` zamiast `english/`): polskie mapy pokazują się tylko
   przy języku polskim, po przełączeniu gry na angielski wracają oryginalne.
+- To samo dla znaków w więzieniu Cragscleft (`fam/mine/pl/`, `fam/_ND/mine/pl/`).
+  Pozostałe tekstury nie mają podfolderów języka i są polskie niezależnie
+  od wybranego języka.
 
 ## 1.2 — 2026-12-05
 

@@ -13,7 +13,7 @@ render_material_only 1
 // Diffuse pass
 render_pass
 {
-   texture fam/_ND/mine/ENGLISH/MSIGN03
+   texture fam/_ND/mine/pl/MSIGN03
    shaded 1
 }
 
