@@ -3,6 +3,7 @@
 #   dist/package/D3DCOMPILER_47.dll
 #   dist/package/lang/thief_pl.kpf        (z hook/hookfiles)
 #   dist/package/mods/thief_pl_mod.kpf    (z modfiles, jeśli nie jest pusty)
+#   dist/package/<ścieżka>                (luźne pliki z gamefiles, 1:1)
 # oraz dist/thief-tdp-remastered-pl.zip (stała nazwa — link "latest/download" w README)
 #
 # Zmienne: CC (kompilator MinGW), PYTHON
@@ -27,6 +28,19 @@ if [ -d modfiles ] && [ -n "$(find modfiles -type f ! -name '.*' | head -1)" ]; 
     "$PYTHON" tools/pack_kpf.py modfiles "$PKG/mods/thief_pl_mod.kpf" --modinfo
 else
     echo "== modfiles pusty — pomijam mods/thief_pl_mod.kpf"
+fi
+
+# gamefiles/: luźne pliki kopiowane 1:1 do folderu gry (np. movies/*_pl.srt)
+if [ -d gamefiles ] && [ -n "$(find gamefiles -type f ! -name '.*' | head -1)" ]; then
+    echo "== gamefiles"
+    (cd gamefiles && find . -type f ! -name '.*' | sort) | while read -r f; do
+        f="${f#./}"
+        mkdir -p "$PKG/$(dirname "$f")"
+        cp "gamefiles/$f" "$PKG/$f"
+        echo "  $f"
+    done
+else
+    echo "== gamefiles pusty — pomijam"
 fi
 
 echo "== $NAME.zip"

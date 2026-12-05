@@ -66,6 +66,7 @@ hook/
     localization/loc_polish.txt   tłumaczenie (UTF-8, końce linii CRLF)
     fonts/                        czcionki z polskimi znakami
 modfiles/         pliki dla silnika Dark → pakowane do mods/thief_pl_mod.kpf
+gamefiles/        luźne pliki → kopiowane 1:1 do folderu gry (np. movies/*_pl.srt)
 tools/pack_kpf.py pakowanie katalogu do .kpf
 tools/maps/       podmiana napisów na mapach HD (opis w tools/maps/README.md)
 tools/textures/   podmiana napisów na teksturach HD (hdsign.py) i bez HD (build_textures.py)
@@ -83,6 +84,10 @@ build.sh          buduje całą paczkę
   i `obj/txt16/...`). Podmieniając je, wrzuć też kopie plików `.mtl`/`.inc`
   danej tekstury, a **nie** wrzucaj starych PCX/GIF o tej samej nazwie —
   wyłączają one materiał HD.
+- **`gamefiles/`** — pliki, których gra nie czyta z archiwów, tylko luzem z folderu
+  gry (np. napisy do filmów `movies/<film>_pl.srt`). Struktura katalogu = struktura
+  folderu gry; `build.sh` kopiuje je 1:1 do paczki. Każdy dodany tu plik dopisz też
+  do instrukcji odinstalowania.
 
 ### Budowanie
 
