@@ -1,7 +1,12 @@
 # Mapy HD po polsku
 
 Narzędzia do podmiany napisów na mapach misji z remastera. Gotowe pliki trafiają
-do `modfiles/intrface/missN/english/` i są pakowane do `mods/thief_pl_mod.kpf`.
+do `modfiles/intrface/missN/pl/` i są pakowane do `mods/thief_pl_mod.kpf`.
+
+Podfolder `pl` to kod języka gry (`g_language "pl"`, w silniku Dark
+`language $kexlang`). Silnik szuka każdego pliku najpierw w `missN/pl/`,
+a gdy go tam nie ma — w `missN/english/`. Dzięki temu polskie mapy pokazują się
+tylko przy języku polskim; po przełączeniu gry na angielski wracają oryginalne.
 
 ## Skąd gra bierze mapy
 

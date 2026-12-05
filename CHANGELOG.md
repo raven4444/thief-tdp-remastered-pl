@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.3 — w przygotowaniu
+
+### Zmiany
+
+- Mapy misji przeniesione do podfolderu języka polskiego
+  (`intrface/missN/pl/` zamiast `english/`): polskie mapy pokazują się tylko
+  przy języku polskim, po przełączeniu gry na angielski wracają oryginalne.
+
 ## 1.2 — 2026-12-05
 
 ### Tłumaczenie
