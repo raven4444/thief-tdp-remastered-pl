@@ -1,0 +1,166 @@
+{
+	"$schema": "./vault_schema.json",
+	"items": [
+		{
+			"title": "Intro",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/english/tg-eng-intro.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-intro.jpg?pixelated=true",
+			"description": "Intro w wersji z Thief Gold."
+		},
+		{
+			"title": "Odprawa: „Szkolenie Opiekuna”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/english/tg-eng-b01.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-b01.jpg?pixelated=true",
+			"description": "Oryginalna odprawa: „Szkolenie Opiekuna”."
+		},
+		{
+			"title": "Odprawa: „Posiadłość Lorda Bafforda”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/english/tg-eng-b02.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-b02.jpg?pixelated=true",
+			"description": "Oryginalna odprawa: „Posiadłość Lorda Bafforda”."
+		},
+		{
+			"title": "Odprawa: „Ucieczka z Więzienia Rozpadlin”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/english/tg-eng-b03.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-b03.jpg?pixelated=true",
+			"description": "Oryginalna odprawa: „Ucieczka z Więzienia Rozpadlin”."
+		},
+		{
+			"title": "Odprawa: „W głąb Kościeliska”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/english/tg-eng-b04.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-b04.jpg?pixelated=true",
+			"description": "Oryginalna odprawa: „W głąb Kościeliska”."
+		},
+		{
+			"title": "Odprawa: „Skrytobójcy”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/english/tg-eng-b05.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-b05.jpg?pixelated=true",
+			"description": "Oryginalna odprawa: „Skrytobójcy”."
+		},
+		{
+			"title": "Odprawa: „Gildia Złodziei”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/english/tg-eng-b15.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-b15.jpg?pixelated=true",
+			"description": "Oryginalna odprawa: „Gildia Złodziei”."
+		},
+		{
+			"title": "Odprawa: „Miecz”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/english/tg-eng-b06.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-b06.jpg?pixelated=true",
+			"description": "Oryginalna odprawa: „Miecz”."
+		},
+		{
+			"title": "Garrett spotyka klienta",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/english/tg-eng-cs06.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-cs06.jpg?pixelated=true",
+			"description": "Garrett zdobył Miecz, po który go wysłano, i spotyka się z kupcem..."
+		},
+		{
+			"title": "Odprawa: „Nawiedzona Katedra”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/english/tg-eng-b07.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-b07.jpg?pixelated=true",
+			"description": "Oryginalna odprawa: „Nawiedzona Katedra”."
+		},
+		{
+			"title": "Odprawa: „Wieże Magów”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/english/tg-eng-b16.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-b16.jpg?pixelated=true",
+			"description": "Oryginalna odprawa: „Wieże Magów”."
+		},
+		{
+			"title": "Odprawa: „Zaginione Miasto”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/english/tg-eng-b09.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-b09.jpg?pixelated=true",
+			"description": "Odprawa: „Zaginione Miasto” z Thief Gold."
+		},
+		{
+			"title": "Odprawa: „Pieśń jaskiń”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/english/tg-eng-b17.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-b17.jpg?pixelated=true",
+			"description": "Oryginalna odprawa: „Pieśń jaskiń”."
+		},
+		{
+			"title": "Odprawa: „W przebraniu”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/english/tg-eng-b10.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-b10.jpg?pixelated=true",
+			"description": "Odprawa: „W przebraniu” z Thief Gold."
+		},
+		{
+			"title": "Odprawa: „Powrót do Katedry”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/english/tg-eng-b11.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-b11.jpg?pixelated=true",
+			"description": "Oryginalna odprawa: „Powrót do Katedry”."
+		},
+		{
+			"title": "Garrett oddaje Oko",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/english/tg-eng-cs11.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-cs11.jpg?pixelated=true",
+			"description": "Garrett oddaje Oko Konstantynowi."
+		},
+		{
+			"title": "Odprawa: „Uciekaj!”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/english/tg-eng-b12.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-b12.jpg?pixelated=true",
+			"description": "Oryginalna odprawa: „Uciekaj!”."
+		},
+		{
+			"title": "Odprawa: „Niespodziewani sojusznicy”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/english/tg-eng-b13.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-b13.jpg?pixelated=true",
+			"description": "Oryginalna odprawa: „Niespodziewani sojusznicy”."
+		},
+		{
+			"title": "Odprawa: „W Paszczy Chaosu”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/english/tg-eng-b14.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-b14.jpg?pixelated=true",
+			"description": "Oryginalna odprawa: „W Paszczy Chaosu”."
+		},
+		{
+			"title": "Zakończenie",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/english/tg-eng-cs14.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-cs14.jpg?pixelated=true",
+			"description": "Garrett decyduje o swojej przyszłości i otrzymuje ostrzeżenie..."
+		},
+		{
+			"title": "Twórcy",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/english/tg-eng-credits.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-credits.jpg?pixelated=true",
+			"description": "Film z listą twórców Thief Gold."
+		},
+		{
+			"title": "Misja nieudana",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/english/tg-eng-death.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-death.jpg?pixelated=true",
+			"description": "Film „Misja nieudana”."
+		},
+		{
+			"title": "Film „Misja ukończona”",
+			"type": "movie",
+			"movie": "/vault/Videos/ThiefGold/english/tg-eng-success.webm",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-success.jpg?pixelated=true",
+			"description": "Film „Misja ukończona”."
+		}
+	]
+}

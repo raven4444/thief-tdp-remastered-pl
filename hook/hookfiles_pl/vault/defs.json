@@ -1,0 +1,390 @@
+{
+	"$schema": "./vault_schema.json",
+	"title": "Skarbiec Thiefa 1.0 – opracował Saleck, materiały udostępnili wspaniali twórcy Thiefa i społeczność!",
+	"type": "folder",
+	"items": [
+		{
+			"title": "Grafiki koncepcyjne i ilustracje",
+			"type": "header"
+		},
+		{
+			"title": "Postacie",
+			"type": "folder",
+			"description": "Zbiór grafik powstałych podczas prac nad grą i po jej premierze.",
+			"image": "/vault/Concept_Art/Characters/t1-sketch-garrett.jpg",
+			"items": "/vault/01_concept_art_01_characters.json"
+		},
+		{
+			"title": "Broń",
+			"type": "folder",
+			"description": "Zbiór projektów broni z różnych źródeł.",
+			"image": "/vault/Concept_Art/Weapons/waterarrow_1.jpg",
+			"items": "/vault/01_concept_art_02_weapons.json"
+		},
+		{
+			"title": "Otoczenie i ilustracje",
+			"type": "folder",
+			"description": "Zbiór innych szkiców i projektów otoczenia.",
+			"image": "/vault/Concept_Art/Environments/environments_cover.jpg",
+			"items": "/vault/01_concept_art_03_environments_artpieces.json"
+		},
+		{
+			"title": "Menu i interfejs",
+			"type": "header"
+		},
+		{
+			"title": "Dawny interfejs",
+			"type": "folder",
+			"description": "Zbiór oryginalnych i niewykorzystanych grafik menu.",
+			"image": "/vault/Menus_UI/Menus/MAIN-1998.png",
+			"items": "/vault/02_menus_ui_01_original_ui.json"
+		},
+		{
+			"title": "Książki, mapy i notatki",
+			"type": "folder",
+			"description": "Zbiór oryginalnych i niewykorzystanych grafik książek, map i notatek.",
+			"image": "/vault/Menus_UI/Maps/Mapscrap-Book.png",
+			"items": "/vault/02_menus_ui_02_books_maps_readables.json"
+		},
+		{
+			"title": "Wydania pudełkowe",
+			"type": "header"
+		},
+		{
+			"title": "USA",
+			"type": "folder",
+			"description": "Amerykańskie wydanie Thief: The Dark Project i Thief Gold.",
+			"image": "/vault/Documents_Manuals_Scans/Physical/USA/Thief_Gold_USA_Box_Front.jpg",
+			"items": "/vault/03_physical_releases_01_USA.json"
+		},
+		{
+			"title": "Wielka Brytania",
+			"type": "folder",
+			"description": "Brytyjskie wydanie Thief: The Dark Project i Thief Gold.",
+			"image": "/vault/Documents_Manuals_Scans/Physical/UK/Thief_Gold_UK_Box_Front.png",
+			"items": "/vault/03_physical_releases_02_UK.json"
+		},
+		{
+			"title": "Inne kraje",
+			"type": "folder",
+			"description": "Wydania Thief: The Dark Project i Thief Gold z innych krajów.",
+			"image": "/vault/Documents_Manuals_Scans/Physical/Germany/Thief_Gold_Germany_Box_Front.jpg",
+			"items": "/vault/03_physical_releases_03_Other.json"
+		},
+		{
+			"title": "Zrzuty ekranu sprzed premiery",
+			"type": "header"
+		},
+		{
+			"title": "Bardzo wczesne",
+			"type": "inline-folder",
+			"description": "Zbiór obrazów z bardzo wczesnego etapu prac.",
+			"items": "/vault/04_prerelease_screenshots_01_very_early.json"
+		},
+		{
+			"title": "Wczesne",
+			"type": "inline-folder",
+			"description": "Zbiór obrazów z późniejszego etapu prac.",
+			"items": "/vault/04_prerelease_screenshots_02_early.json"
+		},
+		{
+			"title": "Thief Gold",
+			"type": "inline-folder",
+			"description": "Niewielki zbiór wczesnych obrazów poziomów z Thief Gold.",
+			"items": "/vault/04_prerelease_screenshots_03_thief_gold.json"
+		},
+		{
+			"title": "Materiały promocyjne",
+			"type": "header"
+		},
+		{
+			"title": "Reklamy",
+			"type": "folder",
+			"description": "Zbiór reklam gry.",
+			"image": "/vault/Documents_Manuals_Scans/Advertisements/Ad2.jpg",
+			"items": "/vault/05_promotional_material_01_advertisements.json"
+		},
+		{
+			"title": "Obrazy",
+			"type": "folder",
+			"description": "Zbiór obrazów promocyjnych gry.",
+			"image": "/vault/Images/Promotional_Material/t1-cutscene-sword.jpg",
+			"items": "/vault/05_promotional_material_02_images.json"
+		},
+		{
+			"title": "Ulotki handlowe",
+			"type": "folder",
+			"description": "Zbiór ulotek handlowych gry.",
+			"image": "/vault/Images/Promotional_Material/Sell_Sheets/Thief_TDP_SellSheet_01_01.jpg",
+			"items": "/vault/05_promotional_material_03_sell_sheets.json"
+		},
+		{
+			"title": "Dokumenty, instrukcje i skany",
+			"type": "header"
+		},
+		{
+			"title": "Zapowiedzi",
+			"type": "folder",
+			"description": "Zapowiedzi gry w różnych czasopismach.",
+			"image": "/vault/Documents_Manuals_Scans/Previews/Previews_cover.jpg",
+			"items": "/vault/06_documents_manuals_scans_01_previews.json"
+		},
+		{
+			"title": "Recenzje",
+			"type": "folder",
+			"description": "Recenzje gry w różnych czasopismach.",
+			"image": "/vault/Documents_Manuals_Scans/Reviews/Reviews_cover.jpg",
+			"items": "/vault/06_documents_manuals_scans_02_reviews.json"
+		},
+		{
+			"title": "Wywiady",
+			"type": "folder",
+			"description": "Wywiady dotyczące prac nad Thiefem.",
+			"image": "/vault/Documents_Manuals_Scans/Interviews/1997_03_NextGen_Interview_01.jpg",
+			"items": "/vault/06_documents_manuals_scans_03_interviews.json"
+		},
+		{
+			"title": "Retrospektywy",
+			"type": "folder",
+			"description": "Spojrzenie wstecz na powstawanie Thief: The Dark Project.",
+			"image": "/vault/Documents_Manuals_Scans/Retrospectives/Retrospectives_cover.jpg",
+			"items": "/vault/06_documents_manuals_scans_04_retrospectives.json"
+		},
+		{
+			"title": "Poradniki Prima",
+			"type": "folder",
+			"description": "Oficjalny poradnik wydawnictwa Prima z 1998 roku.",
+			"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_cover.jpg",
+			"items": "/vault/06_documents_manuals_scans_05_prima_guides.json"
+		},
+		{
+			"title": "Solucje",
+			"type": "folder",
+			"description": "Opublikowane solucje gry",
+			"image": "/vault/Documents_Manuals_Scans/Walkthroughs/Walkthroughs_cover.jpg",
+			"items": "/vault/06_documents_manuals_scans_06_walkthroughs.json"
+		},
+		{
+			"title": "Filmy",
+			"type": "header"
+		},
+		{
+			"title": "Filmy sprzed premiery i zwiastuny",
+			"type": "folder",
+			"description": "Zbiór filmów i zwiastunów gry, w tym nagrania sprzed premiery i filmy demonstrujące koncepcję.",
+			"image": "/vault/Videos/Pre-Release/images/darkcamelot.jpg",
+			"items": "/vault/07_videos_01_pre-release_videos_and_trailers.json"
+		},
+		{
+			"title": "Angielskie filmy z Thief: The Dark Project",
+			"type": "folder",
+			"description": "Oryginalny Thief: The Dark Project nie zawierał misji dodanych w Thief Gold, dlatego niektóre filmy w tej wersji były inne. Oto ich zbiór.",
+			"image": "/vault/Videos/ThiefTheDarkProject/images/ttdp-eng-intro.jpg",
+			"items": "/vault/07_videos_02_the_dark_project_cutscenes_01_english.json"
+		},
+		{
+			"title": "Angielskie filmy z Thief Gold",
+			"type": "folder",
+			"description": "Oryginalne angielskie filmy z Thief Gold.",
+			"image": "/vault/Videos/ThiefGold/images/tg-eng-intro.jpg",
+			"items": "/vault/07_videos_03_thief_gold_cutscenes_01_english.json"
+		},
+		{
+			"title": "Niemieckie filmy z Thief Gold",
+			"type": "folder",
+			"description": "Oryginalne niemieckie filmy z Thief Gold.",
+			"image": "/vault/Videos/ThiefGold/images/tg-ger-intro.jpg",
+			"items": "/vault/07_videos_03_thief_gold_cutscenes_02_german.json"
+		},
+		{
+			"title": "Francuskie filmy z Thief: The Dark Project",
+			"type": "folder",
+			"description": "Oryginalne francuskie filmy z Thief: The Dark Project.",
+			"image": "/vault/Videos/ThiefTheDarkProject/images/ttdp-fr-intro.jpg",
+			"items": "/vault/07_videos_02_the_dark_project_cutscenes_02_french.json"
+		},
+		{
+			"title": "Polskie filmy z Thief: The Dark Project",
+			"type": "folder",
+			"image": "/vault/Videos/ThiefTheDarkProject/images/ttdp-pl-intro.jpg",
+			"items": "/vault/07_videos_02_the_dark_project_cutscenes_03_polish.json",
+			"description": "Oryginalne polskie filmy z Thief: The Dark Project."
+		},
+		{
+			"title": "„Cutscene Zero” – Daniel Thron",
+			"type": "movie",
+			"description": "Film fanowski jednego z twórców oryginału. Udostępniony dzięki uprzejmości Daniela Throna.",
+			"movie": "/vault/Videos/CutsceneZero/THIEF_final_1080p.webm",
+			"image": "/vault/Videos/CutsceneZero/THIEF_thumbnail.png"
+		},
+		{
+			"title": "Różności",
+			"type": "header"
+		},
+		{
+			"title": "Zbiór różności",
+			"type": "folder",
+			"description": "Zbiór różnych materiałów związanych z grą.",
+			"image": "/vault/Miscellaneous/Desktop_Wallpapers/wallpaper.png",
+			"items": "/vault/08_miscellaneous.json"
+		},
+		{
+			"title": "Bardzo rzadkie lub nieużywane kwestie",
+			"type": "header"
+		},
+		{
+			"title": "Garrett",
+			"type": "folder",
+			"description": "Zbiór nieużywanych kwestii Garretta z plików gry. Niektóre mogły zostać wykorzystane w remasterze.",
+			"image": "/vault/Sounds/Characters/Garrett_icon.jpg",
+			"items": "/vault/09_unused_voices_01_garrett.json"
+		},
+		{
+			"title": "Strażnik 1",
+			"type": "folder",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"description": "Zbiór różnych nieużywanych kwestii strażników z plików gry. Niektóre mogły zostać wykorzystane w remasterze.",
+			"items": "/vault/09_unused_voices_02_guard1.json"
+		},
+		{
+			"title": "Strażnik 2",
+			"type": "folder",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"description": "Zbiór różnych nieużywanych kwestii strażników z plików gry. Niektóre mogły zostać wykorzystane w remasterze.",
+			"items": "/vault/09_unused_voices_03_guard2.json"
+		},
+		{
+			"title": "Strażnik 3",
+			"type": "folder",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"description": "Zbiór różnych rzadkich i nieużywanych kwestii strażników z plików gry. Niektóre mogły zostać wykorzystane w remasterze.",
+			"items": "/vault/09_unused_voices_04_guard3.json"
+		},
+		{
+			"title": "Młotodzierżca 1",
+			"type": "folder",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"description": "Zbiór różnych rzadkich i nieużywanych kwestii Młotodzierżców z plików gry. Niektóre mogły zostać wykorzystane w remasterze.",
+			"items": "/vault/09_unused_voices_05_hammer1.json"
+		},
+		{
+			"title": "Młotodzierżca 2",
+			"type": "folder",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"description": "Zbiór różnych rzadkich i nieużywanych kwestii Młotodzierżców z plików gry. Niektóre mogły zostać wykorzystane w remasterze.",
+			"items": "/vault/09_unused_voices_06_hammer2.json"
+		},
+		{
+			"title": "Młotodzierżca 3",
+			"type": "folder",
+			"image": "/vault/Sounds/Characters/Hammer_icon.png",
+			"description": "Zbiór różnych rzadkich i nieużywanych kwestii Młotodzierżców z plików gry. Niektóre mogły zostać wykorzystane w remasterze.",
+			"items": "/vault/09_unused_voices_07_hammer3.json"
+		},
+		{
+			"title": "Służący",
+			"type": "folder",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"description": "Zbiór różnych rzadkich i nieużywanych kwestii służącego z plików gry.",
+			"items": "/vault/09_unused_voices_08_servmale.json"
+		},
+		{
+			"title": "Służąca",
+			"type": "folder",
+			"image": "/vault/Sounds/Characters/Servants_icon.jpg",
+			"description": "Zbiór różnych rzadkich i nieużywanych kwestii służącej z plików gry.",
+			"items": "/vault/09_unused_voices_09_servfemale.json"
+		},
+		{
+			"title": "Złodziej 1",
+			"type": "folder",
+			"image": "/vault/Sounds/Characters/Thief_icon.png",
+			"description": "Zbiór różnych rzadkich i nieużywanych kwestii złodziei z plików gry.",
+			"items": "/vault/09_unused_voices_10_thief1.json"
+		},
+		{
+			"title": "Złodziej 2",
+			"type": "folder",
+			"image": "/vault/Sounds/Characters/Thief_icon.png",
+			"description": "Zbiór różnych rzadkich i nieużywanych kwestii złodziei z plików gry.",
+			"items": "/vault/09_unused_voices_11_thief2.json"
+		},
+		{
+			"title": "Mag 1",
+			"type": "folder",
+			"image": "/vault/Sounds/Characters/Mage_icon.png",
+			"description": "Zbiór różnych rzadkich i nieużywanych kwestii magów z plików gry.",
+			"items": "/vault/09_unused_voices_12_mage1.json"
+		},
+		{
+			"title": "Mag 2",
+			"type": "folder",
+			"image": "/vault/Sounds/Characters/Mage_icon.png",
+			"description": "Zbiór różnych rzadkich i nieużywanych kwestii magów z plików gry.",
+			"items": "/vault/09_unused_voices_13_mage2.json"
+		},
+		{
+			"title": "Śpiewak operowy",
+			"type": "folder",
+			"image": "/vault/Sounds/Characters/Opera1_icon.png",
+			"description": "Zbiór różnych rzadkich i nieużywanych kwestii śpiewaka operowego z plików gry.",
+			"items": "/vault/09_unused_voices_14_opera1.json"
+		},
+		{
+			"title": "Śpiewaczka operowa",
+			"type": "folder",
+			"image": "/vault/Sounds/Characters/Opera2_icon.png",
+			"description": "Zbiór różnych rzadkich i nieużywanych kwestii śpiewaczki operowej z plików gry.",
+			"items": "/vault/09_unused_voices_15_opera2.json"
+		},
+		{
+			"title": "Małpolud 1",
+			"type": "folder",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"description": "Zbiór różnych rzadkich i nieużywanych odgłosów małpoludów z plików gry.",
+			"items": "/vault/09_unused_voices_16_ape1.json"
+		},
+		{
+			"title": "Małpolud 2",
+			"type": "folder",
+			"image": "/vault/Sounds/Characters/Apebeast_icon.jpg",
+			"description": "Zbiór różnych rzadkich i nieużywanych odgłosów małpoludów z plików gry.",
+			"items": "/vault/09_unused_voices_17_ape2.json"
+		},
+		{
+			"title": "Rozmowy postaci",
+			"type": "folder",
+			"image": "/vault/Sounds/Characters/Guards_icon.jpg",
+			"description": "Zbiór wielu rzadkich i nieużywanych rozmów znalezionych w plikach gry.",
+			"items": "/vault/09_unused_voices_18_npc_conversations.json"
+		},
+		{
+			"title": "Inne postacie",
+			"type": "folder",
+			"image": "/vault/Sounds/Characters/Others_icon.jpg",
+			"description": "Zbiór różnych rzadkich i nieużywanych kwestii innych postaci z plików gry.",
+			"items": "/vault/09_unused_voices_19_other_characters.json"
+		},
+		{
+			"title": "Istoty nadprzyrodzone i nieumarli",
+			"type": "folder",
+			"image": "/vault/Sounds/Characters/Supernatural_icon.png",
+			"description": "Zbiór różnych rzadkich i nieużywanych dźwięków z mroczniejszych zakątków plików gry.",
+			"items": "/vault/09_unused_voices_20_supernatural_undead.json"
+		},
+		{
+			"title": "Zwierzęta i stwory",
+			"type": "folder",
+			"image": "/vault/Sounds/Characters/Animals_icon.png",
+			"description": "Nie mówią, ale wydają kilka rzadkich i nieużywanych dźwięków.",
+			"items": "/vault/09_unused_voices_21_animals_creatures.json"
+		},
+		{
+			"title": "Głosy testowe",
+			"type": "folder",
+			"image": "/vault/Sounds/Characters/TestVoice_icon.png",
+			"description": "Te kwestie służyły do wygodnego testowania poziomów czujności SI w grze.",
+			"items": "/vault/09_unused_voices_22_test_voices.json"
+		}
+	]
+}

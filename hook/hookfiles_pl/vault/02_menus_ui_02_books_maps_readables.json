@@ -1,0 +1,351 @@
+{
+	"items": [
+		{
+			"title": "Wczesna tablica talizmanów Opiekunów",
+			"type": "image",
+			"image": "/vault/Menus_UI/Maps/Early_KEEPMAP.png",
+			"description": "Wczesna wersja tablicy z opuszczonej biblioteki Opiekunów, wskazującej Garrettowi położenie talizmanów. Data: 13.09.1998."
+		},
+		{
+			"title": "Tablica talizmanów Opiekunów z „The Dark Project”",
+			"type": "image",
+			"image": "/vault/Menus_UI/Maps/TDP_KEEPMAP.png",
+			"description": "Thief Gold rozmieścił talizmany w osobnych misjach, więc tę grafikę trzeba było dla niego zmienić."
+		},
+		{
+			"title": "„Skrawek mapy”",
+			"type": "image",
+			"image": "/vault/Menus_UI/Maps/Mapscrap-Book.png",
+			"description": "Wczesna wersja mapy z położeniem Talizmanu Ognia. Data: 20.09.1998."
+		},
+		{
+			"title": "Mapa: „Szkolenie Opiekuna”",
+			"type": "image",
+			"image": "/vault/Menus_UI/Maps/miss1-PAGE001.png",
+			"description": "Oryginalna mapa: „Szkolenie Opiekuna”."
+		},
+		{
+			"title": "Mapa: „Posiadłość Lorda Bafforda”",
+			"type": "inline-folder",
+			"image": "/vault/Menus_UI/Maps/miss2-PAGE001.png",
+			"items": [
+				{
+					"title": "Mapa: „Posiadłość Lorda Bafforda” – strona 1",
+					"type": "image",
+					"image": "/vault/Menus_UI/Maps/miss2-PAGE001.png",
+					"description": "Oryginalna mapa: „Posiadłość Lorda Bafforda” – strona 1"
+				},
+				{
+					"title": "Mapa: „Posiadłość Lorda Bafforda” – strona 2",
+					"type": "image",
+					"image": "/vault/Menus_UI/Maps/miss2-PAGE002.png",
+					"description": "Oryginalna mapa: „Posiadłość Lorda Bafforda” – strona 2"
+				}
+			]
+		},
+		{
+			"title": "Mapa: „Ucieczka z Więzienia Rozpadlin”",
+			"type": "inline-folder",
+			"image": "/vault/Menus_UI/Maps/miss3-PAGE001.png",
+			"items": [
+				{
+					"title": "Mapa: „Ucieczka z Więzienia Rozpadlin” – strona 1",
+					"type": "image",
+					"image": "/vault/Menus_UI/Maps/miss3-PAGE001.png",
+					"description": "Oryginalna mapa: „Ucieczka z Więzienia Rozpadlin” – strona 1"
+				},
+				{
+					"title": "Mapa: „Ucieczka z Więzienia Rozpadlin” – strona 2",
+					"type": "image",
+					"image": "/vault/Menus_UI/Maps/miss3-PAGE002.png",
+					"description": "Oryginalna mapa: „Ucieczka z Więzienia Rozpadlin” – strona 2"
+				},
+				{
+					"title": "Mapa: „Ucieczka z Więzienia Rozpadlin” – strona 3",
+					"type": "image",
+					"image": "/vault/Menus_UI/Maps/miss3-PAGE003.png",
+					"description": "Oryginalna mapa: „Ucieczka z Więzienia Rozpadlin” – strona 3"
+				}
+			]
+		},
+		{
+			"title": "Mapa: „W głąb Kościeliska”",
+			"type": "image",
+			"image": "/vault/Menus_UI/Maps/miss4-PAGE001.png",
+			"description": "Oryginalna mapa: „W głąb Kościeliska”."
+		},
+		{
+			"title": "Mapa: „Skrytobójcy”",
+			"type": "inline-folder",
+			"image": "/vault/Menus_UI/Maps/miss5-PAGE001.png",
+			"items": [
+				{
+					"title": "Mapa: „Skrytobójcy” – strona 1",
+					"type": "image",
+					"image": "/vault/Menus_UI/Maps/miss5-PAGE001.png",
+					"description": "Oryginalna mapa: „Skrytobójcy” – strona 1"
+				},
+				{
+					"title": "Mapa: „Skrytobójcy” – strona 2",
+					"type": "image",
+					"image": "/vault/Menus_UI/Maps/miss5-PAGE002.png",
+					"description": "Oryginalna mapa: „Skrytobójcy” – strona 2"
+				}
+			]
+		},
+		{
+			"title": "Mapa: „Gildia Złodziei”",
+			"type": "inline-folder",
+			"image": "/vault/Menus_UI/Maps/miss15-page000.png",
+			"items": [
+				{
+					"title": "Mapa: „Gildia Złodziei” – strona 1",
+					"type": "image",
+					"image": "/vault/Menus_UI/Maps/miss15-PAGE001.png",
+					"description": "Oryginalna mapa: „Gildia Złodziei” – strona 1"
+				},
+				{
+					"title": "Mapa: „Gildia Złodziei” – strona 2",
+					"type": "image",
+					"image": "/vault/Menus_UI/Maps/miss15-PAGE002.png",
+					"description": "Oryginalna mapa: „Gildia Złodziei” – strona 2"
+				},
+				{
+					"title": "Mapa: „Gildia Złodziei” – strona 3",
+					"type": "image",
+					"image": "/vault/Menus_UI/Maps/miss15-PAGE003.png",
+					"description": "Oryginalna mapa: „Gildia Złodziei” – strona 3"
+				},
+				{
+					"title": "Mapa: „Gildia Złodziei” – strona 4",
+					"type": "image",
+					"image": "/vault/Menus_UI/Maps/miss15-PAGE004.png",
+					"description": "Oryginalna mapa: „Gildia Złodziei” – strona 4"
+				},
+				{
+					"title": "Mapa: „Gildia Złodziei” – strona 5",
+					"type": "image",
+					"image": "/vault/Menus_UI/Maps/miss15-PAGE005.png",
+					"description": "Oryginalna mapa: „Gildia Złodziei” – strona 5"
+				},
+				{
+					"title": "Mapa: „Gildia Złodziei” – strona 6",
+					"type": "image",
+					"image": "/vault/Menus_UI/Maps/miss15-PAGE006.png",
+					"description": "Oryginalna mapa: „Gildia Złodziei” – strona 6"
+				},
+				{
+					"title": "Mapa: „Gildia Złodziei” – strona 7",
+					"type": "image",
+					"image": "/vault/Menus_UI/Maps/miss15-PAGE007.png",
+					"description": "Oryginalna mapa: „Gildia Złodziei” – strona 7"
+				}
+			]
+		},
+		{
+			"title": "Mapa: „Miecz”",
+			"type": "image",
+			"image": "/vault/Menus_UI/Maps/miss6-PAGE001.png",
+			"description": "Oryginalna mapa: „Miecz”."
+		},
+		{
+			"title": "Mapa: „Nawiedzona Katedra”",
+			"type": "inline-folder",
+			"image": "/vault/Menus_UI/Maps/miss7-PAGE001.png",
+			"items": [
+				{
+					"title": "Mapa: „Nawiedzona Katedra”",
+					"type": "image",
+					"image": "/vault/Menus_UI/Maps/miss7-PAGE001.png",
+					"description": "Oryginalna mapa: „Nawiedzona Katedra”."
+				},
+				{
+					"title": "„Nawiedzona Katedra” – wczesna wersja (1)",
+					"type": "image",
+					"image": "/vault/Menus_UI/Maps/miss7-P001RA.png",
+					"description": "Wczesna wersja mapy: „Nawiedzona Katedra”."
+				},
+				{
+					"title": "„Nawiedzona Katedra” – wczesna wersja (2)",
+					"type": "image",
+					"image": "/vault/Menus_UI/Maps/miss7-P001RB.png",
+					"description": "Wczesna wersja mapy: „Nawiedzona Katedra”."
+				}
+			]
+		},
+		{
+			"title": "Mapa: „Wieże Magów”",
+			"type": "inline-folder",
+			"image": "/vault/Menus_UI/Maps/miss7-PAGE001.png",
+			"items": [
+				{
+					"title": "Mapa: „Wieże Magów” – strona 1",
+					"type": "image",
+					"image": "/vault/Menus_UI/Maps/miss16-PAGE001.png",
+					"description": "Oryginalna mapa: „Wieże Magów” – strona 1"
+				},
+				{
+					"title": "Mapa: „Wieże Magów” – strona 2",
+					"type": "image",
+					"image": "/vault/Menus_UI/Maps/miss16-PAGE002.png",
+					"description": "Oryginalna mapa: „Wieże Magów” – strona 2"
+				},
+				{
+					"title": "Mapa: „Wieże Magów” – strona 3",
+					"type": "image",
+					"image": "/vault/Menus_UI/Maps/miss16-PAGE003.png",
+					"description": "Oryginalna mapa: „Wieże Magów” – strona 3"
+				},
+				{
+					"title": "Mapa: „Wieże Magów” – strona 4",
+					"type": "image",
+					"image": "/vault/Menus_UI/Maps/miss16-PAGE004.png",
+					"description": "Oryginalna mapa: „Wieże Magów” – strona 4"
+				}
+			]
+		},
+		{
+			"title": "Mapa: „Zaginione Miasto”",
+			"type": "inline-folder",
+			"image": "/vault/Menus_UI/Maps/miss9-PAGE001.png",
+			"items": [
+				{
+					"title": "Mapa: „Zaginione Miasto”",
+					"type": "image",
+					"image": "/vault/Menus_UI/Maps/miss9-PAGE001.png",
+					"description": "Oryginalna mapa: „Zaginione Miasto”."
+				},
+				{
+					"title": "„Zaginione Miasto” – wczesna wersja (1)",
+					"type": "image",
+					"image": "/vault/Menus_UI/Maps/miss9-P001RA.png",
+					"description": "Wczesna wersja mapy: „Zaginione Miasto”."
+				},
+				{
+					"title": "„Zaginione Miasto” – wczesna wersja (2)",
+					"type": "image",
+					"image": "/vault/Menus_UI/Maps/miss9-P001RB.png",
+					"description": "Wczesna wersja mapy: „Zaginione Miasto”."
+				}
+			]
+		},
+		{
+			"title": "Mapa: „Pieśń jaskiń”",
+			"type": "inline-folder",
+			"image": "/vault/Menus_UI/Maps/miss17-PAGE001.png",
+			"items": [
+				{
+					"title": "Mapa: „Pieśń jaskiń” – strona 1",
+					"type": "image",
+					"image": "/vault/Menus_UI/Maps/miss17-PAGE001.png",
+					"description": "Oryginalna mapa: „Pieśń jaskiń” – strona 1"
+				},
+				{
+					"title": "Mapa: „Pieśń jaskiń” – strona 2",
+					"type": "image",
+					"image": "/vault/Menus_UI/Maps/miss17-Page002.png",
+					"description": "Oryginalna mapa: „Pieśń jaskiń” – strona 2"
+				},
+				{
+					"title": "Mapa: „Pieśń jaskiń” – strona 3",
+					"type": "image",
+					"image": "/vault/Menus_UI/Maps/miss17-Page003.png",
+					"description": "Oryginalna mapa: „Pieśń jaskiń” – strona 3"
+				},
+				{
+					"title": "Mapa: „Pieśń jaskiń” – strona 4",
+					"type": "image",
+					"image": "/vault/Menus_UI/Maps/miss17-Page004.png",
+					"description": "Oryginalna mapa: „Pieśń jaskiń” – strona 4"
+				},
+				{
+					"title": "Mapa: „Pieśń jaskiń” – strona 5",
+					"type": "image",
+					"image": "/vault/Menus_UI/Maps/miss17-Page005.png",
+					"description": "Oryginalna mapa: „Pieśń jaskiń” – strona 5"
+				}
+			]
+		},
+		{
+			"title": "Mapa: „W przebraniu”",
+			"type": "inline-folder",
+			"image": "/vault/Menus_UI/Maps/miss10-page001.png",
+			"items": [
+				{
+					"title": "Mapa: „W przebraniu” – strona 1",
+					"type": "image",
+					"image": "/vault/Menus_UI/Maps/miss10-page001.png",
+					"description": "Oryginalna mapa: „W przebraniu” – strona 1"
+				},
+				{
+					"title": "Mapa: „W przebraniu” – strona 2",
+					"type": "image",
+					"image": "/vault/Menus_UI/Maps/miss10-page002.png",
+					"description": "Oryginalna mapa: „W przebraniu” – strona 2"
+				},
+				{
+					"title": "Mapa: „W przebraniu” – strona 3",
+					"type": "image",
+					"image": "/vault/Menus_UI/Maps/miss10-page003.png",
+					"description": "Oryginalna mapa: „W przebraniu” – strona 3"
+				},
+				{
+					"title": "Mapa: „W przebraniu” – strona 4",
+					"type": "image",
+					"image": "/vault/Menus_UI/Maps/miss10-page004.png",
+					"description": "Oryginalna mapa: „W przebraniu” – strona 4"
+				}
+			]
+		},
+		{
+			"title": "Mapa: „Powrót do Katedry”",
+			"type": "inline-folder",
+			"image": "/vault/Menus_UI/Maps/miss11-page001.png",
+			"items": [
+				{
+					"title": "Mapa: „Powrót do Katedry” – strona 1",
+					"type": "image",
+					"image": "/vault/Menus_UI/Maps/miss11-page001.png",
+					"description": "Oryginalna mapa: „Powrót do Katedry” – strona 1"
+				},
+				{
+					"title": "Mapa: „Powrót do Katedry” – strona 2",
+					"type": "image",
+					"image": "/vault/Menus_UI/Maps/miss11-page002.png",
+					"description": "Oryginalna mapa: „Powrót do Katedry” – strona 2"
+				}
+			]
+		},
+		{
+			"title": "Mapa: „Niespodziewani sojusznicy”",
+			"type": "inline-folder",
+			"image": "/vault/Menus_UI/Maps/miss13-PAGE004.png",
+			"items": [
+				{
+					"title": "Mapa: „Niespodziewani sojusznicy” – strona 4",
+					"type": "image",
+					"image": "/vault/Menus_UI/Maps/miss13-PAGE004.png",
+					"description": "Oryginalna mapa: „Niespodziewani sojusznicy” – strona 4"
+				},
+				{
+					"title": "Mapa: „Niespodziewani sojusznicy” – strona 5",
+					"type": "image",
+					"image": "/vault/Menus_UI/Maps/miss13-PAGE005.png",
+					"description": "Oryginalna mapa: „Niespodziewani sojusznicy” – strona 5"
+				},
+				{
+					"title": "Mapa: „Niespodziewani sojusznicy” – strona 6",
+					"type": "image",
+					"image": "/vault/Menus_UI/Maps/miss13-PAGE006.png",
+					"description": "Oryginalna mapa: „Niespodziewani sojusznicy” – strona 6"
+				}
+			]
+		},
+		{
+			"title": "Mapa: „W Paszczy Chaosu”",
+			"type": "image",
+			"image": "/vault/Menus_UI/Maps/miss14-PAGE001.png",
+			"description": "Oryginalna mapa: „W Paszczy Chaosu”."
+		}
+	]
+}

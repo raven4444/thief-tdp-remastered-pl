@@ -1,0 +1,107 @@
+{
+	"items": [
+		{
+			"title": "Oryginalne menu główne (1998)",
+			"type": "image",
+			"image": "/vault/Menus_UI/Menus/MAIN-1998.png",
+			"description": "Oryginalne menu główne z 1998 roku."
+		},
+		{
+			"title": "Oryginalne menu główne (1999)",
+			"type": "image",
+			"image": "/vault/Menus_UI/Menus/MAIN-1999.png",
+			"description": "Oryginalne menu główne z 1999 roku."
+		},
+		{
+			"title": "Oryginalny ekran „Nowa gra”",
+			"type": "image",
+			"image": "/vault/Menus_UI/Menus/NEWGAME.png",
+			"description": "Oryginalny ekran „Nowa gra”."
+		},
+		{
+			"title": "Oryginalny ekran wyposażenia",
+			"type": "image",
+			"image": "/vault/Menus_UI/Menus/LOADOUT.png",
+			"description": "Oryginalny ekran wyposażenia."
+		},
+		{
+			"title": "Oryginalny ekran wczytywania i zapisu",
+			"type": "image",
+			"image": "/vault/Menus_UI/Menus/GAMELOD.png",
+			"description": "Oryginalne ekrany wczytywania i zapisu. Służyły też do wczytywania przypisań klawiszy."
+		},
+		{
+			"title": "Testowy ekran wyboru misji",
+			"type": "image",
+			"image": "/vault/Menus_UI/Menus/DEMOFF.png",
+			"description": "Testowy ekran wyboru misji używany podczas prac nad grą."
+		},
+		{
+			"title": "Oryginalny ekran opcji",
+			"type": "image",
+			"image": "/vault/Menus_UI/Menus/OPTIONS.png",
+			"description": "Oryginalny ekran opcji."
+		},
+		{
+			"title": "Oryginalny ekran wczytywania",
+			"type": "image",
+			"image": "/vault/Menus_UI/Menus/LOADING.png",
+			"description": "Oryginalny ekran wczytywania. Wyświetlane są na nim cele misji."
+		},
+		{
+			"title": "Oryginalny ekran pauzy",
+			"type": "image",
+			"image": "/vault/Menus_UI/Menus/SIM.png",
+			"description": "Oryginalny ekran pauzy."
+		},
+		{
+			"title": "Nieużywany ekran pauzy",
+			"type": "image",
+			"image": "/vault/Menus_UI/Menus/simmenu.png",
+			"description": "Nieużywany ekran pauzy z większymi przyciskami pośrodku."
+		},
+		{
+			"title": "Oryginalny ekran mapy",
+			"type": "image",
+			"image": "/vault/Menus_UI/Menus/MAP.png",
+			"description": "W grze nigdy nie było go widać w całości bez mapy – gdy misja nie miała mapy, a gracz próbował ją otworzyć, gra się zawieszała."
+		},
+		{
+			"title": "Niedokończony ekran celów",
+			"type": "image",
+			"image": "/vault/Menus_UI/Menus/GOALICON.png",
+			"description": "Niedopracowany ekran celów, powstały dwa dni przed ostateczną grafiką."
+		},
+		{
+			"title": "Oryginalny ekran celów",
+			"type": "image",
+			"image": "/vault/Menus_UI/Menus/OBJCTIV.png",
+			"description": "Oryginalny ekran celów."
+		},
+		{
+			"title": "Nieużywane ekrany celów",
+			"type": "inline-folder",
+			"image": "/vault/Documents_Manuals_Scans/Physical/UK/Manual/Thief_Gold_UK_Manual_Cover.png",
+			"items": [
+				{
+					"title": "Nieużywany ekran celów 1",
+					"type": "image",
+					"image": "/vault/Menus_UI/Menus/OBJECT_BOOK.png",
+					"description": "Ekran celów przeszedł kilka zmian, a ich wersje pozostały w plikach gry."
+				},
+				{
+					"title": "Nieużywany ekran celów 2",
+					"type": "image",
+					"image": "/vault/Menus_UI/Menus/OBJECTLO_BOOK.png",
+					"description": "Ekran celów przeszedł kilka zmian, a ich wersje pozostały w plikach gry."
+				}
+			]
+		},
+		{
+			"title": "Oryginalny ekran odprawy",
+			"type": "image",
+			"image": "/vault/Menus_UI/Menus/DEBRIEF.png",
+			"description": "Oryginalny ekran odprawy."
+		}
+	]
+}

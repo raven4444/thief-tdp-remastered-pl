@@ -1,0 +1,78 @@
+{
+	"$schema": "./vault_schema.json",
+	"items": [
+		{
+			"title": "Glif „Szachraja”",
+			"type": "inline-folder",
+			"image": "/vault/Concept_Art/Other/Manualart_Trickster_Sign_1.jpg",
+			"items": [
+				{
+					"title": "Glif „Szachraja” (1)",
+					"type": "image",
+					"image": "/vault/Concept_Art/Other/Manualart_Trickster_Sign_1.jpg",
+					"description": "Grafika koncepcyjna glifu Szachraja."
+				},
+				{
+					"title": "Glif „Szachraja” (2)",
+					"type": "image",
+					"image": "/vault/Concept_Art/Other/Manualart_Trickster_Sign_2.png",
+					"description": "Glif Szachraja – ilustracja z instrukcji."
+				}
+			]
+		},
+		{
+			"title": "„Wieża zegarowa”",
+			"type": "image",
+			"image": "/vault/Concept_Art/Environments/sb2_glockenturm.jpg",
+			"description": "Szkic Glockenturmu, czyli wieży zegarowej."
+		},
+		{
+			"title": "„Ulica Opiekunów”",
+			"type": "image",
+			"image": "/vault/Concept_Art/Environments/sb2_keeperstreet.jpg",
+			"description": "Obraz autorstwa Daniela Throna."
+		},
+		{
+			"title": "„Dom gościnny”",
+			"type": "image",
+			"image": "/vault/Concept_Art/Environments/sb_gasthaus.jpg",
+			"description": "Obraz autorstwa Daniela Throna."
+		},
+		{
+			"title": "Strzała",
+			"type": "image",
+			"image": "/vault/Concept_Art/Environments/sb_introbogen.jpg",
+			"description": "Obraz autorstwa Daniela Throna."
+		},
+		{
+			"title": "„Szachraj”",
+			"type": "image",
+			"image": "/vault/Concept_Art/Environments/sb_schwindler.jpg",
+			"description": "Obraz autorstwa Daniela Throna."
+		},
+		{
+			"title": "Wieża Młota",
+			"type": "image",
+			"image": "/vault/Concept_Art/Environments/t1-hammertower.jpg",
+			"description": "Szkic Wieży Młota."
+		},
+		{
+			"title": "„Opiekun”",
+			"type": "image",
+			"image": "/vault/Concept_Art/Other/Keeper.png",
+			"description": "Obraz przedstawiający zakon Opiekunów."
+		},
+		{
+			"title": "„Młot”",
+			"type": "image",
+			"image": "/vault/Concept_Art/Other/Hammer.png",
+			"description": "Obraz przedstawiający Zakon Młota."
+		},
+		{
+			"title": "Szkic Szachraja",
+			"type": "image",
+			"image": "/vault/Concept_Art/Other/Trickster_Sketch_Robb_Waters.jpg",
+			"description": "Szkic Szachraja autorstwa Robba Watersa. Udostępniony dzięki uprzejmości Petru-Andreia Băleanu."
+		}
+	]
+}

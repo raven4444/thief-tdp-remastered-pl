@@ -1,0 +1,97 @@
+{
+	"$schema": "./vault_schema.json",
+	"items": [
+		{
+			"title": "Portret Garretta",
+			"type": "image",
+			"image": "/vault/Concept_Art/Characters/t1-sketch-garrett.jpg",
+			"description": "Grafika koncepcyjna Garretta autorstwa Robba Watersa."
+		},
+		{
+			"title": "Garrett – cała postać",
+			"type": "image",
+			"image": "/vault/Concept_Art/Characters/t1-garrett-fullbody_concept_Robb_Waters.png",
+			"description": "Grafika koncepcyjna Garretta autorstwa Robba Watersa."
+		},
+		{
+			"title": "Młotodzierżcy",
+			"type": "image",
+			"image": "/vault/Concept_Art/Characters/t1-sketch-hammers.jpg",
+			"description": "Grafika koncepcyjna Młotodzierżców autorstwa Robba Watersa."
+		},
+		{
+			"title": "Konstantyn i Wiktoria",
+			"type": "image",
+			"image": "/vault/Concept_Art/Characters/t1-sketch-convikt.jpg",
+			"description": "Grafika koncepcyjna Konstantyna i Wiktorii autorstwa Robba Watersa."
+		},
+		{
+			"title": "Szachraj",
+			"type": "image",
+			"image": "/vault/Concept_Art/Characters/t1-sketch-woodsie.jpg",
+			"description": "Grafika koncepcyjna Szachraja autorstwa Robba Watersa."
+		},
+		{
+			"title": "Szachraj – cała postać",
+			"type": "image",
+			"image": "/vault/Concept_Art/Characters/t1-sketch-woodsie_Robb_Waters.png",
+			"description": "Grafika koncepcyjna Szachraja autorstwa Robba Watersa."
+		},
+		{
+			"title": "Ogr",
+			"type": "image",
+			"image": "/vault/Concept_Art/Characters/t1-sketch-ogre-concept_Robb_Waters.png",
+			"description": "Grafika koncepcyjna niewykorzystanego przeciwnika – ogra – autorstwa Robba Watersa.",
+			"no_jp": true
+		},
+		{
+			"title": "Szczuromałpa, czyli „Demoniczny strażnik”",
+			"type": "image",
+			"image": "/vault/Concept_Art/Characters/t1-sketch-ratape_concept_Robb_Waters.png",
+			"description": "Grafika koncepcyjna szczuromałpy autorstwa Robba Watersa."
+		},
+		{
+			"title": "Zombie",
+			"type": "image",
+			"image": "/vault/Concept_Art/Characters/t1-sketch-zombie.jpg",
+			"description": "Grafika koncepcyjna zombie autorstwa Robba Watersa."
+		},
+		{
+			"title": "Owadolud",
+			"type": "image",
+			"image": "/vault/Concept_Art/Characters/t1-sketch-buglass.jpg",
+			"description": "Grafika koncepcyjna niewykorzystanej wersji owadoluda autorstwa Robba Watersa.",
+			"no_jp": true
+		},
+		{
+			"title": "Burrick",
+			"type": "image",
+			"image": "/vault/Concept_Art/Characters/t1-sketch-burrick.jpg",
+			"description": "Grafika koncepcyjna burricka autorstwa Robba Watersa."
+		},
+		{
+			"title": "Węgorz kanałowy",
+			"type": "image",
+			"image": "/vault/Concept_Art/Characters/t1-sketch-sewereel.jpg",
+			"description": "Grafika koncepcyjna niewykorzystanego przeciwnika – węgorza – autorstwa Robba Watersa."
+		},
+		{
+			"title": "Czarodziejka",
+			"type": "image",
+			"image": "/vault/Concept_Art/Characters/t1-sketch-enchantress_concept_Robb_Waters.png",
+			"description": "Grafika koncepcyjna niewykorzystanej przeciwniczki – czarodziejki – autorstwa Robba Watersa."
+		},
+		{
+			"title": "Kobrodemon",
+			"type": "image",
+			"image": "/vault/Concept_Art/Characters/t1-sketch-cobrademon.jpg",
+			"description": "Grafika koncepcyjna niewykorzystanego przeciwnika – kobrodemona – autorstwa Robba Watersa. (Głowę tego potwora można gdzieś spotkać)."
+		},
+		{
+			"title": "Pajęczy demon",
+			"type": "image",
+			"image": "/vault/Concept_Art/Characters/t1-sketch-spiderdemon.jpg",
+			"description": "Grafika koncepcyjna niewykorzystanego człowieka-pająka autorstwa Robba Watersa."
+		}
+	]
+}
