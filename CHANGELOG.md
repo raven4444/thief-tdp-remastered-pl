@@ -1,5 +1,26 @@
 # Changelog
 
+## 1.2 — 2026-12-05
+
+### Tłumaczenie
+
+- Polskie tekstury z napisami (mod `thief_pl_mod`, tekstury HD z remastera):
+  - znaki w więzieniu Cragscleft: FABRYKA, KOSZARY, KOPALNIA, WIĘZIENIE,
+    POZIOM 1/2, BLOK 1–4,
+  - tabliczki ulic: ul. Starodala, Katedralna, Targowa, de Perrina, Rubina
+    (nazwy jak na mapach),
+  - napis „kasa biletowa” w Operze,
+  - kratka „KANAŁ”, skrzynka „WYSOKIE NAPIĘCIE”, przełączniki wł./wył.,
+  - słoiki MĄKA, SÓL, CUKIER,
+  - afisz „Złodziej i jego żona”.
+- List gończy i tabliczka „Cela blok 4” (brak wersji HD w remasterze) —
+  polskie napisy według starego spolszczenia.
+
+### Narzędzia
+
+- `tools/textures/` — podmiana napisów na teksturach HD (zamazanie angielskiego
+  tekstu, polski tekst w stylu oryginału, kodowanie BC7).
+
 ## 1.1 — 2026-12-04
 
 ### Tłumaczenie

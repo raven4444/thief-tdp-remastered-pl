@@ -25,7 +25,7 @@ przetłumaczone na nowo.
    ```
 3. Uruchom grę — powinna od razu wystartować po polsku. Jeśli nie, wybierz
    **Polski** w *Options → Game → Language*.
-4. Włącz mod `thief_pl_mod` (polskie mapy misji) w menu **Dodatki → Mody**.
+4. Włącz mod `thief_pl_mod` (polskie mapy misji i tekstury z napisami) w menu **Dodatki → Mody**.
    Najlepiej ustaw go jako ostatni na liście.
 
 ### Odinstalowanie
@@ -40,7 +40,6 @@ plików w Steam go nie usuwają.
 Obecnie po angielsku pozostają:
 
 - kampania **The Tarnished Mirror**,
-- tekstury z napisami,
 - napisy do filmów.
 
 Kolejne elementy będą sukcesywnie dodawane.
@@ -69,6 +68,7 @@ hook/
 modfiles/         pliki dla silnika Dark → pakowane do mods/thief_pl_mod.kpf
 tools/pack_kpf.py pakowanie katalogu do .kpf
 tools/maps/       podmiana napisów na mapach HD (opis w tools/maps/README.md)
+tools/textures/   podmiana napisów na teksturach HD (hdsign.py) i bez HD (build_textures.py)
 build.sh          buduje całą paczkę
 ```
 
@@ -79,6 +79,10 @@ build.sh          buduje całą paczkę
   `.dml` itp. Wrzucaj je **zachowując ścieżki** takie jak w grze
   (np. `obj/txt16/...`, `intrface/...`, `snd/...`). `modinfo.json` opisuje mod w menu Dodatki → Mody (title, author, version, description); jeśli go nie ma,
   zostanie dodany domyślny. Pusty katalog = paczka bez moda.
+  Tekstury HD remastera leżą w ukrytym `mods/thiefee.kpf` (DDS w `fam/_ND/...`
+  i `obj/txt16/...`). Podmieniając je, wrzuć też kopie plików `.mtl`/`.inc`
+  danej tekstury, a **nie** wrzucaj starych PCX/GIF o tej samej nazwie —
+  wyłączają one materiał HD.
 
 ### Budowanie
 
@@ -141,8 +145,12 @@ Projekt fanowski, niekomercyjny. Każdy element należy do swojego właściciela
   (Nightdive Studios, Looking Glass Studios) z polskimi napisami; mapa misji 18
   pochodzi z *Thief Antologia*. Prawa do grafik należą do ich właścicieli,
   licencja MIT ich nie obejmuje.
+- **Tekstury** (`modfiles/fam`, `modfiles/obj`) — przerobione tekstury z gry
+  (Nightdive Studios, Looking Glass Studios) z polskimi napisami; list gończy
+  i tabliczka „Cela blok 4” według starego polskiego spolszczenia. Prawa do
+  grafik należą do ich właścicieli, licencja MIT ich nie obejmuje.
 - **Gra** — *Thief* i *Thief: The Dark Project* są znakami towarowymi ich
-  właścicieli. Poza przerobionymi mapami spolszczenie nie zawiera plików gry
+  właścicieli. Poza przerobionymi mapami i teksturami spolszczenie nie zawiera plików gry
   i wymaga legalnej kopii *Thief: The Dark Project Remastered*.
 
 Projekt nie jest powiązany z Nightdive Studios, Eidos, Square Enix, Embracer Group
