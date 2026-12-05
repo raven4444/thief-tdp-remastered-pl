@@ -1,0 +1,336 @@
+{
+	"$schema": "./vault_schema.json",
+	"items": [
+		{
+			"title": "Pudełko Thief: The Dark Project (USA)",
+			"type": "inline-folder",
+			"image": "/vault/Documents_Manuals_Scans/Physical/USA/Thief_TDP_USA_Box_Front.png",
+			"items": [
+				{
+					"title": "Pudełko (USA) – przód",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Thief_TDP_USA_Box_Front.png",
+					"description": "Pudełko Thief: The Dark Project (USA) – przód"
+				},
+				{
+					"title": "Pudełko (USA) – tył",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Thief_TDP_USA_Box_Back.png",
+					"description": "Pudełko Thief: The Dark Project (USA) – tył"
+				},
+				{
+					"title": "Pudełko (USA) – górna klapka",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Thief_TDP_USA_Box_Fold_Top.png",
+					"description": "Pudełko Thief: The Dark Project (USA) – górna klapka"
+				},
+				{
+					"title": "Pudełko (USA) – dolna klapka",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Thief_TDP_USA_Box_Fold_Bottom.png",
+					"description": "Pudełko Thief: The Dark Project (USA) – dolna klapka"
+				},
+				{
+					"title": "Pudełko (USA) – klapki (razem)",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Thief_TDP_USA_Box_Fold_Combined.png",
+					"description": "Pudełko Thief: The Dark Project (USA) – klapki (razem)"
+				}
+			]
+		},
+		{
+			"title": "Pudełko Thief Gold (USA)",
+			"type": "inline-folder",
+			"image": "/vault/Documents_Manuals_Scans/Physical/USA/Thief_TDP_USA_Box_Front.jpg",
+			"items": [
+				{
+					"title": "Pudełko Thief Gold (USA) – przód",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Thief_Gold_USA_Box_Front.png",
+					"description": "Pudełko Thief Gold (USA) – tył"
+				},
+				{
+					"title": "Pudełko Thief Gold (USA) – tył",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Thief_Gold_USA_Box_Back.png",
+					"description": "Pudełko Thief Gold (USA) – przód"
+				},
+				{
+					"title": "Pudełko Thief Gold (USA) – klapka",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Thief_Gold_USA_Box_Fold.png",
+					"description": "Pudełko Thief Gold (USA) – klapka"
+				},
+				{
+					"title": "Pudełko Thief Gold (USA) – góra",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Thief_Gold_USA_Box_Top.png",
+					"description": "Pudełko Thief Gold (USA) – góra"
+				},
+				{
+					"title": "Pudełko Thief Gold (USA) – bok",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Thief_Gold_USA_Box_Side.png",
+					"description": "Pudełko Thief Gold (USA) – bok"
+				},
+				{
+					"title": "Pudełko Thief Gold (USA) – spód",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Thief_Gold_USA_Box_Bottom.png",
+					"description": "Pudełko Thief Gold (USA) – spód"
+				}
+			]
+		},
+		{
+			"title": "Instrukcja (USA)",
+			"type": "inline-folder",
+			"image": "/vault/Documents_Manuals_Scans/Physical/USA/Thief_Gold_USA_Quickstart_1_Front.png",
+			"items": [
+				{
+					"title": "Okładka instrukcji Thief: The Dark Project (USA)",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Manual/Thief_TDP_USA_Manual_Cover.png",
+					"description": "Okładka instrukcji Thief Gold (USA)"
+				},
+				{
+					"title": "Okładka instrukcji Thief Gold (USA)",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Manual/Thief_Gold_USA_Manual_Cover.jpg",
+					"description": "Okładka instrukcji Thief Gold (USA)"
+				},
+				{
+					"title": "Instrukcja Thief Gold (USA) – strona 1",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Manual/Thief_Gold_USA_Manual_1.jpg",
+					"description": "Instrukcja Thief Gold (USA) – strona 1"
+				},
+				{
+					"title": "Instrukcja Thief Gold (USA) – strony 2 i 3",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Manual/Thief_Gold_USA_Manual_2-3.jpg",
+					"description": "Instrukcja Thief Gold (USA) – strony 2 i 3"
+				},
+				{
+					"title": "Instrukcja Thief Gold (USA) – strony 4 i 5",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Manual/Thief_Gold_USA_Manual_4-5.jpg",
+					"description": "Instrukcja Thief Gold (USA) – strony 4 i 5"
+				},
+				{
+					"title": "Instrukcja Thief Gold (USA) – strony 6 i 7",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Manual/Thief_Gold_USA_Manual_6-7.jpg",
+					"description": "Instrukcja Thief Gold (USA) – strony 6 i 7"
+				},
+				{
+					"title": "Instrukcja Thief Gold (USA) – strony 8 i 9",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Manual/Thief_Gold_USA_Manual_8-9.jpg",
+					"description": "Instrukcja Thief Gold (USA) – strony 8 i 9"
+				},
+				{
+					"title": "Instrukcja Thief Gold (USA) – strony 10 i 11",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Manual/Thief_Gold_USA_Manual_10-11.jpg",
+					"description": "Instrukcja Thief Gold (USA) – strony 10 i 11"
+				},
+				{
+					"title": "Instrukcja Thief Gold (USA) – strony 12 i 13",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Manual/Thief_Gold_USA_Manual_12-13.jpg",
+					"description": "Instrukcja Thief Gold (USA) – strony 12 i 13"
+				},
+				{
+					"title": "Instrukcja Thief Gold (USA) – strony 14 i 15",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Manual/Thief_Gold_USA_Manual_14-15.jpg",
+					"description": "Instrukcja Thief Gold (USA) – strony 14 i 15"
+				},
+				{
+					"title": "Instrukcja Thief Gold (USA) – strony 16 i 17",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Manual/Thief_Gold_USA_Manual_16-17.jpg",
+					"description": "Instrukcja Thief Gold (USA) – strony 16 i 17"
+				},
+				{
+					"title": "Instrukcja Thief Gold (USA) – strony 18 i 19",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Manual/Thief_Gold_USA_Manual_18-19.jpg",
+					"description": "Instrukcja Thief Gold (USA) – strony 18 i 19"
+				},
+				{
+					"title": "Instrukcja Thief Gold (USA) – strony 20 i 21",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Manual/Thief_Gold_USA_Manual_20-21.jpg",
+					"description": "Instrukcja Thief Gold (USA) – strony 20 i 21"
+				},
+				{
+					"title": "Instrukcja Thief Gold (USA) – strony 22 i 23",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Manual/Thief_Gold_USA_Manual_22-23.jpg",
+					"description": "Instrukcja Thief Gold (USA) – strony 22 i 23"
+				},
+				{
+					"title": "Instrukcja Thief Gold (USA) – strony 24 i 25",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Manual/Thief_Gold_USA_Manual_24-25.jpg",
+					"description": "Instrukcja Thief Gold (USA) – strony 24 i 25"
+				},
+				{
+					"title": "Instrukcja Thief Gold (USA) – strony 26 i 27",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Manual/Thief_Gold_USA_Manual_26-27.jpg",
+					"description": "Instrukcja Thief Gold (USA) – strony 26 i 27"
+				},
+				{
+					"title": "Instrukcja Thief Gold (USA) – strony 28 i 29",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Manual/Thief_Gold_USA_Manual_28-29.jpg",
+					"description": "Instrukcja Thief Gold (USA) – strony 28 i 29"
+				}
+			]
+		},
+		{
+			"title": "Płyty CD (USA)",
+			"type": "inline-folder",
+			"image": "/vault/Documents_Manuals_Scans/Physical/USA/Thief_Gold_USA_CD1.png",
+			"items": [
+				{
+					"title": "Płyta CD Thief: The Dark Project (USA)",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Thief_TDP_USA_CD.png",
+					"description": "Płyta CD Thief: The Dark Project (USA)"
+				},
+				{
+					"title": "Płyta CD 1 Thief Gold (USA)",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Thief_Gold_USA_CD1.png",
+					"description": "Płyta CD 1 Thief Gold (USA)"
+				},
+				{
+					"title": "Płyta CD 1 Thief Gold (USA)",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Thief_Gold_USA_CD1.png",
+					"description": "Płyta CD 1 Thief Gold (USA)"
+				},
+				{
+					"title": "Płyta CD 2 Thief Gold (USA)",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Thief_Gold_USA_CD2.png",
+					"description": "Płyta CD 2 Thief Gold (USA)"
+				},
+				{
+					"title": "Opakowanie płyty 1 Thief Gold (USA)",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Thief_Gold_USA_CD_Holder1.png",
+					"description": "Opakowanie płyty 1 Thief Gold (USA)"
+				},
+				{
+					"title": "Opakowanie płyty 2 Thief Gold (USA)",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Thief_Gold_USA_CD_Holder2.png",
+					"description": "Opakowanie płyty 2 Thief Gold (USA)"
+				},
+				{
+					"title": "Opakowanie płyty 3 Thief Gold (USA)",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Thief_Gold_USA_CD_Holder3.png",
+					"description": "Opakowanie płyty 3 Thief Gold (USA)"
+				}
+			]
+		},
+		{
+			"title": "Skrócona instrukcja (USA)",
+			"type": "inline-folder",
+			"image": "/vault/Documents_Manuals_Scans/Physical/USA/Thief_Gold_USA_Quickstart_1_Front.png",
+			"items": [
+				{
+					"title": "Skrócona instrukcja (USA) – przód",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Thief_Gold_USA_Quickstart_1_Front.png",
+					"description": "Skrócona instrukcja Thief Gold (USA) – przód"
+				},
+				{
+					"title": "Skrócona instrukcja (USA) – strony 2 i 3",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Thief_Gold_USA_Quickstart_2_Page_2_3.png",
+					"description": "Skrócona instrukcja Thief Gold (USA) – strony 2 i 3"
+				},
+				{
+					"title": "Skrócona instrukcja (USA) – strony 4 i 5",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Thief_Gold_USA_Quickstart_3_Page_4_5.png",
+					"description": "Skrócona instrukcja Thief Gold (USA) – strony 4 i 5"
+				},
+				{
+					"title": "Skrócona instrukcja (USA) – strony 6 i 7",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Thief_Gold_USA_Quickstart_4_Page_6_7.png",
+					"description": "Skrócona instrukcja Thief Gold (USA) – strony 6 i 7"
+				},
+				{
+					"title": "Skrócona instrukcja (USA) – strony 8 i 9",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Thief_Gold_USA_Quickstart_5_Page_8_9.png",
+					"description": "Skrócona instrukcja Thief Gold (USA) – strony 8 i 9"
+				},
+				{
+					"title": "Skrócona instrukcja (USA) – strona 10",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Thief_Gold_USA_Quickstart_6_Page_10.png",
+					"description": "Skrócona instrukcja Thief Gold (USA) – strona 10"
+				}
+			]
+		},
+		{
+			"title": "Karta skrótów (USA)",
+			"type": "image",
+			"image": "/vault/Documents_Manuals_Scans/Physical/USA/Thief_USA_Reference_Card.png",
+			"description": "Karta skrótów (USA)"
+		},
+		{
+			"title": "Karta rejestracyjna Thief Gold",
+			"type": "inline-folder",
+			"image": "/vault/Documents_Manuals_Scans/Physical/USA/Thief_Gold_USA_Registration_Card_Front.png",
+			"items": [
+				{
+					"title": "Karta rejestracyjna Thief Gold – przód",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Thief_Gold_USA_Registration_Card_Front.png",
+					"description": "Karta rejestracyjna Thief Gold (USA) – przód"
+				},
+				{
+					"title": "Karta rejestracyjna Thief Gold – środek",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Thief_Gold_USA_Registration_Card_Inside.png",
+					"description": "Karta rejestracyjna Thief Gold (USA) – środek"
+				},
+				{
+					"title": "Karta rejestracyjna Thief Gold – tył",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Thief_Gold_USA_Registration_Card_Back.png",
+					"description": "Karta rejestracyjna Thief Gold (USA) – tył"
+				}
+			]
+		},
+		{
+			"title": "Kupon rabatowy na Thief II",
+			"type": "inline-folder",
+			"image": "/vault/Documents_Manuals_Scans/Physical/USA/Thief_Gold_USA_Rebate_Card_Front.png",
+			"items": [
+				{
+					"title": "Kupon rabatowy na Thief II (USA) – przód",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Thief_Gold_USA_Rebate_Card_Front.png",
+					"description": "Kupon rabatowy na Thief II: The Metal Age – przód"
+				},
+				{
+					"title": "Kupon rabatowy na Thief II (USA) – tył",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/USA/Thief_Gold_USA_Rebate_Card_Back.png",
+					"description": "Kupon rabatowy na Thief II: The Metal Age – tył"
+				}
+			]
+		}
+	]
+}

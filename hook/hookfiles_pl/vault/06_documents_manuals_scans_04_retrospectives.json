@@ -1,0 +1,280 @@
+{
+	"items": [
+		{
+			"title": "PC PowerPlay – Retroversion",
+			"type": "inline-folder",
+			"items": [
+				{
+					"title": "PC PowerPlay – Retroversion – strona 1",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Retrospectives/1999-11_PC_Powerplay_Retroversion_01.jpg",
+					"description": "PC PowerPlay – Retroversion – strona 1"
+				},
+				{
+					"title": "PC PowerPlay – Retroversion – strona 2",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Retrospectives/1999-11_PC_Powerplay_Retroversion_02.jpg",
+					"description": "PC PowerPlay – Retroversion – strona 2"
+				}
+			]
+		},
+		{
+			"title": "PC Zone – Games that changed the world",
+			"type": "inline-folder",
+			"items": [
+				{
+					"title": "PC Zone – Games that changed the world – strona 1",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Retrospectives/2004_03_PCZone_RearView_01.jpg",
+					"description": "PC Zone – Games that changed the world – strona 1"
+				},
+				{
+					"title": "PC Zone – Games that changed the world – strona 2",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Retrospectives/2004_03_PCZone_RearView_02.jpg",
+					"description": "PC Zone – Games that changed the world – strona 2"
+				},
+				{
+					"title": "PC Zone – Games that changed the world – strona 3",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Retrospectives/2004_03_PCZone_RearView_03.jpg",
+					"description": "PC Zone – Games that changed the world – strona 3"
+				},
+				{
+					"title": "PC Zone – Games that changed the world – strona 4",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Retrospectives/2004_03_PCZone_RearView_04.jpg",
+					"description": "PC Zone – Games that changed the world – strona 4"
+				}
+			]
+		},
+		{
+			"title": "Game Informer – „Into the Darkness”",
+			"type": "inline-folder",
+			"items": [
+				{
+					"title": "Game Informer – „Into the Darkness” – strona 1",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Retrospectives/2008_12_GameInformer_Into_The_Darkness_01.jpg",
+					"description": "Game Informer – „Into the Darkness” – strona 1"
+				},
+				{
+					"title": "Game Informer – „Into the Darkness” – strona 2",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Retrospectives/2008_12_GameInformer_Into_The_Darkness_02.jpg",
+					"description": "Game Informer – „Into the Darkness” – strona 2"
+				}
+			]
+		},
+		{
+			"title": "NAG – Looking Back at... Thief",
+			"type": "inline-folder",
+			"items": [
+				{
+					"title": "NAG – Looking Back at... Thief – strona 1",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Retrospectives/2009_07_NAG_01.jpg",
+					"description": "NAG – Looking Back at... Thief"
+				}
+			]
+		},
+		{
+			"title": "GamesTM Retro nr 188 – Game Changers: Thief",
+			"type": "inline-folder",
+			"items": [
+				{
+					"title": "GamesTM Retro nr 188 – Retroversion – strona 1",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Retrospectives/2017_GamesTM_Retro_Game_Changers_01.jpg",
+					"description": "GamesTM Retro nr 188 – Game Changers – strona 1"
+				},
+				{
+					"title": "GamesTM Retro nr 188 – Retroversion – strona 2",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Retrospectives/2017_GamesTM_Retro_Game_Changers_02.jpg",
+					"description": "GamesTM Retro nr 188 – Game Changers – strona 2"
+				},
+				{
+					"title": "GamesTM Retro nr 188 – Retroversion – strona 3",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Retrospectives/2017_GamesTM_Retro_Game_Changers_03.jpg",
+					"description": "GamesTM Retro nr 188 – Game Changers – strona 3"
+				},
+				{
+					"title": "GamesTM Retro nr 188 – Retroversion – strona 4",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Retrospectives/2017_GamesTM_Retro_Game_Changers_04.jpg",
+					"description": "GamesTM Retro nr 188 – Game Changers – strona 4"
+				}
+			]
+		},
+		{
+			"title": "Hyper – „Portrait of a Thief”",
+			"type": "inline-folder",
+			"items": [
+				{
+					"title": "Hyper – „Portrait of a Thief” – strona 1",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Retrospectives/2011_08_Hyper_PortraitOfAThief_01.jpg",
+					"description": "Hyper – „Portrait of a Thief” – strona 1"
+				},
+				{
+					"title": "Hyper – „Portrait of a Thief” – strona 2",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Retrospectives/2011_08_Hyper_PortraitOfAThief_02.jpg",
+					"description": "Hyper – „Portrait of a Thief” – strona 2"
+				},
+				{
+					"title": "Hyper – „Portrait of a Thief” – strona 3",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Retrospectives/2011_08_Hyper_PortraitOfAThief_03.jpg",
+					"description": "Hyper – „Portrait of a Thief” – strona 3"
+				},
+				{
+					"title": "Hyper – „Portrait of a Thief” – strona 4",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Retrospectives/2011_08_Hyper_PortraitOfAThief_04.jpg",
+					"description": "Hyper – „Portrait of a Thief” – strona 4"
+				}
+			]
+		},
+		{
+			"title": "PC PowerPlay – „The Dark-Adapted Eye”",
+			"type": "inline-folder",
+			"items": [
+				{
+					"title": "PC PowerPlay – „The Dark-Adapted Eye” – strona 1",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Retrospectives/2012_02_PC_Powerplay_TheDarkAdaptedEye_01.jpg",
+					"description": "PC PowerPlay – „The Dark-Adapted Eye” – strona 1"
+				},
+				{
+					"title": "PC PowerPlay – „The Dark-Adapted Eye” – strona 2",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Retrospectives/2012_02_PC_Powerplay_TheDarkAdaptedEye_02.jpg",
+					"description": "PC PowerPlay – „The Dark-Adapted Eye” – strona 2"
+				}
+			]
+		},
+		{
+			"title": "Retro Gamer nr 117 – retrospektywa Thiefa",
+			"type": "inline-folder",
+			"items": [
+				{
+					"title": "Retro Gamer nr 117 – retrospektywa Thiefa – strona 1",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Retrospectives/2013_Retro_Gamer_Thief_Retrospective_01.jpg",
+					"description": "Retro Gamer nr 117 – retrospektywa Thiefa – strona 1"
+				},
+				{
+					"title": "Retro Gamer nr 117 – retrospektywa Thiefa – strona 2",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Retrospectives/2013_Retro_Gamer_Thief_Retrospective_02.jpg",
+					"description": "Retro Gamer nr 117 – retrospektywa Thiefa – strona 2"
+				},
+				{
+					"title": "Retro Gamer nr 117 – retrospektywa Thiefa – strona 3",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Retrospectives/2013_Retro_Gamer_Thief_Retrospective_03.jpg",
+					"description": "Retro Gamer nr 117 – retrospektywa Thiefa – strona 3"
+				},
+				{
+					"title": "Retro Gamer nr 117 – retrospektywa Thiefa – strona 4",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Retrospectives/2013_Retro_Gamer_Thief_Retrospective_04.jpg",
+					"description": "Retro Gamer nr 117 – retrospektywa Thiefa – strona 4"
+				},
+				{
+					"title": "Retro Gamer nr 117 – retrospektywa Thiefa – strona 5",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Retrospectives/2013_Retro_Gamer_Thief_Retrospective_05.jpg",
+					"description": "Retro Gamer nr 117 – retrospektywa Thiefa – strona 5"
+				},
+				{
+					"title": "Retro Gamer nr 117 – retrospektywa Thiefa – strona 6",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Retrospectives/2013_Retro_Gamer_Thief_Retrospective_06.jpg",
+					"description": "Retro Gamer nr 117 – retrospektywa Thiefa – strona 6"
+				}
+			]
+		},
+		{
+			"title": "Artykuł o Thiefie w PC Gamer",
+			"type": "inline-folder",
+			"items": [
+				{
+					"title": "Artykuł o Thiefie w PC Gamer – strona 1",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Retrospectives/2018_12_PCGamer_Thief_Feature_01.jpg",
+					"description": "Artykuł o Thiefie w PC Gamer – strona 1"
+				},
+				{
+					"title": "Artykuł o Thiefie w PC Gamer – strona 2",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Retrospectives/2018_12_PCGamer_Thief_Feature_02.jpg",
+					"description": "Artykuł o Thiefie w PC Gamer – strona 2"
+				},
+				{
+					"title": "Artykuł o Thiefie w PC Gamer – strona 3",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Retrospectives/2018_12_PCGamer_Thief_Feature_03.jpg",
+					"description": "Artykuł o Thiefie w PC Gamer – strona 3"
+				},
+				{
+					"title": "Artykuł o Thiefie w PC Gamer – strona 4",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Retrospectives/2018_12_PCGamer_Thief_Feature_04.jpg",
+					"description": "Artykuł o Thiefie w PC Gamer – strona 4"
+				},
+				{
+					"title": "Artykuł o Thiefie w PC Gamer – strona 5",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Retrospectives/2018_12_PCGamer_Thief_Feature_05.jpg",
+					"description": "Artykuł o Thiefie w PC Gamer – strona 5"
+				},
+				{
+					"title": "Artykuł o Thiefie w PC Gamer – strona 6",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Retrospectives/2018_12_PCGamer_Thief_Feature_06.jpg",
+					"description": "Artykuł o Thiefie w PC Gamer – strona 6"
+				},
+				{
+					"title": "Artykuł o Thiefie w PC Gamer – strona 7",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Retrospectives/2018_12_PCGamer_Thief_Feature_07.jpg",
+					"description": "Artykuł o Thiefie w PC Gamer – strona 7"
+				},
+				{
+					"title": "Artykuł o Thiefie w PC Gamer – strona 8",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Retrospectives/2018_12_PCGamer_Thief_Feature_08.jpg",
+					"description": "Artykuł o Thiefie w PC Gamer – strona 8"
+				},
+				{
+					"title": "Artykuł o Thiefie w PC Gamer – strona 9",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Retrospectives/2018_12_PCGamer_Thief_Feature_09.jpg",
+					"description": "Artykuł o Thiefie w PC Gamer – strona 9"
+				},
+				{
+					"title": "Artykuł o Thiefie w PC Gamer – strona 10",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Retrospectives/2018_12_PCGamer_Thief_Feature_10.jpg",
+					"description": "Artykuł o Thiefie w PC Gamer – strona 10"
+				},
+				{
+					"title": "Artykuł o Thiefie w PC Gamer – strona 11",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Retrospectives/2018_12_PCGamer_Thief_Feature_11.jpg",
+					"description": "Artykuł o Thiefie w PC Gamer – strona 11"
+				},
+				{
+					"title": "Artykuł o Thiefie w PC Gamer – strona 12",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Retrospectives/2018_12_PCGamer_Thief_Feature_12.jpg",
+					"description": "Artykuł o Thiefie w PC Gamer – strona 12"
+				}
+			]
+		}
+	]
+}

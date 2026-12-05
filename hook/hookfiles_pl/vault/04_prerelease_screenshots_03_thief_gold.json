@@ -1,0 +1,68 @@
+{
+	"title": "Thief Gold",
+	"type": "inline-folder",
+	"description": "Niewielki zbiór wczesnych obrazów poziomów z Thief Gold.",
+	"image": "/vault/images/thief_gold.png",
+	"items": [
+		{
+			"title": "Przed Gildią Złodziei",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefGold/thief1shot_067.jpg",
+			"description": "Przed Gildią Złodziei."
+		},
+		{
+			"title": "W „Kaprysie Suwerena”",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefGold/thief1shot_068.jpg",
+			"description": "W „Kaprysie Suwerena”."
+		},
+		{
+			"title": "W jaskini hazardu",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefGold/thief1shot_069.jpg",
+			"description": "W jaskini hazardu."
+		},
+		{
+			"title": "W kanałach (1)",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefGold/thief1shot_070.jpg",
+			"description": "Zdecydowanie nie najbardziej efektowna część roboty..."
+		},
+		{
+			"title": "W kanałach (2)",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefGold/thief1shot_076.jpg",
+			"description": "Zdecydowanie nie najbardziej efektowna część roboty..."
+		},
+		{
+			"title": "W posiadłości Lorda Donala (1)",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefGold/thief1shot_072.jpg",
+			"description": "W posiadłości Lorda Donala."
+		},
+		{
+			"title": "W posiadłości Lorda Donala (2)",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefGold/thief1shot_073.jpg",
+			"description": "W posiadłości Lorda Donala."
+		},
+		{
+			"title": "W posiadłości Lorda Donala (3)",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefGold/thief1shot_074.jpg",
+			"description": "W posiadłości Lorda Donala."
+		},
+		{
+			"title": "W posiadłości Lorda Donala (4)",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefGold/thief1shot_075.jpg",
+			"description": "W posiadłości Lorda Donala."
+		},
+		{
+			"title": "W gmachu opery",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefGold/thief1shot_071.jpg",
+			"description": "Poszukiwanie Talizmanu Wody w gmachu opery."
+		}
+	]
+}

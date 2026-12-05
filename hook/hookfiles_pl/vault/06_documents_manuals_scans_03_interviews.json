@@ -1,0 +1,100 @@
+{
+	"items": [
+		{
+			"title": "Wywiad z Warrenem Spectorem – marzec 1997",
+			"type": "image",
+			"image": "/vault/Documents_Manuals_Scans/Interviews/1997_03_NextGen_Interview_01.jpg",
+			"description": "Wywiad z Warrenem Spectorem dla „NextGeneration” – marzec '97"
+		},
+		{
+			"title": "Wywiad z Gregiem LoPiccolo dla Adrenaline Vault – grudzień 1998",
+			"type": "inline-folder",
+			"items": [
+				{
+					"title": "Wywiad z Gregiem LoPiccolo dla Adrenaline Vault – grudzień 1998",
+					"type": "image",
+					"image": "/vault/Pre-Release/Previews/The_Dark_Project_Interview_Greg_LoPiccolo_01.jpg",
+					"description": "Wywiad z Gregiem LoPiccolo dla Adrenaline Vault – grudzień 1998 – strona 1"
+				},
+				{
+					"title": "Wywiad z Gregiem LoPiccolo dla Adrenaline Vault – grudzień 1998",
+					"type": "image",
+					"image": "/vault/Pre-Release/Previews/The_Dark_Project_Interview_Greg_LoPiccolo_02.jpg",
+					"description": "Wywiad z Gregiem LoPiccolo dla Adrenaline Vault – grudzień 1998 – strona 2"
+				},
+				{
+					"title": "Wywiad z Gregiem LoPiccolo dla Adrenaline Vault – grudzień 1998",
+					"type": "image",
+					"image": "/vault/Pre-Release/Previews/The_Dark_Project_Interview_Greg_LoPiccolo_03.jpg",
+					"description": "Wywiad z Gregiem LoPiccolo dla Adrenaline Vault – grudzień 1998 – strona 3"
+				},
+				{
+					"title": "Wywiad z Gregiem LoPiccolo dla Adrenaline Vault – grudzień 1998",
+					"type": "image",
+					"image": "/vault/Pre-Release/Previews/The_Dark_Project_Interview_Greg_LoPiccolo_04.jpg",
+					"description": "Wywiad z Gregiem LoPiccolo dla Adrenaline Vault – grudzień 1998 – strona 4"
+				}
+			]
+		},
+		{
+			"title": "Game Developer Magazine – lipiec 1999",
+			"type": "inline-folder",
+			"items": [
+				{
+					"title": "Game Developer Magazine – lipiec 1999 – okładka",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Interviews/1999_07_GameDeveloper_00.jpg",
+					"description": "Okładka: Game Developer Magazine – lipiec 1999"
+				},
+				{
+					"title": "Game Developer Magazine – lipiec 1999 – strona 1",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Interviews/1999_07_GameDeveloper_01.jpg",
+					"description": "Okładka: Game Developer Magazine – lipiec 1999 – strona 1"
+				},
+				{
+					"title": "Game Developer Magazine – lipiec 1999 – strona 2",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Interviews/1999_07_GameDeveloper_02.jpg",
+					"description": "Okładka: Game Developer Magazine – lipiec 1999 – strona 2"
+				},
+				{
+					"title": "Game Developer Magazine – lipiec 1999 – strona 3",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Interviews/1999_07_GameDeveloper_03.jpg",
+					"description": "Okładka: Game Developer Magazine – lipiec 1999 – strona 3"
+				},
+				{
+					"title": "Game Developer Magazine – lipiec 1999 – strona 4",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Interviews/1999_07_GameDeveloper_04.jpg",
+					"description": "Okładka: Game Developer Magazine – lipiec 1999 – strona 4"
+				},
+				{
+					"title": "Game Developer Magazine – lipiec 1999 – strona 5",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Interviews/1999_07_GameDeveloper_05.jpg",
+					"description": "Okładka: Game Developer Magazine – lipiec 1999 – strona 5"
+				},
+				{
+					"title": "Game Developer Magazine – lipiec 1999 – strona 6",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Interviews/1999_07_GameDeveloper_06.jpg",
+					"description": "Okładka: Game Developer Magazine – lipiec 1999 – strona 6"
+				},
+				{
+					"title": "Game Developer Magazine – lipiec 1999 – strona 7",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Interviews/1999_07_GameDeveloper_07.jpg",
+					"description": "Okładka: Game Developer Magazine – lipiec 1999 – strona 7"
+				},
+				{
+					"title": "Game Developer Magazine – lipiec 1999 – strona 8",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Interviews/1999_07_GameDeveloper_08.jpg",
+					"description": "Okładka: Game Developer Magazine – lipiec 1999 – strona 8"
+				}
+			]
+		}
+	]
+}

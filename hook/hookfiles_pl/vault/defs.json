@@ -151,9 +151,9 @@
 			"items": "/vault/06_documents_manuals_scans_04_retrospectives.json"
 		},
 		{
-			"title": "Poradniki Prima",
+			"title": "Poradniki Prima Guide",
 			"type": "folder",
-			"description": "Oficjalny poradnik wydawnictwa Prima z 1998 roku.",
+			"description": "Oficjalny poradnik Prima Guide z 1998 roku.",
 			"image": "/vault/Documents_Manuals_Scans/Prima_Guide/Thief_TDP_PrimaGuide_cover.jpg",
 			"items": "/vault/06_documents_manuals_scans_05_prima_guides.json"
 		},

@@ -1,0 +1,46 @@
+{
+	"items": [
+		{
+			"title": "Ulotka handlowa: strona 1",
+			"type": "image",
+			"image": "/vault/Images/Promotional_Material/Sell_Sheets/Thief_TDP_SellSheet_01_01.jpg",
+			"description": "Ulotka handlowa „Thief: The Dark Project” – strona 1"
+		},
+		{
+			"title": "Ulotka handlowa: strona 2",
+			"type": "image",
+			"image": "/vault/Images/Promotional_Material/Sell_Sheets/Thief_TDP_SellSheet_01_02.jpg",
+			"description": "Ulotka handlowa „Thief: The Dark Project” – strona 2"
+		},
+		{
+			"title": "Ulotka handlowa: strona 3",
+			"type": "image",
+			"image": "/vault/Images/Promotional_Material/Sell_Sheets/Thief_TDP_SellSheet_01_03.jpg",
+			"description": "Ulotka handlowa „Thief: The Dark Project” – strona 3"
+		},
+		{
+			"title": "Ulotka handlowa: strona 4",
+			"type": "image",
+			"image": "/vault/Images/Promotional_Material/Sell_Sheets/Thief_TDP_SellSheet_01_04.jpg",
+			"description": "Ulotka handlowa „Thief: The Dark Project” – strona 4"
+		},
+		{
+			"title": "Ulotka handlowa: strona 5",
+			"type": "image",
+			"image": "/vault/Images/Promotional_Material/Sell_Sheets/Thief_TDP_SellSheet_01_05.jpg",
+			"description": "Ulotka handlowa „Thief: The Dark Project” – strona 5"
+		},
+		{
+			"title": "Ulotka handlowa 2: strona 1",
+			"type": "image",
+			"image": "/vault/Images/Promotional_Material/Sell_Sheets/Thief_TDP_SellSheet_02_01.jpg",
+			"description": "Ulotka handlowa 2 „Thief: The Dark Project” – strona 1"
+		},
+		{
+			"title": "Ulotka handlowa 2: strona 2",
+			"type": "image",
+			"image": "/vault/Images/Promotional_Material/Sell_Sheets/Thief_TDP_SellSheet_02_02.jpg",
+			"description": "Ulotka handlowa 2 „Thief: The Dark Project” – strona 2"
+		}
+	]
+}

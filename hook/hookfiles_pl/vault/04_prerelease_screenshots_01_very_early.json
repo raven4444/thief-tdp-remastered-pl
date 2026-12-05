@@ -1,0 +1,194 @@
+{
+	"title": "Bardzo wczesne",
+	"type": "inline-folder",
+	"description": "Zbiór obrazów z bardzo wczesnego etapu prac.",
+	"image": "/vault/Pre-Release/Screenshots/thief1shot_003.png",
+	"items": [
+		{
+			"title": "Wejście do wewnętrznej komnaty",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/DarkProject/newshot1-Entrance_to_the_inner_chamber.png",
+			"description": "Nazwa pliku: 'newshot1-Entrance_to_the_inner_chamber.gif'."
+		},
+		{
+			"title": "Wnętrze kaplicy Młota",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/DarkProject/newshot4-Inside_the_Hammer_chapel.png",
+			"description": "Nazwa pliku: 'newshot4-Inside_the_Hammer_chapel.gif'."
+		},
+		{
+			"title": "Wnęka w katedrze",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/DarkProject/newshot6-Alcove_in_the_Cathedral.png",
+			"description": "Nazwa pliku: 'newshot6-Alcove_in_the_Cathedral.gif'."
+		},
+		{
+			"title": "Późne popołudnie we wschodnim skrzydle",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/DarkProject/newshot7-Late_afternoon_in_the_east_wing.png",
+			"description": "Nazwa pliku: 'newshot7-Late_afternoon_in_the_east_wing.gif'."
+		},
+		{
+			"title": "Z belek stropowych wielkiej sali",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/DarkProject/objectshot-From_the_rafters_of_the_grand_hall.png",
+			"description": "Nazwa pliku: 'objectshot-From_the_rafters_of_the_grand_hall.gif'."
+		},
+		{
+			"title": "Zaułek nocą (1)",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/DarkProject/v01dkf06-The_alley_by_night.jpg",
+			"description": "Nazwa pliku: 'v01dkf06-The_alley_by_night.jpg'."
+		},
+		{
+			"title": "Zaułek nocą (2)",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/DarkProject/v01dkf08-The_alley_by_night.jpg",
+			"description": "Nazwa pliku: 'v01dkf08-The_alley_by_night.jpg'."
+		},
+		{
+			"title": "Nowa sala tronowa",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/DarkProject/v01dkf10-The_new_throne_room.jpg",
+			"description": "Nazwa pliku: 'v01dkf10-The_new_throne_room.jpg'."
+		},
+		{
+			"title": "Katakumby (1)",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/DarkProject/v01dkf13-The_catacombs.jpg",
+			"description": "Nazwa pliku: 'v01dkf13-The_catacombs.jpg'."
+		},
+		{
+			"title": "Katakumby (2)",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/DarkProject/v01dkf14-The_catacombs.jpg",
+			"description": "Nazwa pliku: 'v01dkf14-The_catacombs.jpg'."
+		},
+		{
+			"title": "Oświetlony ołtarz",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/DarkProject/v01dkf15-Illuminated_Altar.jpg",
+			"description": "Nazwa pliku: 'v01dkf15-Illuminated_Altar.jpg'."
+		},
+		{
+			"title": "Sala Berła (1)",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/DarkProject/v02dkf01-Hall_of_the_Scepter.jpg",
+			"description": "Nazwa pliku: 'v02dkf01-Hall_of_the_Scepter.jpg'."
+		},
+		{
+			"title": "Sala Berła (2)",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/DarkProject/v02dkf02-Hall_of_the_Scepter.jpg",
+			"description": "Nazwa pliku: 'v02dkf02-Hall_of_the_Scepter.jpg'."
+		},
+		{
+			"title": "Sklepiony pasaż (1)",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/DarkProject/v02dkf04-Vaulted_Breezeway.jpg",
+			"description": "Nazwa pliku: 'v02dkf04-Vaulted_Breezeway.jpg'."
+		},
+		{
+			"title": "Sklepiony pasaż (2)",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/DarkProject/v02dkf05-Vaulted_Breezeway.jpg",
+			"description": "Nazwa pliku: 'v02dkf05-Vaulted_Breezeway.jpg'."
+		},
+		{
+			"title": "Zagubiony wśród belek (1)",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/DarkProject/v02dkf06-Lost_in_the_rafters.jpg",
+			"description": "Nazwa pliku: 'v02dkf06-Lost_in_the_rafters.jpg'."
+		},
+		{
+			"title": "Zagubiony wśród belek (2)",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/DarkProject/v02dkf07-Lost_in_the_rafters.jpg",
+			"description": "Nazwa pliku: 'v02dkf07-Lost_in_the_rafters.jpg'."
+		},
+		{
+			"title": "Korytarz przy sadzawce",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/DarkProject/v03dkf01-Hallway_near_the_reflecting_pool.jpg",
+			"description": "Nazwa pliku: 'v03dkf01-Hallway_near_the_reflecting_pool.jpg'."
+		},
+		{
+			"title": "Wejście do posiadłości nocą",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/DarkProject/v03dkf02-Mansion_entranceway_by_night.jpg",
+			"description": "Nazwa pliku: 'v03dkf02-Mansion_entranceway_by_night.jpg'."
+		},
+		{
+			"title": "Wpadka (1)",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/DarkProject/v03dkf03-Busted.jpg",
+			"description": "Nazwa pliku: 'v03dkf03-Busted.jpg'."
+		},
+		{
+			"title": "Wpadka (2)",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/DarkProject/v03dkf04-Busted.jpg",
+			"description": "Nazwa pliku: 'v03dkf04-Busted.jpg'."
+		},
+		{
+			"title": "Po kolana w kanałach",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/DarkProject/v04dkf01-Knee-deep_in_the_sewers.jpg",
+			"description": "Nazwa pliku: 'v04dkf01-Knee-deep_in_the_sewers.jpg'."
+		},
+		{
+			"title": "Widok na Wieżę Magów",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/DarkProject/v04dkf02-Looking_up_at_the_mages_tower.jpg",
+			"description": "Nazwa pliku: 'v04dkf02-Looking_up_at_the_mages_tower.jpg'. Wersja Wieży Magów sprzed Thief Gold?"
+		},
+		{
+			"title": "Rynek (1)",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/DarkProject/v05dkf01-The_Town_Square.jpg",
+			"description": "Nazwa pliku: 'v05dkf01-The_Town_Square.jpg'."
+		},
+		{
+			"title": "Rynek (2)",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/DarkProject/v05dkf10-The_Town_Square.jpg",
+			"description": "Nazwa pliku: 'v05dkf10-The_Town_Square.jpg'."
+		},
+		{
+			"title": "Na nabrzeżu (1)",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/DarkProject/v05dkf03-On_The_Waterfront.jpg",
+			"description": "Nazwa pliku: 'v05dkf03-On_The_Waterfront.jpg'."
+		},
+		{
+			"title": "Na nabrzeżu (2)",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/DarkProject/v05dkf09-On_The_Waterfront.jpg",
+			"description": "Nazwa pliku: 'v05dkf09-On_The_Waterfront.jpg'."
+		},
+		{
+			"title": "Tylny zaułek",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/DarkProject/v05dkf05-The_Back_Alley.jpg",
+			"description": "Nazwa pliku: 'v05dkf05-The_Back_Alley.jpg'."
+		},
+		{
+			"title": "Kaplica Młotodzierżców",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/DarkProject/v06dkf01-Hammerite_Chapel.jpg",
+			"description": "Nazwa pliku: 'v06dkf01-Hammerite_Chapel.jpg'."
+		},
+		{
+			"title": "Fasada posiadłości",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/DarkProject/v08dkf13-The_Mansion_Facade.jpg",
+			"description": "Nazwa pliku: 'v08dkf13-The_Mansion_Facade.jpg'."
+		},
+		{
+			"title": "Wnętrze posiadłości",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/DarkProject/v08dkt02-Inside_the_Mansion.jpg",
+			"description": "Nazwa pliku: 'v08dkt02-Inside_the_Mansion.jpg'."
+		}
+	]
+}

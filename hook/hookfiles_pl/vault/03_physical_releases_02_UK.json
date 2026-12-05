@@ -1,0 +1,257 @@
+{
+	"$schema": "./vault_schema.json",
+	"items": [
+		{
+			"title": "Pudełko Thief: The Dark Project (Wielka Brytania)",
+			"type": "inline-folder",
+			"image": "/vault/Documents_Manuals_Scans/Physical/US/Thief_TDP_US_Box_Front.jpg",
+			"items": [
+				{
+					"title": "Pudełko (Wielka Brytania) – przód",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/UK/Thief_TDP_UK_Box_Front.jpg",
+					"description": "Pudełko Thief: The Dark Project (Wielka Brytania) – przód"
+				},
+				{
+					"title": "Pudełko (Wielka Brytania) – tył",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/UK/Thief_TDP_UK_Box_Back.jpg",
+					"description": "Pudełko Thief: The Dark Project (Wielka Brytania) – tył"
+				},
+				{
+					"title": "Pudełko (Wielka Brytania) – góra",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/UK/Thief_TDP_UK_Box_Top.jpg",
+					"description": "Pudełko Thief: The Dark Project (Wielka Brytania) – góra"
+				},
+				{
+					"title": "Pudełko (Wielka Brytania) – bok",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/UK/Thief_TDP_UK_Box_Side.jpg",
+					"description": "Pudełko Thief: The Dark Project (Wielka Brytania) – bok"
+				},
+				{
+					"title": "Pudełko (Wielka Brytania) – spód",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/UK/Thief_TDP_UK_Box_Bottom.jpg",
+					"description": "Pudełko Thief: The Dark Project (Wielka Brytania) – spód"
+				}
+			]
+		},
+		{
+			"title": "Pudełko Thief Gold (Wielka Brytania)",
+			"type": "inline-folder",
+			"image": "/vault/Documents_Manuals_Scans/Physical/UK/Thief_TDP_UK_Box_Front.jpg",
+			"items": [
+				{
+					"title": "Pudełko Thief Gold (Wielka Brytania) – przód",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/UK/Thief_Gold_UK_Box_Front.png",
+					"description": "Pudełko Thief Gold (Wielka Brytania) – przód"
+				},
+				{
+					"title": "Pudełko Thief Gold (Wielka Brytania) – bok",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/UK/Thief_Gold_UK_Box_Side.png",
+					"description": "Pudełko Thief Gold (Wielka Brytania) – bok"
+				},
+				{
+					"title": "Pudełko Thief Gold (Wielka Brytania) – tył",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/UK/Thief_Gold_UK_Box_Back.png",
+					"description": "Pudełko Thief Gold (Wielka Brytania) – tył"
+				}
+			]
+		},
+		{
+			"title": "Instrukcja (Wielka Brytania)",
+			"type": "inline-folder",
+			"image": "/vault/Documents_Manuals_Scans/Physical/UK/Manual/Thief_Gold_UK_Manual_Cover.png",
+			"items": [
+				{
+					"title": "Okładka instrukcji Thief: The Dark Project (Wielka Brytania)",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/UK/Manual/Thief_TDP_UK_Manual_Cover.png",
+					"description": "Okładka instrukcji Thief Gold (Wielka Brytania)"
+				},
+				{
+					"title": "Okładka instrukcji Thief Gold (Wielka Brytania)",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/UK/Manual/Thief_Gold_UK_Manual_Cover.png",
+					"description": "Okładka instrukcji Thief: The Dark Project (Wielka Brytania)"
+				},
+				{
+					"title": "Instrukcja Thief Gold (Wielka Brytania) – strony 2 i 3",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/UK/Manual/Thief_UK_Manual_2-3.png",
+					"description": "Instrukcja Thief Gold (Wielka Brytania) – strony 2 i 3"
+				},
+				{
+					"title": "Instrukcja Thief Gold (Wielka Brytania) – strony 4 i 5",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/UK/Manual/Thief_UK_Manual_4-5.png",
+					"description": "Instrukcja Thief Gold (Wielka Brytania) – strony 4 i 5"
+				},
+				{
+					"title": "Instrukcja Thief Gold (Wielka Brytania) – strony 6 i 7",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/UK/Manual/Thief_UK_Manual_6-7.png",
+					"description": "Instrukcja Thief Gold (Wielka Brytania) – strony 6 i 7"
+				},
+				{
+					"title": "Instrukcja Thief Gold (Wielka Brytania) – strony 8 i 9",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/UK/Manual/Thief_UK_Manual_8-9.png",
+					"description": "Instrukcja Thief Gold (Wielka Brytania) – strony 8 i 9"
+				},
+				{
+					"title": "Instrukcja Thief Gold (Wielka Brytania) – strony 10 i 11",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/UK/Manual/Thief_UK_Manual_10-11.png",
+					"description": "Instrukcja Thief Gold (Wielka Brytania) – strony 10 i 11"
+				},
+				{
+					"title": "Instrukcja Thief Gold (Wielka Brytania) – strony 12 i 13",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/UK/Manual/Thief_UK_Manual_12-13.png",
+					"description": "Instrukcja Thief Gold (Wielka Brytania) – strony 12 i 13"
+				},
+				{
+					"title": "Instrukcja Thief Gold (Wielka Brytania) – strony 14 i 15",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/UK/Manual/Thief_UK_Manual_14-15.png",
+					"description": "Instrukcja Thief Gold (Wielka Brytania) – strony 14 i 15"
+				},
+				{
+					"title": "Instrukcja Thief Gold (Wielka Brytania) – strony 16 i 17",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/UK/Manual/Thief_UK_Manual_16-17.png",
+					"description": "Instrukcja Thief Gold (Wielka Brytania) – strony 16 i 17"
+				},
+				{
+					"title": "Instrukcja Thief Gold (Wielka Brytania) – strony 18 i 19",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/UK/Manual/Thief_UK_Manual_18-19.png",
+					"description": "Instrukcja Thief Gold (Wielka Brytania) – strony 18 i 19"
+				},
+				{
+					"title": "Instrukcja Thief Gold (Wielka Brytania) – strony 20 i 21",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/UK/Manual/Thief_UK_Manual_20-21.png",
+					"description": "Instrukcja Thief Gold (Wielka Brytania) – strony 20 i 21"
+				},
+				{
+					"title": "Instrukcja Thief Gold (Wielka Brytania) – strony 22 i 23",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/UK/Manual/Thief_UK_Manual_22-23.png",
+					"description": "Instrukcja Thief Gold (Wielka Brytania) – strony 22 i 23"
+				},
+				{
+					"title": "Instrukcja Thief Gold (Wielka Brytania) – strony 24 i 25",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/UK/Manual/Thief_UK_Manual_24-25.png",
+					"description": "Instrukcja Thief Gold (Wielka Brytania) – strony 24 i 25"
+				},
+				{
+					"title": "Instrukcja Thief Gold (Wielka Brytania) – strony 26 i 27",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/UK/Manual/Thief_UK_Manual_26-27.png",
+					"description": "Instrukcja Thief Gold (Wielka Brytania) – strony 26 i 27"
+				},
+				{
+					"title": "Instrukcja Thief Gold (Wielka Brytania) – strony 28 i 29",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/UK/Manual/Thief_UK_Manual_28-29.png",
+					"description": "Instrukcja Thief Gold (Wielka Brytania) – strony 28 i 29"
+				},
+				{
+					"title": "Instrukcja Thief Gold (Wielka Brytania) – strony 30 i 31",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/UK/Manual/Thief_UK_Manual_30-31.png",
+					"description": "Instrukcja Thief Gold (Wielka Brytania) – strony 30 i 31"
+				},
+				{
+					"title": "Instrukcja Thief Gold (Wielka Brytania) – strony 30 i 31",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/UK/Manual/Thief_UK_Manual_32-33.png",
+					"description": "Instrukcja Thief Gold (Wielka Brytania) – strony 32 i 33"
+				}
+			]
+		},
+		{
+			"title": "Płyta CD (Wielka Brytania)",
+			"type": "inline-folder",
+			"image": "/vault/Documents_Manuals_Scans/Physical/UK/Thief_TDP_UK_CD.jpg",
+			"items": [
+				{
+					"title": "Płyta CD (Wielka Brytania)",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/UK/Thief_TDP_UK_CD.png",
+					"description": "Płyta CD (Wielka Brytania)"
+				},
+				{
+					"title": "Wkładka płyty CD (Wielka Brytania)",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/UK/Thief_TDP_UK_CD_Inlet_Back.png",
+					"description": "Wkładka płyty CD (Wielka Brytania) – tył"
+				}
+			]
+		},
+		{
+			"title": "Płyty CD Thief Gold (Wielka Brytania)",
+			"type": "inline-folder",
+			"image": "/vault/Documents_Manuals_Scans/Physical/UK/Thief_Gold_UK_CD1.png",
+			"items": [
+				{
+					"title": "Płyta CD 1 Thief Gold (Wielka Brytania)",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/UK/Thief_Gold_UK_CD1.png",
+					"description": "Płyta CD 1 Thief Gold (Wielka Brytania)"
+				},
+				{
+					"title": "Płyta CD 2 Thief Gold (Wielka Brytania)",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/UK/Thief_Gold_UK_CD2.png",
+					"description": "Płyta CD 2 Thief Gold (Wielka Brytania)"
+				},
+				{
+					"title": "Wkładka płyty CD Thief Gold (Wielka Brytania) – przód",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/UK/Thief_Gold_UK_CD_Inlet_Front.png",
+					"description": "Wkładka płyty CD Thief Gold (Wielka Brytania) – przód"
+				},
+				{
+					"title": "Wkładka płyty CD Thief Gold (Wielka Brytania) – tył",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/UK/Thief_Gold_UK_CD_Inlet_Back.png",
+					"description": "Wkładka płyty CD Thief Gold (Wielka Brytania) – tył"
+				}
+			]
+		},
+		{
+			"title": "Karta rejestracyjna (Wielka Brytania)",
+			"type": "inline-folder",
+			"image": "/vault/Documents_Manuals_Scans/Physical/UK/Thief_Gold_UK_CD1.png",
+			"items": [
+				{
+					"title": "Karta rejestracyjna (Wielka Brytania) – przód i tył",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/UK/Thief_TDP_UK_Reg_Card_Front_Back.png",
+					"description": "Karta rejestracyjna (Wielka Brytania) – przód i tył"
+				},
+				{
+					"title": "Karta rejestracyjna (Wielka Brytania) – środek",
+					"type": "image",
+					"image": "/vault/Documents_Manuals_Scans/Physical/UK/Thief_TDP_UK_Reg_Card_Inside.png",
+					"description": "Karta rejestracyjna (Wielka Brytania) – środek"
+				}
+			]
+		},
+		{
+			"title": "Reklama w książeczce (Wielka Brytania)",
+			"type": "image",
+			"image": "/vault/Documents_Manuals_Scans/Physical/UK/Thief_TDP_UK_Booklet_Advert.jpg",
+			"description": "Reklama w książeczce (Wielka Brytania)"
+		}
+	]
+}

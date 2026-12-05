@@ -1,0 +1,386 @@
+{
+	"title": "Wczesne",
+	"type": "inline-folder",
+	"description": "Zbiór obrazów z późniejszego etapu prac.",
+	"image": "/vault/images/thief_gold.png",
+	"items": [
+		{
+			"title": "Mag ognia rzucający zaklęcie",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/v07dkf01-Fire_Elementalist_in_Spellcasting.jpg",
+			"description": "Nazwa pliku: 'v07dkf01-Fire_Elementalist_in_Spellcasting.jpg'."
+		},
+		{
+			"title": "Mag wody rzucający zaklęcie",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/v07dkf02-Water_Elementalist_in_Spellcasting.jpg",
+			"description": "Nazwa pliku: 'v07dkf02-Water_Elementalist_in_Spellcasting.jpg'."
+		},
+		{
+			"title": "Mag żywiołów",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/v08dkf01-Elementalist_Mage.jpg",
+			"description": "Nazwa pliku: 'v08dkf01-Elementalist_Mage.jpg'."
+		},
+		{
+			"title": "Maszynownia (1)",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/v08dkf05-The_Engine_Room.jpg",
+			"description": "Nazwa pliku: 'v08dkf05-The_Engine_Room.jpg'."
+		},
+		{
+			"title": "Maszynownia (2)",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/v08dkf10-The_Engine_Room.jpg",
+			"description": "Nazwa pliku: 'v08dkf10-The_Engine_Room.jpg'."
+		},
+		{
+			"title": "Ulice miasta (1)",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/v08dkf06-The_City_Streets.jpg",
+			"description": "Nazwa pliku: 'v08dkf06-The_City_Streets.jpg'."
+		},
+		{
+			"title": "Ulice miasta (2)",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/v08dkf07-The_City_Streets.jpg",
+			"description": "Nazwa pliku: 'v08dkf07-The_City_Streets.jpg'."
+		},
+		{
+			"title": "Dwugłowy ogr",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/v08dkf12-Two-headed_Ogre.jpg",
+			"description": "Nazwa pliku: 'v08dkf12-Two-headed_Ogre.jpg'."
+		},
+		{
+			"title": "Więzienna fabryka",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/v09dkt03-The_Prison_Factory.jpg",
+			"description": "Nazwa pliku: 'v09dkt03-The_Prison_Factory.jpg'."
+		},
+		{
+			"title": "Panel sterowania wartowni",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/v10dkf01-Guardpost_Control_Panel.jpg",
+			"description": "Nazwa pliku: 'v10dkf01-Guardpost_Control_Panel.jpg'."
+		},
+		{
+			"title": "Gabinet Bafforda",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/v13dkf03-Baffords_Study.jpg",
+			"description": "Nazwa pliku: 'v13dkf03-Baffords_Study.jpg'."
+		},
+		{
+			"title": "Salonik w wieży",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/v13dkf07-The_Tower_Sitting_Room.jpg",
+			"description": "Nazwa pliku: 'v13dkf07-The_Tower_Sitting_Room.jpg'."
+		},
+		{
+			"title": "Łatwy łup",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/v14dkf03-Easy_Pickings.jpg",
+			"description": "Nazwa pliku: 'v14dkf03-Easy_Pickings.jpg'."
+		},
+		{
+			"title": "Złapany!",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/v14dkf04-Caught.jpg",
+			"description": "Nazwa pliku: 'v14dkf04-Caught.jpg'."
+		},
+		{
+			"title": "Więc dlatego nazywają ją Nawiedzoną Katedrą",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/v16dkf01-So_thats_why_they_call_it_The_Haunted_Cathedral.jpg",
+			"description": "Nazwa pliku: 'v16dkf01-So_thats_why_they_call_it_The_Haunted_ Cathedral.jpg'."
+		},
+		{
+			"title": "Z deszczu pod rynnę",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/v16dkf02-Going_from_Bad_to_Worse.jpg",
+			"description": "Nazwa pliku: 'v16dkf02-Going_from_Bad_to_Worse.jpg'."
+		},
+		{
+			"title": "Straż miejska patroluje nocą ulice...",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/v17dkf01-The_City_Watch_patrol_the_streets_at_night.jpg",
+			"description": "Nazwa pliku: 'v17dkf01-The_City_Watch_patrol_the_streets_ at_night.jpg'."
+		},
+		{
+			"title": "Co to robi w Zaginionym Mieście?",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/v17dkf02-Whats_that_doing_in_The_Lost_City.jpg",
+			"description": "Nazwa pliku: 'v17dkf02-Whats_that_doing_in_The_Lost_City.jpg'."
+		},
+		{
+			"title": "Giń!",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/v18dkf02-Prepare_to_die.jpg",
+			"description": "Nazwa pliku: 'v18dkf02-Prepare_to_die.jpg'."
+		},
+		{
+			"title": "Wejście do katakumb",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/v18dkf04-Entrance_to_the_catacombs.jpg",
+			"description": "Nazwa pliku: 'v18dkf04-Entrance_to_the_catacombs.jpg'."
+		},
+		{
+			"title": "Strażnik świątyni Młotodzierżców",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/v19dkf01-Hammerite_Temple_Guard.jpg",
+			"description": "Nazwa pliku: 'v19dkf01-Hammerite_Temple_Guard.jpg'."
+		},
+		{
+			"title": "Skradanie się nabrzeżem",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/v20dkf01-Sneak_along_the_waterfront.jpg",
+			"description": "Nazwa pliku: 'v20dkf01-Sneak_along_the_waterfront.jpg'."
+		},
+		{
+			"title": "Dwaj Młotodzierżcy",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_021.jpg",
+			"description": "Dwaj Młotodzierżcy atakują w czymś, co wygląda na wczesną wersję kopalni Rozpadlin."
+		},
+		{
+			"title": "Aż roi się tu od burricków",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/v20dkf02-This_place_is_crawling_with_Burricks.jpg",
+			"description": "Nazwa pliku: 'v20dkf02-This_place_is_crawling_with_Burricks.jpg'."
+		},
+		{
+			"title": "Wczesny obraz 1",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_023.jpg",
+			"description": "Wczesny obraz 1."
+		},
+		{
+			"title": "Wczesny obraz 2",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_024.jpg",
+			"description": "Wczesny obraz 2."
+		},
+		{
+			"title": "Wczesny obraz 3",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_025.jpg",
+			"description": "Wczesny obraz 3."
+		},
+		{
+			"title": "Wczesny obraz 4",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_027.jpg",
+			"description": "Wczesny obraz 4."
+		},
+		{
+			"title": "Wczesny obraz 5",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_028.jpg",
+			"description": "Wczesny obraz 5."
+		},
+		{
+			"title": "Wczesny obraz 6",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_029.jpg",
+			"description": "Wczesny obraz 6."
+		},
+		{
+			"title": "Wczesny obraz 7",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_030.jpg",
+			"description": "Wczesny obraz 7."
+		},
+		{
+			"title": "Wczesny obraz 8",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_031.jpg",
+			"description": "Wczesny obraz 8."
+		},
+		{
+			"title": "Wczesny obraz 9",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_032.jpg",
+			"description": "Wczesny obraz 9."
+		},
+		{
+			"title": "Wczesny obraz 10",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_033.jpg",
+			"description": "Wczesny obraz 10."
+		},
+		{
+			"title": "Wczesny obraz 11",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_034.jpg",
+			"description": "Wczesny obraz 11."
+		},
+		{
+			"title": "Wczesny obraz 12",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_035.jpg",
+			"description": "Wczesny obraz 12."
+		},
+		{
+			"title": "Wczesny obraz 13",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_036.jpg",
+			"description": "Wczesny obraz 13."
+		},
+		{
+			"title": "Wczesny obraz 14",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_037.jpg",
+			"description": "Wczesny obraz 14."
+		},
+		{
+			"title": "Wczesny obraz 15",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_038.jpg",
+			"description": "Wczesny obraz 15."
+		},
+		{
+			"title": "Wczesny obraz 16",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_039.jpg",
+			"description": "Wczesny obraz 16."
+		},
+		{
+			"title": "Wczesny obraz 17",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_040.jpg",
+			"description": "Wczesny obraz 17."
+		},
+		{
+			"title": "Wczesny obraz 18",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_041.jpg",
+			"description": "Wczesny obraz 18."
+		},
+		{
+			"title": "Wczesny obraz 19",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_042.jpg",
+			"description": "Wczesny obraz 19."
+		},
+		{
+			"title": "Wczesny obraz 20",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_043.jpg",
+			"description": "Wczesny obraz 20."
+		},
+		{
+			"title": "Wczesny obraz 21",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_044.jpg",
+			"description": "Wczesny obraz 21."
+		},
+		{
+			"title": "Wczesny obraz 22",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_045.jpg",
+			"description": "Wczesny obraz 22."
+		},
+		{
+			"title": "Wczesny obraz 23",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_046.jpg",
+			"description": "Wczesny obraz 23."
+		},
+		{
+			"title": "Wczesny obraz 24",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_047.jpg",
+			"description": "Wczesny obraz 24."
+		},
+		{
+			"title": "Wczesny obraz 25",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_048.jpg",
+			"description": "Wczesny obraz 25."
+		},
+		{
+			"title": "Wczesny obraz 26",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_049.jpg",
+			"description": "Wczesny obraz 26."
+		},
+		{
+			"title": "Wczesny obraz 27",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_050.jpg",
+			"description": "Wczesny obraz 27."
+		},
+		{
+			"title": "Wczesny obraz 28",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_051.jpg",
+			"description": "Wczesny obraz 28."
+		},
+		{
+			"title": "Wczesny obraz 29",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_052.jpg",
+			"description": "Wczesny obraz 29."
+		},
+		{
+			"title": "Wczesny obraz 30",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_053.jpg",
+			"description": "Wczesny obraz 30."
+		},
+		{
+			"title": "Wczesny obraz 31",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_054.jpg",
+			"description": "Wczesny obraz 31."
+		},
+		{
+			"title": "Wczesny obraz 32",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_057.jpg",
+			"description": "Wczesny obraz 32."
+		},
+		{
+			"title": "Wczesny obraz 33",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_058.jpg",
+			"description": "Wczesny obraz 33."
+		},
+		{
+			"title": "Wczesny obraz 34",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_059.jpg",
+			"description": "Wczesny obraz 34."
+		},
+		{
+			"title": "Wczesny obraz 35",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_060.jpg",
+			"description": "Wczesny obraz 35."
+		},
+		{
+			"title": "Wczesny obraz 36",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_061.jpg",
+			"description": "Wczesny obraz 36."
+		},
+		{
+			"title": "Wczesny obraz 37",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_063.jpg",
+			"description": "Wczesny obraz 37."
+		},
+		{
+			"title": "Wczesny obraz 38",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_064.jpg",
+			"description": "Wczesny obraz 38."
+		},
+		{
+			"title": "Wczesny obraz 39",
+			"type": "image",
+			"image": "/vault/Pre-Release/Screenshots/ThiefTDP/thief1shot_066.jpg",
+			"description": "Wczesny obraz 39."
+		}
+	]
+}

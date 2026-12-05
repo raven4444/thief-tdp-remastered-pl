@@ -1,0 +1,212 @@
+{
+	"items": [
+		{
+			"title": "Wczesne obrazy",
+			"type": "folder",
+			"image": "/vault/Images/Promotional_Material/Early/t1-darkposter1.jpg",
+			"description": "Wczesny „plakat” gry widoczny w materiałach promocyjnych.",
+			"items": [
+				{
+					"title": "„Mroczny plakat” (1)",
+					"type": "image",
+					"image": "/vault/Images/Promotional_Material/Early/t1-darkposter1.jpg",
+					"description": "Wczesny „plakat” gry."
+				},
+				{
+					"title": "„Mroczny plakat” (2)",
+					"type": "image",
+					"image": "/vault/Images/Promotional_Material/Early/t1-darkposter2.jpg",
+					"description": "Wczesny „plakat” gry widoczny w materiałach promocyjnych."
+				},
+				{
+					"title": "„Sceny z intra” (1)",
+					"type": "image",
+					"image": "/vault/Images/Promotional_Material/Early/t1-introscenes1.jpg",
+					"description": "Wczesny zestaw scen z intra gry."
+				},
+				{
+					"title": "„Sceny z intra” (2)",
+					"type": "image",
+					"image": "/vault/Images/Promotional_Material/Early/t1-introscenes2.jpg",
+					"description": "Wczesny zestaw scen z intra gry."
+				},
+				{
+					"title": "„Sceny z intra” (2) – wysoka jakość",
+					"type": "image",
+					"image": "/vault/Images/Promotional_Material/Early/t1-introscenes2_HQ.jpg",
+					"description": "Wersja „Scen z intra 2” w wysokiej rozdzielczości. Dzięki uprzejmości Eidos."
+				}
+			]
+		},
+		{
+			"title": "Rendery 3D",
+			"type": "inline-folder",
+			"image": "/vault/Images/Promotional_Material/t1-rendering-garret1.jpg",
+			"description": "Rendery 3D Garretta",
+			"items": [
+				{
+					"title": "Render mgły",
+					"type": "image",
+					"image": "/vault/Images/Promotional_Material/t1-rendering-fog.jpg",
+					"description": "Render 3D mgły."
+				},
+				{
+					"title": "Render 3D Garretta 1",
+					"type": "image",
+					"image": "/vault/Images/Promotional_Material/t1-rendering-garret1.jpg",
+					"description": "Render 3D Garretta."
+				},
+				{
+					"title": "Render 3D Garretta 2",
+					"type": "image",
+					"image": "/vault/Images/Promotional_Material/t1-rendering-garret2.jpg",
+					"description": "Render 3D Garretta."
+				},
+				{
+					"title": "Render 3D Garretta 3",
+					"type": "image",
+					"image": "/vault/Images/Promotional_Material/t1-rendering-garret3.jpg",
+					"description": "Render 3D Garretta."
+				},
+				{
+					"title": "Render 3D Garretta 4",
+					"type": "image",
+					"image": "/vault/Images/Promotional_Material/t1-rendering-garret4.jpg",
+					"description": "Render 3D Garretta."
+				},
+				{
+					"title": "Render 3D Garretta 5",
+					"type": "image",
+					"image": "/vault/Images/Promotional_Material/t1-rendering-garret5.jpg",
+					"description": "Render 3D Garretta."
+				}
+			]
+		},
+		{
+			"title": "Katedra",
+			"type": "image",
+			"image": "/vault/Images/Promotional_Material/t1-cathedral2.jpg",
+			"description": "Obraz promocyjny „Katedra”."
+		},
+		{
+			"title": "Przerywnik: Miecz",
+			"type": "image",
+			"image": "/vault/Images/Promotional_Material/t1-cutscene-sword.jpg",
+			"description": "Obraz promocyjny z przerywnika „Miecz”."
+		},
+		{
+			"title": "Przerywnik: Szachraj",
+			"type": "image",
+			"image": "/vault/Images/Promotional_Material/t1-cutscene-trickster.jpg",
+			"description": "Obraz promocyjny z przerywnika z Szachrajem."
+		},
+		{
+			"title": "Zakończenie: Budowniczy",
+			"type": "image",
+			"image": "/vault/Images/Promotional_Material/t1-endgame-builder.jpg",
+			"description": "Obraz promocyjny z fragmentu filmu końcowego."
+		},
+		{
+			"title": "Zakończenie: Chłód",
+			"type": "image",
+			"image": "/vault/Images/Promotional_Material/t1-endgame-chill.jpg",
+			"description": "Obraz promocyjny z fragmentu filmu końcowego."
+		},
+		{
+			"title": "Grafika z pudełka The Dark Project",
+			"type": "image",
+			"image": "/vault/Images/Promotional_Material/t1-boxart.jpg",
+			"description": "Przeróbka grafiki The Dark Project."
+		},
+		{
+			"title": "Grafika z pudełka The Dark Project – wersja alternatywna",
+			"type": "image",
+			"image": "/vault/Images/Promotional_Material/t1-boxart_no-website.jpg",
+			"description": "Przeróbka grafiki The Dark Project bez adresu strony."
+		},
+		{
+			"title": "Młotodzierżcy",
+			"type": "image",
+			"image": "/vault/Images/Promotional_Material/t1-hammerites.jpg",
+			"description": "Obraz promocyjny z Młotodzierżcą z odprawy do misji w Rozpadlinach."
+		},
+		{
+			"title": "Ulice",
+			"type": "image",
+			"image": "/vault/Images/Promotional_Material/t1-intro-streets.jpg",
+			"description": "Obraz promocyjny z ulicami Miasta."
+		},
+		{
+			"title": "Grafika z pudełka Thief Gold",
+			"type": "image",
+			"image": "/vault/Images/Promotional_Material/tg-boxart.jpg",
+			"description": "Przeróbka grafiki z pudełka Thief Gold."
+		},
+		{
+			"title": "Grafika z pudełka Thief Gold – wersja alternatywna",
+			"type": "image",
+			"image": "/vault/Images/Promotional_Material/tg-boxart_no-logo.jpg",
+			"description": "Przeróbka grafiki z pudełka Thief Gold bez logo."
+		},
+		{
+			"title": "Grafika z pudełka Thief Gold – zbliżenie",
+			"type": "image",
+			"image": "/vault/Images/Promotional_Material/tg-boxart-closeup.jpg",
+			"description": "Przeróbka grafiki z pudełka Thief Gold."
+		},
+		{
+			"title": "Panorama miasta",
+			"type": "image",
+			"image": "/vault/Images/Promotional_Material/tg-cityscape.jpg",
+			"description": "Obraz promocyjny Thief Gold."
+		},
+		{
+			"title": "Kompozycja (1)",
+			"type": "image",
+			"image": "/vault/Images/Promotional_Material/tg-composite-bluefog.jpg",
+			"description": "Obraz promocyjny Thief Gold."
+		},
+		{
+			"title": "Kompozycja (2)",
+			"type": "image",
+			"image": "/vault/Images/Promotional_Material/tg-composite-creepy.jpg",
+			"description": "Obraz promocyjny Thief Gold."
+		},
+		{
+			"title": "„Ukryj się”",
+			"type": "image",
+			"image": "/vault/Images/Promotional_Material/tg-hide.jpg",
+			"description": "Obraz promocyjny Thief Gold."
+		},
+		{
+			"title": "„Ukryj się” (abstrakcja)",
+			"type": "image",
+			"image": "/vault/Images/Promotional_Material/tg-sketch-bizarre.jpg",
+			"description": "Obraz promocyjny Thief Gold."
+		},
+		{
+			"title": "„Niebieski szkic”",
+			"type": "image",
+			"image": "/vault/Images/Promotional_Material/tg-sketch-blue.jpg",
+			"description": "Obraz promocyjny Thief Gold."
+		},
+		{
+			"title": "„Fioletowy szkic” (1)",
+			"type": "image",
+			"image": "/vault/Images/Promotional_Material/tg-sketch-purple1.jpg",
+			"description": "Obraz promocyjny Thief Gold."
+		},
+		{
+			"title": "„Fioletowy szkic” (2)",
+			"type": "image",
+			"image": "/vault/Images/Promotional_Material/tg-sketch-purple2.jpg",
+			"description": "Obraz promocyjny Thief Gold."
+		},
+		{
+			"title": "„Żółty szkic”",
+			"type": "image",
+			"image": "/vault/Images/Promotional_Material/tg-sketch-yellow.jpg",
+			"description": "Obraz promocyjny Thief Gold."
+		}
+	]
+}
