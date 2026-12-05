@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.3 — w przygotowaniu
+## 1.3 — 2026-12-05
 
 ### Tłumaczenie
 
@@ -13,6 +13,8 @@
   filmów i nieużywanych kwestii głosowych (3202 teksty). Kwestie, które są
   w grze, mają tekst z polskich napisów. Działa tylko przy języku polskim.
 - Tytuł misji 1 zmieniony na „Szkolenie Opiekuna”.
+- Ekran ostrzeżenia o epilepsji przy starcie gry po polsku (tylko przy języku
+  polskim).
 - Poprawione napisy: 6 kwestii, które zostały po angielsku (m.in. Młotodzierżcy
   przy świeczniku w „W przebraniu”), błędne tłumaczenia (m.in. błogosławieństwa
   Młotodzierżców, „Jestem nietknięty”, „Nie ma łyżki”) i literówki
@@ -24,6 +26,7 @@
 - `tools/movies/` — wykrywanie wypalonych napisów w filmach Antologii
   i składanie plików `.srt`.
 - `tools/vault/` — tłumaczenie Skarbca (tabela EN→PL, generowanie JSON-ów).
+- `tools/warn/` — polski ekran ostrzeżenia o epilepsji.
 
 ### Zmiany
 

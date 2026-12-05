@@ -78,7 +78,8 @@ wtedy widoczny tak samo jak wbudowane.
 Dodatkowo hook czyta język gry (`g_language` z
 `Zapisane gry\Nightdive Studios\Thief Remastered\kexengine.cfg`) i montuje
 `lang\<język>\*.kpf` — u nas `lang\pl\thief_pl.kpf` z plikami, które nie mają
-w grze mechanizmu wielu języków (Skarbiec). Po zmianie języka w menu ta część
+w grze mechanizmu wielu języków (Skarbiec, ekran ostrzeżenia o epilepsji —
+gra dla nieznanego języka bierze `gfx/warn_english_*.dds`). Po zmianie języka w menu ta część
 przełącza się dopiero po restarcie gry.
 
 ### Struktura repo
@@ -97,6 +98,7 @@ tools/maps/       podmiana napisów na mapach HD (opis w tools/maps/README.md)
 tools/textures/   podmiana napisów na teksturach HD (hdsign.py) i bez HD (build_textures.py)
 tools/movies/     napisy do filmów: odczytane teksty (pl/*.pl.tsv) → gamefiles/movies/*_pl.srt
 tools/vault/      Skarbiec: tabela EN→PL (vault_pl.tsv) → hook/hookfiles_pl/vault/*.json
+tools/warn/       ekran ostrzeżenia o epilepsji → hook/hookfiles_pl/gfx/warn_english_*.dds
 build.sh          buduje całą paczkę
 ```
 
