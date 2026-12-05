@@ -8,7 +8,8 @@ Wejście: PNG zdekodowane z DDS (texconv -ft png) w <src>.
 Wyjście: PNG o tej samej nazwie w <dst> (potem encode -> DDS BC7).
 
 Użycie:
-  python tools/textures/hdsign.py <src> <dst> [nazwa ...] [--debug]
+  python tools/textures/hdsign.py <src> <dst> [nazwa ...] [--debug] [--install <folder gry> <texconv.exe>]
+--install koduje wynik do BC7 w modfiles/<ścieżka jak w thiefee> i kopiuje .mtl/.inc.
 """
 import os
 import sys
@@ -68,19 +69,134 @@ SIGNS["MSIGN02"] = {"style": ENGRAVED, "donor": ("MSIGN04", (30, 200, 320, 330))
 SIGNS["MSIGN03"] = {"style": ENGRAVED, "donor": ("MSIGN04", (30, 200, 320, 330)),
                     "labels": cell_block(35, 83)}
 
+SIGNS["MSIGN04"] = {
+    "style": ENGRAVED,
+    "donor": ("MSIGN04", (30, 200, 320, 330)),
+    "labels": [
+        {"box": (36, 52, 314, 100), "lines": ["KOSZARY"], "size": 34},
+        {"box": (360, 55, 480, 118), "fit": (356, 55, 486, 118), "lines": ["POZIOM", "1"], "size": 22},
+        {"box": (360, 212, 480, 284), "fit": (356, 212, 486, 284), "lines": ["POZIOM", "2"], "size": 22},
+        {"box": (36, 372, 212, 418), "fit": (30, 372, 220, 418), "lines": ["KOPALNIA"], "size": 30},
+        {"box": (268, 372, 474, 418), "fit": (262, 372, 480, 418), "lines": ["WIĘZIENIE"], "size": 30},
+    ],
+}
+
+# ścieżka DDS w mods/thiefee.kpf (bez .dds) + pliki materiału kopiowane do moda
+# (bez kopii .mtl/.inc w naszym modzie gra nie bierze naszego DDS)
+def _mine(n):
+    return {"dds": f"fam/_ND/mine/ENGLISH/{n}",
+            "extra": [f"fam/mine/ENGLISH/{n}.mtl", f"fam/_ND/mine/ENGLISH/{n}.inc"]}
+
+
+INSTALL = {n: _mine(n) for n in ("MSIGN01", "MSIGN02", "MSIGN03", "MSIGN04")}
+for _n in ("ssAUL", "ssCAT", "ssMAR", "ssper", "ssRUB"):
+    INSTALL[_n] = {"dds": f"obj/txt/{_n}", "extra": [f"obj/txt/{_n}.mtl"]}
+    INSTALL[_n + "_s"] = {"dds": f"obj/txt/{_n}_s", "extra": []}
+INSTALL["opsign"] = {"dds": "fam/_ND/Opera/opsign",
+                     "extra": ["fam/Opera/opsign.mtl", "fam/_ND/Opera/opsign.inc"]}
+
+
+def install(names, pl_dir, game, texconv, mod="modfiles"):
+    import subprocess
+    import tempfile
+    import zipfile
+    z = zipfile.ZipFile(os.path.join(game, "mods", "thiefee.kpf"))
+    for n in names:
+        cfg = INSTALL[n]
+        out_dir = os.path.join(mod, *cfg["dds"].split("/")[:-1])
+        os.makedirs(out_dir, exist_ok=True)
+        stem = cfg["dds"].split("/")[-1]
+        with tempfile.TemporaryDirectory() as td:
+            src = os.path.join(td, stem + ".png")
+            Image.open(os.path.join(pl_dir, n + ".png")).save(src)
+            subprocess.run([texconv, "-nologo", "-y", "-f", "BC7_UNORM", "-m", "0", "-o", out_dir, src],
+                           check=True, stdout=subprocess.DEVNULL)
+        for f in cfg["extra"]:
+            dst = os.path.join(mod, *f.split("/"))
+            os.makedirs(os.path.dirname(dst), exist_ok=True)
+            with open(dst, "wb") as fh:
+                fh.write(z.read(f))
+        print("zainstalowano", n, "->", cfg["dds"] + ".dds")
+
+GOLD = {
+    "kind": "gold",
+    "erase": "gold",
+    "font": "HARNGTON.TTF",
+    "grow": 13,
+    "close": 25,
+    "hp_sigma": 10,
+    "bold": 1.5,
+    "gold_lo": (120, 90, 20),
+    "gold_hi": (245, 222, 80),
+    "shadow": (6, 8, 4.0, 0.75),  # dx, dy, rozmycie, siła cienia
+}
+
+
+def gold(rgb, m, style):
+    """Złote, wypukłe litery z cieniem (napis na Operze)."""
+    m = embolden(m, style.get("bold", 0))
+    dx, dy, blur, k = style["shadow"]
+    sh = cv2.GaussianBlur(shift(m, dx, dy), (0, 0), blur)[..., None] * k
+    out = rgb * (1 - sh)
+    # wysokość -> oświetlenie z lewej-góry
+    h = cv2.GaussianBlur(m, (0, 0), 2.2)
+    gx = cv2.Sobel(h, cv2.CV_32F, 1, 0, ksize=3)
+    gy = cv2.Sobel(h, cv2.CV_32F, 0, 1, ksize=3)
+    light = np.clip(0.55 - 1.6 * (gx + gy), 0, 1)
+    rng = np.random.default_rng(7)
+    noise = cv2.GaussianBlur(rng.normal(0, 1, m.shape).astype(np.float32), (0, 0), 1.0) * 0.12
+    t = np.clip(light + noise, 0, 1)[..., None]
+    lo, hi = np.array(style["gold_lo"], np.float32), np.array(style["gold_hi"], np.float32)
+    col = lo * (1 - t) + hi * t
+    a = m[..., None]
+    return np.clip(out * (1 - a) + col * a, 0, 255)
+
+
+SIGNS["opsign"] = {
+    "style": GOLD,
+    "donor": ("opsign", (915, 30, 1012, 230)),
+    "labels": [{"box": (96, 36, 910, 230), "fit": (70, 40, 954, 225), "lines": ["kasa biletowa"],
+                "size": 108, "cap_char": "k"}],
+}
+
+def paint(rgb, m, style):
+    """Farba na blasze (tabliczki ulic): kolor + ziarno + lekko ciemniejszy brzeg."""
+    m = embolden(m, style.get("bold", 0))
+    edge = np.clip(embolden(m, 1.2) - m, 0, 1)[..., None] * style.get("edge", 0.35)
+    out = rgb * (1 - edge)
+    rng = np.random.default_rng(11)
+    n = cv2.GaussianBlur(rng.normal(0, 1, m.shape).astype(np.float32), (0, 0), 0.7)
+    n = n / (n.std() + 1e-6)
+    col = np.array(style["color"], np.float32) + n[..., None] * np.array(style["grain"], np.float32)
+    a = m[..., None]
+    return np.clip(out * (1 - a) + col * a, 0, 255)
+
+
+PAINT = {"kind": "paint", "erase": "paint", "font": "SCHLBKB.TTF", "grow": 3, "close": 5,
+         "color": (160, 126, 115), "grain": (17, 15, 15), "edge": 0.35, "bold": 0.9}
+PAINT_S = {"kind": "paint", "erase": "bright", "bright_thr": 150, "font": "SCHLBKB.TTF", "grow": 3,
+           "close": 5, "color": (190, 179, 168), "grain": (8, 9, 10), "edge": 0.2, "bold": 0.9}
+
+STREETS = {"ssAUL": "UL. STARODALA", "ssCAT": "UL. KATEDRALNA", "ssMAR": "UL. TARGOWA",
+           "ssper": "UL. DE PERRINA", "ssRUB": "UL. RUBINA"}
+for _n, _t in STREETS.items():
+    _lab = [{"box": (40, 30, 475, 99), "fit": (44, 30, 470, 99), "lines": [_t], "size": 49}]
+    SIGNS[_n] = {"style": PAINT, "donor": ("ssRUB", (380, 34, 472, 96)), "labels": _lab}
+    SIGNS[_n + "_s"] = {"style": PAINT_S, "donor": ("ssRUB_s", (380, 34, 472, 96)), "labels": _lab}
+
 
 def lum(a):
     return a[..., :3].astype(np.float32) @ np.array([0.299, 0.587, 0.114], np.float32)
 
 
 class Font:
-    def __init__(self, name, px):
+    def __init__(self, name, px, ref="H"):
         self.path = WINFONTS + name
         # dopasuj rozmiar tak, by wersalik „H” miał px pikseli (w supersamplingu)
         size = px * SS
         for _ in range(4):
             f = ImageFont.truetype(self.path, size)
-            b = f.getbbox("H")
+            b = f.getbbox(ref)
             size = max(4, round(size * px * SS / (b[3] - b[1])))
         self.f = ImageFont.truetype(self.path, size)
         from fontTools.ttLib import TTFont
@@ -127,7 +243,8 @@ class Font:
 def text_mask(shape, label, style):
     """Maska (float 0..1) polskiego tekstu w rozdzielczości tekstury."""
     h, w = shape
-    font = Font(style["font"], label["size"])
+    ref = label.get("cap_char", "H")
+    font = Font(label.get("font", style["font"]), label["size"], ref)
     big = Image.new("L", (w * SS, h * SS), 0)
     # pole na tekst: "fit" (może być szersze niż obszar zamazywania), domyślnie box
     x0, y0, x1, y1 = label.get("fit", label["box"])
@@ -140,7 +257,7 @@ def text_mask(shape, label, style):
         sx = max(k, MIN_SX)
         if k < MIN_SX:
             size = label["size"] * k / MIN_SX
-            font = Font(style["font"], size)
+            font = Font(label.get("font", style["font"]), size, ref)
             print(f"  {lines}: font {label['size']} -> {size:.1f}px, zwężenie {sx:.2f}")
         else:
             print(f"  {lines}: zwężenie {sx:.2f}")
@@ -170,8 +287,21 @@ def erase(rgb, boxes, style, donor_rgb):
     L = lum(rgb)
     hole = np.zeros((h, w), np.uint8)
     for (x0, y0, x1, y1) in boxes:
-        sub = (L[y0:y1, x0:x1] < style["dark_thr"]).astype(np.uint8)
+        if style.get("erase") == "paint":
+            c = rgb[y0:y1, x0:x1, :3].astype(np.int32)
+            sub = ((c[..., 0] > c[..., 1] + 15) & (c[..., 0] > 80)).astype(np.uint8)
+        elif style.get("erase") == "bright":
+            sub = (L[y0:y1, x0:x1] > style["bright_thr"]).astype(np.uint8)
+        elif style.get("erase") == "gold":
+            c = rgb[y0:y1, x0:x1, :3].astype(np.int32)
+            sub = ((c[..., 1] > 90) & (c[..., 1] > 0.62 * c[..., 0])).astype(np.uint8)
+        else:
+            sub = (L[y0:y1, x0:x1] < style["dark_thr"]).astype(np.uint8)
         hole[y0:y1, x0:x1] |= sub
+    if style.get("close"):
+        # domknięcie dziur w literach (np. ciemne kropki w środku ozdobnych „o”)
+        c = style["close"]
+        hole = cv2.morphologyEx(hole, cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (c, c)))
     k = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * style["grow"] + 1,) * 2)
     hole = cv2.dilate(hole, k)
     bgr = cv2.cvtColor(rgb[..., :3], cv2.COLOR_RGB2BGR)
@@ -179,10 +309,11 @@ def erase(rgb, boxes, style, donor_rgb):
     filled = cv2.cvtColor(filled, cv2.COLOR_BGR2RGB).astype(np.float32)
     # faktura: górne częstotliwości z dawcy, kafelkowane
     dn = donor_rgb.astype(np.float32)
-    hp = dn - cv2.GaussianBlur(dn, (0, 0), 5)
+    sig = style.get("hp_sigma", 5)
+    hp = dn - cv2.GaussianBlur(dn, (0, 0), sig)
     dh, dw = hp.shape[:2]
     tile = np.tile(hp, (h // dh + 1, w // dw + 1, 1))[:h, :w]
-    lo = cv2.GaussianBlur(filled, (0, 0), 5)
+    lo = cv2.GaussianBlur(filled, (0, 0), sig)
     soft = cv2.GaussianBlur(hole.astype(np.float32), (0, 0), 1.5)[..., None]
     soft = np.clip(soft * 1.5, 0, 1)
     out = rgb[..., :3].astype(np.float32) * (1 - soft) + (lo + tile) * soft
@@ -194,14 +325,18 @@ def shift(m, dx, dy):
     return cv2.warpAffine(m, M, (m.shape[1], m.shape[0]), flags=cv2.INTER_LINEAR)
 
 
+def embolden(m, b):
+    """Pogrubienie: max z maski przesuniętej w 8 kierunkach o b px."""
+    if not b:
+        return m
+    mm = m.copy()
+    for dx, dy in ((b, 0), (-b, 0), (0, b), (0, -b), (b * .7, b * .7), (-b * .7, -b * .7), (b * .7, -b * .7), (-b * .7, b * .7)):
+        mm = np.maximum(mm, shift(m, dx, dy))
+    return mm
+
+
 def engrave(rgb, m, style):
-    b = style.get("bold", 0)
-    if b:
-        # pogrubienie: max z maski przesuniętej w 8 kierunkach o b px
-        mm = m.copy()
-        for dx, dy in ((b, 0), (-b, 0), (0, b), (0, -b), (b * .7, b * .7), (-b * .7, -b * .7), (b * .7, -b * .7), (-b * .7, b * .7)):
-            mm = np.maximum(mm, shift(m, dx, dy))
-        m = mm
+    m = embolden(m, style.get("bold", 0))
     hl = np.clip(shift(m, *style["hl_off"]) - m, 0, 1)[..., None] * style["hl_alpha"]
     out = rgb * (1 - hl) + np.array(style["hl"], np.float32) * hl
     # lekka faktura w literach: zachowaj 15% jasności tła
@@ -226,7 +361,8 @@ def process(name, src, dst, debug=False):
     m = np.zeros(rgb.shape[:2], np.float32)
     for lab in cfg["labels"]:
         m = np.maximum(m, text_mask(rgb.shape[:2], lab, style))
-    out = engrave(out, m, style)
+    render = {"gold": gold, "paint": paint}.get(style.get("kind"), engrave)
+    out = render(out, m, style)
     res = np.concatenate([out.astype(np.uint8), alpha], axis=2)
     os.makedirs(dst, exist_ok=True)
     Image.fromarray(res, "RGBA").save(os.path.join(dst, name + ".png"))
@@ -234,12 +370,20 @@ def process(name, src, dst, debug=False):
 
 
 def main(argv):
+    """hdsign.py <src> <dst> [nazwy...] [--debug] [--install <folder gry> <texconv.exe>]"""
     debug = "--debug" in argv
     args = [a for a in argv if a != "--debug"]
+    inst = None
+    if "--install" in args:
+        i = args.index("--install")
+        inst = args[i + 1:i + 3]
+        args = args[:i] + args[i + 3:]
     src, dst = args[0], args[1]
     names = args[2:] or list(SIGNS)
     for n in names:
         process(n, src, dst, debug)
+    if inst:
+        install(names, dst, *inst)
 
 
 if __name__ == "__main__":
