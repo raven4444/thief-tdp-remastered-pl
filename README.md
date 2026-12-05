@@ -59,6 +59,12 @@ Dlatego w `hook/` jest proxy `D3DCOMPILER_47.dll`, które przy starcie gry montu
 archiwa `lang\*.kpf` razem z archiwami wbudowanymi. Język z naszego archiwum jest
 wtedy widoczny tak samo jak wbudowane.
 
+Dodatkowo hook czyta język gry (`g_language` z
+`Zapisane gry\Nightdive Studios\Thief Remastered\kexengine.cfg`) i montuje
+`lang\<język>\*.kpf` — u nas `lang\pl\thief_pl.kpf` z plikami, które nie mają
+w grze mechanizmu wielu języków (Skarbiec). Po zmianie języka w menu ta część
+przełącza się dopiero po restarcie gry.
+
 ### Struktura repo
 
 ```
@@ -67,6 +73,7 @@ hook/
   hookfiles/      pliki dla silnika Kex → pakowane do lang/thief_pl.kpf
     localization/loc_polish.txt   tłumaczenie (UTF-8, końce linii CRLF)
     fonts/                        czcionki z polskimi znakami
+  hookfiles_pl/   pliki dla Kex tylko przy języku pl → lang/pl/thief_pl.kpf (np. vault/)
 modfiles/         pliki dla silnika Dark → pakowane do mods/thief_pl_mod.kpf
 gamefiles/        luźne pliki → kopiowane 1:1 do folderu gry (np. movies/*_pl.srt)
 tools/pack_kpf.py pakowanie katalogu do .kpf
@@ -79,6 +86,8 @@ build.sh          buduje całą paczkę
 - **`hook/hookfiles/`** — wszystko, co czyta silnik Kex z `base.kpf`: tłumaczenia
   interfejsu, napisów, książek i celów misji (`localization/`), czcionki (`fonts/`).
   Ścieżki muszą odpowiadać ścieżkom w `base.kpf`.
+- **`hook/hookfiles_pl/`** — podmiany plików Kex, które mają działać tylko przy
+  polskim języku (np. `vault/*.json` z `t1vault.kpf`). Ścieżki jak w archiwach gry.
 - **`modfiles/`** — zwykły mod silnika Dark: tekstury, obiekty, dźwięki, pliki
   `.dml` itp. Wrzucaj je **zachowując ścieżki** takie jak w grze
   (np. `obj/txt16/...`, `intrface/...`, `snd/...`). `modinfo.json` opisuje mod w menu Dodatki → Mody (title, author, version, description); jeśli go nie ma,
@@ -122,6 +131,8 @@ Podmieniono vtable ...
 AddArchive("base.kpf", 0x0) -> ...
 AddArchive("t1vault.kpf", 0x10) -> ...
 Montuje lang\thief_pl.kpf (flags 0x10) -> ...
+Jezyk gry (g_language): "pl"
+Montuje lang\pl\thief_pl.kpf (flags 0x10) -> ...
 ```
 
 Jeśli po aktualizacji gry hook nie znajdzie potrzebnego kodu, zapisze błąd w logu
@@ -132,7 +143,8 @@ i nic nie zmieni — gra uruchomi się normalnie, tylko bez polskiego języka.
 `lea rdx, "t1vault.kpf"; lea rcx, g_pakFile; call [rax+0x28]` — stąd ma adres
 obiektu systemu plików i slot metody `AddArchive(this, name, flags)` w vtable.
 Podmienia ten wpis w vtable (kod exe zostaje nietknięty) i po zamontowaniu
-`t1vault.kpf` montuje każdy `lang\*.kpf` z tymi samymi flagami.
+`t1vault.kpf` montuje każdy `lang\*.kpf` z tymi samymi flagami, a potem
+`lang\<g_language>\*.kpf`.
 
 ## Licencja
 

@@ -18,6 +18,9 @@
 
 ### Zmiany
 
+- Hook montuje dodatkowo `lang\<język>\*.kpf` według języka gry (`g_language`
+  z `kexengine.cfg`) — miejsce na pliki, które mają być polskie tylko przy
+  języku polskim (Skarbiec).
 - Mapy misji przeniesione do podfolderu języka polskiego
   (`intrface/missN/pl/` zamiast `english/`): polskie mapy pokazują się tylko
   przy języku polskim, po przełączeniu gry na angielski wracają oryginalne.

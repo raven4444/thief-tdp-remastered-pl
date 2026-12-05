@@ -1,7 +1,8 @@
 #!/bin/sh
 # Składa paczkę do skopiowania do folderu gry:
 #   dist/package/D3DCOMPILER_47.dll
-#   dist/package/lang/thief_pl.kpf        (z hook/hookfiles)
+#   dist/package/lang/thief_pl.kpf        (z hook/hookfiles, montowane zawsze)
+#   dist/package/lang/pl/thief_pl.kpf     (z hook/hookfiles_pl, tylko przy języku pl)
 #   dist/package/mods/thief_pl_mod.kpf    (z modfiles, jeśli nie jest pusty)
 #   dist/package/<ścieżka>                (luźne pliki z gamefiles, 1:1)
 # oraz dist/thief-tdp-remastered-pl.zip (stała nazwa — link "latest/download" w README)
@@ -22,6 +23,13 @@ OUT="../$PKG/D3DCOMPILER_47.dll" sh hook/build.sh
 
 echo "== lang/thief_pl.kpf"
 "$PYTHON" tools/pack_kpf.py hook/hookfiles "$PKG/lang/thief_pl.kpf"
+
+# hook/hookfiles_pl/: montowane przez hook tylko przy języku pl (np. Skarbiec)
+if [ -d hook/hookfiles_pl ] && [ -n "$(find hook/hookfiles_pl -type f ! -name '.*' | head -1)" ]; then
+    echo "== lang/pl/thief_pl.kpf"
+    mkdir -p "$PKG/lang/pl"
+    "$PYTHON" tools/pack_kpf.py hook/hookfiles_pl "$PKG/lang/pl/thief_pl.kpf"
+fi
 
 if [ -d modfiles ] && [ -n "$(find modfiles -type f ! -name '.*' | head -1)" ]; then
     echo "== mods/thief_pl_mod.kpf"

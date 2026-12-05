@@ -17,7 +17,10 @@
  *     wywołaniu sprawdzamy, czy obiekt ma już vtable; jeśli tak — podmieniamy
  *     wpis SLOT w vtable na własną funkcję (kod exe pozostaje nietknięty).
  *  4. Nasza funkcja woła oryginał, a po zamontowaniu "t1vault.kpf" montuje
- *     każdy plik <gra>\lang\*.kpf z tymi samymi flagami.
+ *     każdy plik <gra>\lang\*.kpf z tymi samymi flagami, a potem
+ *     <gra>\lang\<język>\*.kpf dla języka z kexengine.cfg (g_language) —
+ *     np. lang\pl\ ze Skarbcem, który ma być po polsku tylko przy polskim.
+ *     Zmiana języka w menu działa dla lang\<język>\ dopiero po restarcie gry.
  *
  * Log: <gra>\lang\langhook.log
  */
@@ -185,36 +188,106 @@ static volatile LONG g_vtPatched;
 static volatile LONG g_langMounted;
 
 /* Silnik może trzymać wskaźnik do nazwy — dlatego bufory statyczne. */
-#define MAX_LANG_KPF 16
+#define MAX_LANG_KPF 32
 static char g_langNames[MAX_LANG_KPF][MAX_PATH];
+static int g_langCount;
 
-static void mount_lang_archives(void *self, uintptr_t flags)
+/* Montuje <gra>\<subdir>\*.kpf (subdir np. "lang" albo "lang\pl"). */
+static void mount_dir(void *self, uintptr_t flags, const char *subdir)
 {
     wchar_t pattern[MAX_PATH];
-    _snwprintf(pattern, MAX_PATH, L"%ls\\lang\\*.kpf", g_gameDir);
+    _snwprintf(pattern, MAX_PATH, L"%ls\\%hs\\*.kpf", g_gameDir, subdir);
     WIN32_FIND_DATAW fd;
     HANDLE h = FindFirstFileW(pattern, &fd);
     if (h == INVALID_HANDLE_VALUE) {
-        logmsg("Brak plikow lang\\*.kpf — nic do zamontowania");
+        logmsg("Brak plikow %s\\*.kpf — nic do zamontowania", subdir);
         return;
     }
-    int n = 0;
     do {
         if (fd.dwFileAttributes & FILE_ATTRIBUTE_DIRECTORY) continue;
-        if (n >= MAX_LANG_KPF) {
+        if (g_langCount >= MAX_LANG_KPF) {
             logmsg("UWAGA: limit %d archiwow, reszta pominieta", MAX_LANG_KPF);
             break;
         }
         char file[MAX_PATH];
         if (!WideCharToMultiByte(CP_UTF8, 0, fd.cFileName, -1, file, sizeof(file), NULL, NULL))
             continue;
-        snprintf(g_langNames[n], MAX_PATH, "lang\\%s", file);
-        uintptr_t r = g_origAdd(self, g_langNames[n], flags);
-        logmsg("Montuje %s (flags 0x%llx) -> 0x%llx", g_langNames[n],
+        char *name = g_langNames[g_langCount++];
+        snprintf(name, MAX_PATH, "%s\\%s", subdir, file);
+        uintptr_t r = g_origAdd(self, name, flags);
+        logmsg("Montuje %s (flags 0x%llx) -> 0x%llx", name,
                (unsigned long long)flags, (unsigned long long)r);
-        n++;
     } while (FindNextFileW(h, &fd));
     FindClose(h);
+}
+
+/* Folder „Zapisane gry” użytkownika (bez końcowego '\'). Wołane poza DllMain,
+ * więc wolno ładować shell32/ole32. Zapas: %USERPROFILE%\Saved Games. */
+static int saved_games_dir(wchar_t *out, size_t cap)
+{
+    static const GUID kSavedGames =   /* FOLDERID_SavedGames */
+        {0x4C5C32FF, 0xBB9D, 0x43B0, {0xB5, 0xB4, 0x2D, 0x72, 0xE5, 0x4E, 0xAA, 0xA4}};
+    typedef HRESULT (WINAPI *SHGetKnownFolderPath_t)(const GUID *, DWORD, HANDLE, PWSTR *);
+    typedef void (WINAPI *CoTaskMemFree_t)(void *);
+    HMODULE sh = LoadLibraryW(L"shell32.dll");
+    HMODULE ole = LoadLibraryW(L"ole32.dll");
+    SHGetKnownFolderPath_t getPath = sh ? (SHGetKnownFolderPath_t)GetProcAddress(sh, "SHGetKnownFolderPath") : NULL;
+    CoTaskMemFree_t memFree = ole ? (CoTaskMemFree_t)GetProcAddress(ole, "CoTaskMemFree") : NULL;
+    PWSTR p = NULL;
+    if (getPath && getPath(&kSavedGames, 0, NULL, &p) == S_OK && p) {
+        _snwprintf(out, cap, L"%ls", p);
+        if (memFree) memFree(p);
+        return 1;
+    }
+    wchar_t home[MAX_PATH];
+    if (!GetEnvironmentVariableW(L"USERPROFILE", home, MAX_PATH)) return 0;
+    _snwprintf(out, cap, L"%ls\\Saved Games", home);
+    return 1;
+}
+
+/* Język gry z kexengine.cfg (linia: seta g_language "pl"). Pusty, gdy brak. */
+static void read_game_language(char *lang, size_t cap)
+{
+    lang[0] = 0;
+    wchar_t dir[MAX_PATH], cfg[MAX_PATH];
+    if (!saved_games_dir(dir, MAX_PATH)) {
+        logmsg("Nie znaleziono folderu Zapisane gry");
+        return;
+    }
+    _snwprintf(cfg, MAX_PATH, L"%ls\\Nightdive Studios\\Thief Remastered\\kexengine.cfg", dir);
+    FILE *f = _wfopen(cfg, L"r");
+    if (!f) {
+        logmsg("Brak %ls — jezyk nieznany", cfg);
+        return;
+    }
+    char line[512];
+    while (fgets(line, sizeof(line), f)) {
+        char val[64];
+        if (sscanf(line, " seta g_language \"%63[^\"]\"", val) == 1 ||
+            sscanf(line, " set g_language \"%63[^\"]\"", val) == 1) {
+            snprintf(lang, cap, "%s", val);
+        }
+    }
+    fclose(f);
+    logmsg("Jezyk gry (g_language): \"%s\"", lang);
+}
+
+static void mount_lang_archives(void *self, uintptr_t flags)
+{
+    /* wspólne: lang\*.kpf (np. thief_pl.kpf — dodaje język do listy) */
+    mount_dir(self, flags, "lang");
+
+    /* tylko dla wybranego języka: lang\<kod>\*.kpf (np. lang\pl\ — Skarbiec) */
+    char lang[64];
+    read_game_language(lang, sizeof(lang));
+    for (const char *c = lang; *c; c++)   /* kod języka bez ścieżek i znaków specjalnych */
+        if (!((*c >= 'a' && *c <= 'z') || (*c >= 'A' && *c <= 'Z') || (*c >= '0' && *c <= '9') || *c == '-' || *c == '_'))
+            lang[0] = 0;
+    if (lang[0]) {
+        char sub[80];
+        snprintf(sub, sizeof(sub), "lang\\%s", lang);
+        mount_dir(self, flags, sub);
+    }
 }
 
 static uintptr_t hooked_AddArchive(void *self, const char *name, uintptr_t flags)
