@@ -92,6 +92,9 @@ INSTALL = {n: _mine(n) for n in ("MSIGN01", "MSIGN02", "MSIGN03", "MSIGN04")}
 for _n in ("ssAUL", "ssCAT", "ssMAR", "ssper", "ssRUB"):
     INSTALL[_n] = {"dds": f"obj/txt/{_n}", "extra": [f"obj/txt/{_n}.mtl"]}
     INSTALL[_n + "_s"] = {"dds": f"obj/txt/{_n}_s", "extra": []}
+for _n in ("ND-drain", "ND-elecbox", "ND-jarflour", "ND-jarsalt", "ND-jarsugar", "ND-PLAYBILL",
+           "ND-swcharc", "ND-swchup"):
+    INSTALL[_n] = {"dds": f"obj/txt16/{_n}", "extra": []}  # obiekty: bez .mtl
 INSTALL["opsign"] = {"dds": "fam/_ND/Opera/opsign",
                      "extra": ["fam/Opera/opsign.mtl", "fam/_ND/Opera/opsign.inc"]}
 
@@ -184,6 +187,76 @@ for _n, _t in STREETS.items():
     SIGNS[_n] = {"style": PAINT, "donor": ("ssRUB", (380, 34, 472, 96)), "labels": _lab}
     SIGNS[_n + "_s"] = {"style": PAINT_S, "donor": ("ssRUB_s", (380, 34, 472, 96)), "labels": _lab}
 
+ENGRAVED_METAL = dict(ENGRAVED, font="timesbd.ttf", fill=(22, 17, 16), hl=(150, 135, 130), hl_alpha=0.35,
+                      dark_thr=48, bold=0.3)
+
+SIGNS["ND-elecbox"] = {
+    "style": ENGRAVED_METAL,
+    "donor": ("ND-elecbox", (362, 150, 420, 198)),
+    "labels": [
+        {"box": (286, 102, 410, 146), "fit": (268, 102, 434, 146), "lines": ["WYSOKIE"], "size": 33, "min_sx": 0.7},
+        {"box": (262, 202, 434, 247), "fit": (262, 202, 436, 247), "lines": ["NAPIĘCIE"], "size": 35, "min_sx": 0.7},
+    ],
+}
+INSTALL_LATER = {}
+
+def outline(rgb, m, style):
+    """Litery odlewane w płycie (kratka KANAŁ): ciemny kontur, wnętrze w kolorze płyty."""
+    w = style.get("ring", 1.5)
+    outer = embolden(m, w)
+    inner = 1 - embolden(1 - m, w * 0.6)
+    ring = np.clip(outer - inner, 0, 1)
+    dx, dy = style.get("hl_off", (1.5, 1.5))
+    hl = np.clip(inner - shift(inner, dx, dy), 0, 1) * style.get("hl_alpha", 0.3)
+    out = rgb * (1 - hl[..., None]) + np.array(style["hl"], np.float32) * hl[..., None]
+    out = out * (1 - inner[..., None] * style.get("face_dark", 0.0))
+    a = ring[..., None] * style.get("ring_alpha", 0.9)
+    return np.clip(out * (1 - a) + np.array(style["fill"], np.float32) * a, 0, 255)
+
+
+SIGNS["ND-drain"] = {
+    "style": {"kind": "outline", "font": "arialbd.ttf", "dark_thr": 45, "grow": 2, "close": 9,
+              "fill": (20, 18, 12), "hl": (150, 140, 110), "hl_alpha": 0.35, "ring": 2.0,
+              "face_dark": 0.22},
+    "donor": ("ND-drain", (172, 218, 186, 266)),
+    "labels": [{"box": (186, 223, 337, 263), "fit": (190, 223, 333, 263), "lines": ["KANAŁ"], "size": 34}],
+}
+
+SWITCH = dict(ENGRAVED_METAL, font="verdanab.ttf", dark_thr=40, grow=2, hl_alpha=0.15, bold=0.8,
+              fill=(12, 10, 11))
+# pole „fit” dla obróconego tekstu: (x0, y0, x1, y1) – szerokość linii porównywana z wysokością pola
+SIGNS["ND-swchup"] = {
+    "style": SWITCH,
+    "donor": ("ND-swchup", (160, 340, 240, 420)),
+    "labels": [
+        {"box": (100, 333, 148, 410), "fit": (0, 0, 80, 1), "lines": ["wł."], "size": 30, "cap_char": "x", "angle": 90, "min_sx": 0.8},
+        {"box": (260, 322, 312, 420), "fit": (0, 0, 100, 1), "lines": ["wył."], "size": 30, "cap_char": "x", "angle": 90, "min_sx": 0.8},
+    ],
+}
+SIGNS["ND-swcharc"] = {
+    "style": SWITCH,
+    "donor": ("ND-swcharc", (100, 360, 160, 440)),
+    "labels": [
+        {"box": (54, 303, 88, 361), "fit": (0, 0, 60, 1), "lines": ["wł."], "size": 22, "cap_char": "x", "angle": 90, "min_sx": 0.8},
+        {"box": (180, 373, 220, 445), "fit": (0, 0, 72, 1), "lines": ["wył."], "size": 22, "cap_char": "x", "angle": 90, "min_sx": 0.8},
+    ],
+}
+
+JAR = dict(ENGRAVED_METAL, font="times.ttf", dark_thr=32, grow=2, fill=(15, 15, 18), hl=(120, 120, 135),
+           hl_alpha=0.3, hl_off=(1.0, 1.0), bold=0.5)
+for _n, _t in (("ND-jarflour", "MĄKA"), ("ND-jarsalt", "SÓL"), ("ND-jarsugar", "CUKIER")):
+    SIGNS[_n] = {"style": JAR, "donor": (_n, (66, 190, 102, 268)),
+                 "labels": [{"box": (72, 280, 96, 358), "fit": (0, 0, 84, 1), "lines": [_t], "size": 14.5,
+                             "angle": -90}]}
+
+SIGNS["ND-PLAYBILL"] = {
+    "style": {"kind": "paint", "erase": "dark", "dark_thr": 118, "font": "GARA.TTF", "grow": 2, "close": 3,
+              "hp_sigma": 4, "color": (74, 64, 40), "grain": (6, 6, 5), "edge": 0.0, "bold": 0.7},
+    "donor": ("ND-PLAYBILL", (40, 380, 76, 436)),
+    "labels": [{"box": (78, 376, 262, 436), "fit": (102, 376, 250, 436), "lines": ["ZŁODZIEJ", "I JEGO ŻONA"],
+                "size": 15, "lead": 1.85}],
+}
+
 
 def lum(a):
     return a[..., :3].astype(np.float32) @ np.array([0.299, 0.587, 0.114], np.float32)
@@ -253,14 +326,30 @@ def text_mask(shape, label, style):
     # za szeroko: najpierw zwężenie liter (do MIN_SX), dopiero potem mniejszy font
     k = maxw / max(font.width(t) for t in lines)
     sx, size = 1.0, label["size"]
+    min_sx = label.get("min_sx", MIN_SX)
     if k < 1:
-        sx = max(k, MIN_SX)
-        if k < MIN_SX:
-            size = label["size"] * k / MIN_SX
+        sx = max(k, min_sx)
+        if k < min_sx:
+            size = label["size"] * k / min_sx
             font = Font(label.get("font", style["font"]), size, ref)
             print(f"  {lines}: font {label['size']} -> {size:.1f}px, zwężenie {sx:.2f}")
         else:
             print(f"  {lines}: zwężenie {sx:.2f}")
+    if label.get("angle"):
+        # jeden wiersz, obrócony (np. 90 = czytany od dołu do góry), środek w środku pola
+        t = lines[0]
+        cap = size * SS
+        pad = int(cap)
+        line = Image.new("L", (int(font.width(t)) + 2 * pad, int(cap * 3)), 0)
+        font.draw(ImageDraw.Draw(line), pad, cap * 2, t)
+        if sx != 1.0:
+            line = line.resize((max(1, round(line.width * sx)), line.height), Image.LANCZOS)
+        bb = line.getbbox()
+        line = line.crop(bb).rotate(label["angle"], expand=True, resample=Image.BICUBIC)
+        bx0, by0, bx1, by1 = label["box"] if "center" not in label else (*label["center"], *label["center"])
+        cx, cy = (bx0 + bx1) / 2 * SS, (by0 + by1) / 2 * SS
+        big.paste(line, (round(cx - line.width / 2), round(cy - line.height / 2)), line)
+        return np.asarray(big.resize((w, h), Image.LANCZOS), np.float32) / 255.0
     cap = size * SS
     lead = label["size"] * SS * label.get("lead", 1.45)
     total = cap + lead * (len(lines) - 1)
@@ -361,7 +450,7 @@ def process(name, src, dst, debug=False):
     m = np.zeros(rgb.shape[:2], np.float32)
     for lab in cfg["labels"]:
         m = np.maximum(m, text_mask(rgb.shape[:2], lab, style))
-    render = {"gold": gold, "paint": paint}.get(style.get("kind"), engrave)
+    render = {"gold": gold, "paint": paint, "outline": outline}.get(style.get("kind"), engrave)
     out = render(out, m, style)
     res = np.concatenate([out.astype(np.uint8), alpha], axis=2)
     os.makedirs(dst, exist_ok=True)
