@@ -2,6 +2,20 @@
 
 ## 1.3 — w przygotowaniu
 
+### Tłumaczenie
+
+- Polskie napisy do filmów (`movies\*_pl.srt`): odprawy misji 1–7 i 9–17
+  oraz przerywniki `cs06`, `cs11`, `cs14`. Tekst odczytany z napisów wypalonych
+  w filmach *Thief Antologia*, łącznie z cytatami z plansz na początku odpraw
+  i kwestiami, których brakuje w angielskich napisach remastera.
+  „Strażnik” (Keeper) zmieniony na „Opiekun”, jak w reszcie spolszczenia.
+
+### Narzędzia
+
+- `gamefiles/` — luźne pliki kopiowane 1:1 do folderu gry.
+- `tools/movies/` — wykrywanie wypalonych napisów w filmach Antologii
+  i składanie plików `.srt`.
+
 ### Zmiany
 
 - Mapy misji przeniesione do podfolderu języka polskiego

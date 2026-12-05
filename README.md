@@ -22,6 +22,7 @@ przetłumaczone na nowo.
    D3DCOMPILER_47.dll
    lang\thief_pl.kpf
    mods\thief_pl_mod.kpf
+   movies\b01_pl.srt  (i pozostałe napisy do filmów *_pl.srt)
    ```
 3. Uruchom grę — powinna od razu wystartować po polsku. Jeśli nie, wybierz
    **Polski** w *Options → Game → Language*.
@@ -30,7 +31,8 @@ przetłumaczone na nowo.
 
 ### Odinstalowanie
 
-Usuń z folderu gry `D3DCOMPILER_47.dll`, folder `lang\` oraz `mods\thief_pl_mod.kpf`.
+Usuń z folderu gry `D3DCOMPILER_47.dll`, folder `lang\`, `mods\thief_pl_mod.kpf`
+oraz pliki `movies\*_pl.srt`.
 
 Spolszczenie nie modyfikuje żadnych plików gry, więc aktualizacje i weryfikacja
 plików w Steam go nie usuwają.
@@ -39,8 +41,8 @@ plików w Steam go nie usuwają.
 
 Obecnie po angielsku pozostają:
 
-- kampania **The Tarnished Mirror**,
-- napisy do filmów.
+- kampania **The Tarnished Mirror** (wraz z jej filmami),
+- teksty w **Skarbcu** (Vault).
 
 Kolejne elementy będą sukcesywnie dodawane.
 
@@ -70,6 +72,7 @@ gamefiles/        luźne pliki → kopiowane 1:1 do folderu gry (np. movies/*_pl
 tools/pack_kpf.py pakowanie katalogu do .kpf
 tools/maps/       podmiana napisów na mapach HD (opis w tools/maps/README.md)
 tools/textures/   podmiana napisów na teksturach HD (hdsign.py) i bez HD (build_textures.py)
+tools/movies/     napisy do filmów: odczytane teksty (pl/*.pl.tsv) → gamefiles/movies/*_pl.srt
 build.sh          buduje całą paczkę
 ```
 
@@ -138,7 +141,8 @@ Projekt fanowski, niekomercyjny. Każdy element należy do swojego właściciela
 - **Kod** (`hook/src`, `tools/`, skrypty budowania, workflow GitHub Actions) —
   licencja [MIT](LICENSE). Każda kopia lub przeróbka (np. hooka w innym projekcie)
   musi zachować notę licencyjną wraz z adresem tego repozytorium.
-- **Tłumaczenie** (`hook/hookfiles/localization`) — bazuje na tłumaczeniu
+- **Tłumaczenie** (`hook/hookfiles/localization`, napisy do filmów
+  `gamefiles/movies`, `tools/movies/pl`) — bazuje na tłumaczeniu
   z polskiego wydania *Thief Antologia*; prawa do niego należą do ich właścicieli.
   Poprawki są dziełem społeczności [thief-forum.pl](https://thief-forum.pl).
   Licencja MIT nie obejmuje tłumaczenia.
