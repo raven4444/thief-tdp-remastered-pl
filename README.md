@@ -54,6 +54,53 @@ oraz pliki `movies\*_pl.srt`.
 Spolszczenie nie modyfikuje żadnych plików gry, więc aktualizacje i weryfikacja
 plików w Steam go nie usuwają.
 
+### Opcjonalnie: napisy bez kropek i nazw postaci, z kolorami
+
+Domyślnie remaster pokazuje przy napisach wskaźnik głośności (kropki po lewej)
+i nazwę mówiącego (np. „STRAŻNIK:”, „GARRETT (DO SIEBIE):”). Można to wyłączyć
+i nadać napisom kolory jak w starszych wersjach gry. To ustawienie gry, nie część
+spolszczenia — działa w każdym języku.
+
+1. Zamknij grę.
+2. Otwórz w Notatniku plik
+   `C:\Users\<użytkownik>\Saved Games\Nightdive Studios\Thief Remastered\cam_user.cfg`
+   (w Eksploratorze: **Zapisane gry → Nightdive Studios → Thief Remastered**).
+
+   Na Steam Decku / Linuksie (Proton) plik leży w prefiksie Protona gry (ID 4200960):
+   ```
+   ~/.local/share/Steam/steamapps/compatdata/4200960/pfx/drive_c/users/steamuser/Saved Games/Nightdive Studios/Thief Remastered/cam_user.cfg
+   ```
+   Jeśli gra jest zainstalowana na karcie SD lub w innej bibliotece Steama, folder
+   `compatdata` jest w `steamapps` tej biblioteki. Na Steam Decku edytuj plik
+   w trybie pulpitu (np. edytorem Kate). Folder `.local` jest ukryty — w menedżerze
+   plików Dolphin pokażesz go skrótem Ctrl+H.
+3. **Nie usuwaj** niczego z pliku — to Twoje ustawienia gry. Dopisz na samym końcu:
+   ```
+   subtitles_show_descr 0
+   subtitles_show_volume 0
+   subtitles_color_player 110 200 220
+   subtitles_color_convo 255 235 170
+   subtitles_color_urgent 255 130 110
+   ```
+4. Zapisz plik i uruchom grę.
+
+Co robią poszczególne linie:
+
+| Linia | Działanie |
+|---|---|
+| `subtitles_show_descr 0` | ukrywa nazwę mówiącego przed kwestią |
+| `subtitles_show_volume 0` | ukrywa wskaźnik głośności (kropki) |
+| `subtitles_color_player` | kolor kwestii Garretta (turkusowy) |
+| `subtitles_color_convo` | kolor rozmów postaci (jasnożółty) |
+| `subtitles_color_urgent` | kolor okrzyków alarmowych, np. „Intruz!” (czerwonawy) |
+
+Kolory podaje się jako trzy liczby R G B od 0 do 255; każdą linię można pominąć
+albo zmienić. Pozostałe kwestie strażników i innych postaci (`subtitles_color_bark`)
+są domyślnie białe. Gra nie pozwala nadać osobnego koloru każdej postaci — kolor
+zależy od rodzaju kwestii.
+
+Żeby wrócić do domyślnego wyglądu, usuń dopisane linie.
+
 ## Czego spolszczenie jeszcze nie zawiera
 
 Obecnie po angielsku pozostają:
