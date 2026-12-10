@@ -1501,16 +1501,16 @@ $page_0 = "W nocy cztery Wieże można otworzyć i zamknąć za pomocą Kluczy �
 $page_0 = "Ośmiu starców na szczycie wieży odpoczywa,\nLecz tylko w jednym drzemie jeszcze moc prawdziwa.\nWzgardziwszy ręką z mieczem, obróć się dokładnie,\nLicz do siedmiu: nagroda w twoje sidła wpadnie."
 
 [books/m16ttdprbracelet]
-$page_0 = "The Randall job went smoothly, but why is it always the bosses who reap everything?  I hear Thom has Lord Randall's bracelet tucked in his quarters, the bastard."
+$page_0 = "Robota u Randalla poszła gładko, ale czemu to zawsze szefowie zgarniają wszystko? Słyszałem, że Thom trzyma bransoletę Lorda Randalla schowaną w swoich kwaterach, drań."
 
 [books/m16ttdprdonal]
-$page_0 = "Donal's turf - stay out!"
+$page_0 = "Teren Donala. Zakaz wstępu!"
 
 [books/m16ttdprmagrin]
-$page_0 = "Magrin's Quarters"
+$page_0 = "Kwatery Magrina"
 
 [books/m16ttdprthom]
-$page_0 = "Thom's Quarters"
+$page_0 = "Kwatery Thoma"
 
 [books/m17cook]
 $Page_0 = "Kucharzu,\n\npamiętaj, żeby w dniu występu podawać balerinom lekkostrawną kolację. W przeciwnym wypadku któraś z tancerek, jak Katarzyna w ostatni czwartek, zaserwuje publiczności niemiłą niespodziankę. Potraktuj ten list jako pierwsze i jedynie ostrzeżenie.\n\nPan Cribs, Dyrektor Artystyczny Opery"
@@ -7425,5 +7425,5 @@ $text_5 = "Find a way back out."
 
 //TTM
 [campaigninfo]
-$the_dark_project = "Stalk your prey on the quest for stolen goods with your blackjack, sword, and an assortment of unique arrows. Steal for money and uncover the hidden agendas of your allies and enemies as you play through an unravelling story of deception and revenge."
+$the_dark_project = "Śledź swoje ofiary i zdobywaj cudze dobra, korzystając z pałki, miecza i wachlarza niezwykłych strzał. Kradnij dla pieniędzy i odkrywaj ukryte zamiary sojuszników oraz wrogów w opowieści o zdradzie i zemście, której prawda wychodzi na jaw krok po kroku."
 $the_tarnished_mirror = "In the aftermath of The Dark Project, Garrett finds himself shortchanged and back to small-time jobs as The City undergoes political and ideological upheaval. A seemingly straightforward theft of a Precursor hand-mirror draws him into an unthinkable conspiracy."
