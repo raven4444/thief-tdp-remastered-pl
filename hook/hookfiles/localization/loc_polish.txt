@@ -648,7 +648,7 @@ $ttdpr_guess_it_was_nothing_desc = "Ukończ misję, nie ogłuszając ani nie zab
 $ttdpr_spend_to_make_name = "Żeby zarobić, trzeba wydać"
 $ttdpr_spend_to_make_desc = "Zbierz wszystkie łupy w dowolnych 3 misjach w jednym przejściu gry (The Dark Project)"
 $ttdpr_lowering_emissions_name = "Redukcja emisji"
-$ttdpr_lowering_emissions_desc = "Ogłusz pałką burricka (The Dark Project)"
+$ttdpr_lowering_emissions_desc = "Ogłusz pałką bełkotliwca (The Dark Project)"
 $ttdpr_rest_in_pieces_name = "Spoczywaj w kawałkach"
 $ttdpr_rest_in_pieces_desc = "Zniszcz wodą święconą 10 zombie w jednym przejściu gry (The Dark Project)"
 $ttdpr_ghost_name = "Duch"
@@ -660,19 +660,19 @@ $ttdpr_expert_desc = "Ukończ grę na poziomie Ekspert bez zmiany poziomu trudno
 $ttdpr_master_thief_name = "Mistrz złodziei"
 $ttdpr_master_thief_desc = "Ukradnij wszystkie dostępne łupy w jednym przejściu gry (The Dark Project)"
 $ttdpr_ttm_niceview_name = "Ładny widok"
-$ttdpr_ttm_niceview_desc = "Wejdź na szczyt mostu w misji „A Lone Vessel Docked” (The Tarnished Mirror)"
+$ttdpr_ttm_niceview_desc = "Wejdź na szczyt mostu w misji „Samotny statek w porcie” (The Tarnished Mirror)"
 $ttdpr_ttm_zeitgeist_name = "Duch czasu"
-$ttdpr_ttm_zeitgeist_desc = "Przetop młoty na zębatkę w misji „A Lone Vessel Docked” (The Tarnished Mirror)"
+$ttdpr_ttm_zeitgeist_desc = "Przetop młoty na zębatkę w misji „Samotny statek w porcie” (The Tarnished Mirror)"
 $ttdpr_ttm_localcuisine_name = "Przerwa na przekąskę"
 $ttdpr_ttm_localcuisine_desc = "Zjedz każdy rodzaj jedzenia dostępny tylko w The Tarnished Mirror"
 $ttdpr_ttm_switcharoo_name = "Podmianka"
-$ttdpr_ttm_switcharoo_desc = "Wrzuć ciało do dołu topielców w misji „Faraway Tides” (The Tarnished Mirror)"
+$ttdpr_ttm_switcharoo_desc = "Wrzuć ciało do dołu topielców w misji „Dalekie pływy” (The Tarnished Mirror)"
 $ttdpr_ttm_skullhunt_name = "Łowca czaszek"
 $ttdpr_ttm_skullhunt_desc = "Znajdź Skully'ego, czaszkę Nightdive, w każdej misji The Tarnished Mirror w jednym przejściu gry"
 $ttdpr_ttm_goodsamaritan_name = "Dobry Samarytanin"
-$ttdpr_ttm_goodsamaritan_desc = "Zostaw „Gilbert's Musings” w pokoju gościnnym w misji „The Whispering Reefs” (The Tarnished Mirror)"
+$ttdpr_ttm_goodsamaritan_desc = "Zostaw „Rozmyślania Gilberta” w pokoju gościnnym w misji „Szepczące rafy” (The Tarnished Mirror)"
 $ttdpr_ttm_alteredthedeal_name = "Zmieniam warunki umowy"
-$ttdpr_ttm_alteredthedeal_desc = "Znajdź rytualne nakrycie głowy i oddaj je Gervaisiusowi w zamian (The Tarnished Mirror)"
+$ttdpr_ttm_alteredthedeal_desc = "Znajdź rytualne nakrycie głowy i oddaj je Gerwazjuszowi w zamian (The Tarnished Mirror)"
 $ttdpr_ttm_inmemoriam_name = "In memoriam"
 $ttdpr_ttm_inmemoriam_desc = "Znajdź hołd dla Looking Glass Studios (The Tarnished Mirror)"
 $ttdpr_completionist_name = "Perfekcjonista"
@@ -1589,7 +1589,7 @@ $page_0 = "Podskocz, żeby zobaczyć błąd, który przez przypadek znalazł si�
 [books/m2ants]
 $page_0 = "Lordzie Bafford,\n\nw ostatniej dostawie antyków z Bohn znalazło się kilka przedmiotów, które, jak sądzimy, mogą wzbudzić Twoje zainteresowanie. Dołączamy dokładne opisy, ale zapraszamy również do naszego sklepu, abyś osobiście przyjrzał się tym przedmiotom, jak też innym towarom w naszym posiadaniu."
 $page_1 = "Zdobione berło, długie na trzy stopy. Trzon wykonany został z czarnego dębu, w którym wyrzeźbiono gwiazdę i wzór z kropek. Sześciocalową skuwkę i pięciocalową rękojeść spaja wypolerowana miedź pokryta błyszczącym, atramentowym lakierem ochronnym. Ukoronowaniem tego niezwykłego przedmiotu jest sześciocalowy matowy kamień, który wyszlifowano na kształt łzy. To klejnot jedyny w swoim rodzaju..."
-$page_2 = "Skrzynia na kosztowności, dwie stopy na trzy, wykonana ze srebrnej brzozy. Wieko inkrustowane splątanym wzorem z zatopionej w drewnie masy perłowej i onyksu. Nóżki w kształcie lwich łap, które zaciskają się na kryształowych kulach. We wnętrzu skrzyni znajdują się dwie główne przegrody, przy czym w jednej zamontowano szklane półki. Poniżej przegród mieści się głębokie na dwa cale fałszywe dno, gdzie można schować najcenniejsze skarby.\n\nGrimworth i de Perrin,\nNajprzedniejsze Antyki i Drogocenne Pamiątki"
+$page_2 = "Skrzynia na kosztowności, dwie stopy na trzy, wykonana ze srebrnej brzozy. Wieko inkrustowane splątanym wzorem z zatopionej w drewnie masy perłowej i onyksu. Nóżki w kształcie lwich łap, które zaciskają się na kryształowych kulach. We wnętrzu skrzyni znajdują się dwie główne przegrody, przy czym w jednej zamontowano szklane półki. Poniżej przegród mieści się głębokie na dwa cale fałszywe dno, gdzie można schować najcenniejsze skarby.\n\nSrogocen i de Perrin,\nNajprzedniejsze Antyki i Drogocenne Pamiątki"
 
 [books/m2cook]
 $page_0 = "Cedryku,\n\nrozmów się, proszę, z kucharzem na temat wczorajszej kolacji. Chociaż menu zgadzało się z moimi zaleceniami, podejrzewam, że serwowane jagnię nie było pierwszej świeżości. Nie dam się również nabrać na podgrzewane sałatki: w taki sposób nie ukryje się faktu, że warzywa są nieco zgniłe. Jeśli kucharz nie potrafi znaleźć odpowiednich składników, zostanie zwolniony. A jeżeli znów będzie się wykręcał brakiem towarów w Skalnym Targu, przypomnij mu, proszę, że budżet przeznaczony na artykuły spożywcze zwiększył się o ponad połowę w stosunku do zeszłorocznego."
@@ -1815,7 +1815,7 @@ $page_0 = "Borykając się z licznymi trudnościami, z radością korzystam jedn
 $page_1 = "Zwykli ludzie rzadko widywali Cesarzy. A ten dystans dał początek potężnej i upolitycznionej biurokracji. Przedostatni Cesarz, Va-Taraq, zdawał się być inny: starał się, jak nikt wcześniej, zbliżyć do ludu."
 
 [books/m9tip2]
-$page_0 = "Sangarze,\n\ndaj mi znać, jeśli w trakcie jednej ze swoich... hmm... wycieczek natkniesz się na jakieś dobre antyki. Byłbym szczególnie zainteresowany rytualnymi maskami i nakryciami głowy. Pozłacane i lakierowane wytwory Cyrika są niezwykle rzadkie, więc chyba nie muszę Ci mówić, że jeśli znajdziesz coś z czasów Prekursorów, uczynię Cię bogaczem.\n\nBram Gervasius"
+$page_0 = "Sangarze,\n\ndaj mi znać, jeśli w trakcie jednej ze swoich... hmm... wycieczek natkniesz się na jakieś dobre antyki. Byłbym szczególnie zainteresowany rytualnymi maskami i nakryciami głowy. Pozłacane i lakierowane wytwory Cyrika są niezwykle rzadkie, więc chyba nie muszę Ci mówić, że jeśli znajdziesz coś z czasów Prekursorów, uczynię Cię bogaczem.\n\nBram Gerwazjusz"
 
 [books/m9tomb]
 $page_0 = "Niechaj w głębi ziemi powstanie grobowiec wypełniony wszelkiego rodzaju dobrami, które służyć mu będą w podziemnym życiu. Splendor niechaj otacza naszego ukochanego władcę, stanowiąc znak jego chwały. I biada tym, którzy ośmielą się zakłócić jego spoczynek! Łakoma śmierć uderzy na nich z dołu, z góry i z miejsca, gdzie skierują wzrok. "
@@ -1850,271 +1850,271 @@ $page_13 = "\nTim: \"I'm very wary of the dangers of stacking objects, myself.\"
 $page_14 = "\nTim: \"[It's] like fingernails on the chalkboard of your soul.\"\n\n\nDoug: \"In my level, I've been using a bush and a rolling pin as a lockpick.\"\n\n\nMahk: \"The quote list sure isn't going to help me convince my mom that I'm not gay.\"\n"
 
 [books/m21astro]
-$page_0 = "Most Esteemed Colleague, \n\n\nI have no idea what you are up to these days, but kindly make it clear to your future 'assistants' where to go and whom to address, as I am sick and tired of receiving letters from strangers regarding every whim of yours. What is all this about experiments using explosives? \n\nBy the Builder, if this is what I think it is, I shall have to personally remind you why you were expelled from our Circle!"
+$page_0 = "Najszanowniejszy Kolego,\n\n\nNie mam pojęcia, czym się ostatnio zajmujesz, ale bądź łaskaw jasno wytłumaczyć swoim przyszłym „asystentom”, dokąd mają się udać i do kogo zwracać, bo mam serdecznie dość otrzymywania listów od obcych w sprawie każdej Twojej zachcianki. O co chodzi z tymi eksperymentami z materiałami wybuchowymi?\n\nNa Budowniczego, jeśli to jest to, o czym myślę, będę musiał osobiście Ci przypomnieć, dlaczego wyrzucono Cię z naszego Kręgu!"
 
 [books/m21bridge]
-$page_0 = "Attention,\n\nThis door is locked until the strike is over. If you really must cross, then come see me at the Drowned Fisherman. You better pay me a round for my troubles, that key don't come cheap.\n\n-- Farren"
+$page_0 = "Uwaga,\n\nTe drzwi pozostaną zamknięte do końca strajku. Jeśli naprawdę musisz przejść, przyjdź do mnie do karczmy Pod Utopionym Rybakiem. Lepiej postaw mi kolejkę za fatygę, ten klucz tani nie jest.\n\n-- Farren"
 
 [books/m21captainlog]
-$page_0 = "Captain's Log\n+++++++++++++++++++++++++\n\nDay 1 --\n\nWe have departed from the island. Our path is clear. The men are in good spirits, the waters are calm and the wind is strong. She guides us. Soon shall we arrive at the northern city of Bohn, where the sacred mirror lies, absent from those Worthy since the day of Sithic's Folly.\n\n\nDay 19 --\n\nIt is exactly as our Lady said. Her mirror, laid exposed to the miscreants haunting the halls of that great white palazzo by the sea. It is unfortunate we cannot make an example of the pillagers who dared insult Her this way. But soon, it will be Hers again, and She will do as She sees fit."
-$page_1 = "Day 20 --\n\nOur incursion went perfectly. The museum guard was no match for us. She guides us. She shall be reunited with Her mirror. \n\nWhile these foul outerfolk were scrambling to understand what befall them, we were already at sea.\n\n\n\nDay 23 --\n\nWe have suffered an attack from buccaneer scum under cover of thick fog. While all of them have been slain and their shoddy vessel sunk, our ship has taken critical damage. We have no choice but to reroute to the closest port."
-$page_2 = "Day 26 --\n\nWe are moored in The City, this so-called 'gem'. It is a wretched place. The air stinks, and the waters are muddied with soot and oil. Is this the fate that awaits our domain if the Guild expands?\n\nOn approach of these docks, a dozen dinghies swarmed our ship. Strange contraptions they were, riveted with steel and rust, and manned by more scowling vermin. But at sight of our weapons, and our volume of gold, an emissary of theirs rushed to shore and within the hour, repairs were underway at haste. We are the only vessel in sight."
-$page_3 = "Day 28 --\n\nThe repairs are over, and we are about ready to depart. I underestimated the political turmoil that brewed at the docks, for our presence has attracted much unwanted attention. She is testing our resolve, and falter we shan't. We set sail tomorrow at first light."
+$page_0 = "Dziennik kapitana\n+++++++++++++++++++++++++\n\nDzień 1 --\n\nOpuściliśmy wyspę. Nasz kurs jest jasny. Ludzie są w dobrym nastroju, wody spokojne, a wiatr silny. Ona nas prowadzi. Wkrótce dotrzemy do północnego miasta Bohn, gdzie spoczywa święte Lustro, którego Godni są pozbawieni od dnia Szaleństwa Sithica.\n\n\nDzień 19 --\n\nJest dokładnie tak, jak mówiła nasza Pani. Jej Lustro, wystawione na widok hołoty nawiedzającej sale tego wielkiego białego pałacu nad morzem. Szkoda, że nie możemy dać nauczki grabieżcom, którzy śmieli Ją tak znieważyć. Lecz wkrótce znów będzie Jej, a Ona uczyni, co uzna za stosowne."
+$page_1 = "Dzień 20 --\n\nNasz wypad przebiegł doskonale. Muzealna straż nie miała z nami szans. Ona nas prowadzi. Ona połączy się na powrót ze swoim Lustrem.\n\nGdy ci plugawi obcy usiłowali pojąć, co ich spotkało, my byliśmy już na morzu.\n\n\n\nDzień 23 --\n\nPod osłoną gęstej mgły zaatakowało nas pirackie ścierwo. Choć wszyscy zginęli, a ich lichy statek poszedł na dno, nasz okręt odniósł poważne uszkodzenia. Nie mamy wyboru, musimy zawinąć do najbliższego portu."
+$page_2 = "Dzień 26 --\n\nZacumowaliśmy w Mieście, tym rzekomym „klejnocie”. To nędzne miejsce. Powietrze cuchnie, a wody są zmącone sadzą i olejem. Czy taki los czeka nasze włości, jeśli Gildia się rozrośnie?\n\nGdy zbliżaliśmy się do doków, nasz statek otoczył tuzin łodzi. Dziwne to były machiny, nitowane stalą i rdzą, obsadzone przez kolejne łypiące spode łba robactwo. Lecz na widok naszej broni i naszego złota jeden z ich wysłanników pośpieszył na brzeg i w ciągu godziny naprawy ruszyły pełną parą. Jesteśmy jedynym statkiem w zasięgu wzroku."
+$page_3 = "Dzień 28 --\n\nNaprawy zakończone, jesteśmy niemal gotowi do wypłynięcia. Nie doceniłem politycznego zamętu, który narastał w dokach, bo nasza obecność ściągnęła na nas wiele niepożądanej uwagi. Ona wystawia naszą determinację na próbę, a my się nie zachwiejemy. Wypływamy jutro o pierwszym brzasku."
 
 [books/m21carradine1]
-$page_0 = "     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n         CRY ALOUD and SPARE NOT\n     For there is a Pie-Seller walking Abroad\n at High Noon in Everie Streets, Markets & Fairs\n       without Apologies nor Equalness.\n          CARRADINE's MEAT PIES!\n     The kind of Pies Piglings hope to be \n           when they Grow Up\n     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
+$page_0 = "     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n        WOŁAJ NA CAŁE GARDŁO, NIE PRZESTAWAJ\n      Oto Sprzedawca Pasztecików przechadza się\n     w samo Południe po Wszelakich Ulicach,\n            Targach i Jarmarkach\n       bez Przeprosin i bez Równych sobie.\n          MIĘSNE PASZTECIKI CARRADINE'A!\n  Takie Paszteciki, jakimi Prosiaczki chcą zostać,\n              gdy Dorosną\n     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
 
 [books/m21carradine2]
-$page_0 = "     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n               PAY HEED, \n   Surgeons, Physicians, and other Servants of\n                Hospitals, \n   that SAMUEL CARRADINE, Buyer of Waste,\n  is offering to unburden your Cold Chambers\n         & Anatomy Theaters from\n    Ordures, Offals and other Unspeakable \n       Droppings borne of the Scalpel.\n     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
+$page_0 = "     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n               BACZCIE,\n   Chirurdzy, Medycy i inni Słudzy\n                Szpitalni,\n   iż SAMUEL CARRADINE, Skupujący Odpadki,\n  gotów jest uwolnić wasze Chłodnie\n         i Teatry Anatomiczne od\n    Nieczystości, Podrobów i innych Niewymownych\n       Ochłapów zrodzonych spod Skalpela.\n     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
 
 [books/m21citizens]
-$page_0 = "            ----- CITIZENS OF DAYPORT ------\n\nBy order of the Lords Commissioners of Admiralty, a curfew has been imposed on the northern dockside streets of Dayport.\nAnyone caught on the streets after sunset shall be arrested and punished.\n\nThis measure aims to prevent further violence and destruction during the night until the strike ends.\nThe riots witnessed today are unacceptable in our City.\n\n-Lord Admiral Charles H. Whitehall, Admiralty"
+$page_0 = "            ----- OBYWATELE DZIENNEGO PORTU ------\n\nZ rozkazu Lordów Komisarzy Admiralicji na północnych nabrzeżnych ulicach Dziennego Portu wprowadzono godzinę policyjną.\nKażdy przyłapany na ulicy po zachodzie słońca zostanie aresztowany i ukarany.\n\nŚrodek ten ma zapobiec dalszej przemocy i zniszczeniom w nocy, dopóki strajk się nie zakończy.\nZamieszki, których byliśmy dziś świadkami, są w naszym Mieście nie do przyjęcia.\n\n-Lord Admirał Charles H. Whitehall, Admiralicja"
 
 [books/m21contract]
-$page_0 = "Mr. Garrett --\n\nYour recovery of the ancient headdresses from the Lost City of the Precursors proves that you are a man one can depend on, unlike Sangar, with whom I shan't do business again.\n\nAs such, I am turning to you to offer an even more lucrative contract:\n\nThere is a ship, currently moored in Dayport, whose cargo hold conceals an antiquity most sublime: a tridential handmirror, glossed in an emerald patina.\n\nThis item must be acquired through absolutely clandestine means.  None can know of it,"
-$page_1 = "especially given the ship is under the protection of Webster's men.\n\nRepairs to the ship will conclude any day now and, while my advisors could not wait to inform me of the mirror's origin, we remain completely in the dark as to its destination.  As such, time is of the essence.  But, I hear this shouldn't be an issue for someone of your talent.\n\nYou know by now I am a man of my word.  Pull this off, and I'll enrich you tenfold beyond your station.\n\n                                         -- Bram Gervaisius"
+$page_0 = "Panie Garrett --\n\nOdzyskanie przez Pana starożytnych nakryć głowy z Zaginionego Miasta Prekursorów dowodzi, że jest Pan człowiekiem, na którym można polegać, w przeciwieństwie do Sangara, z którym już nigdy nie będę robił interesów.\n\nDlatego zwracam się do Pana z jeszcze bardziej intratnym zleceniem:\n\nW Dziennym Porcie cumuje obecnie statek, którego ładownia skrywa antyk najprzedniejszy: trójzębne lusterko pokryte szmaragdową patyną.\n\nPrzedmiot ten musi zostać zdobyty w absolutnej tajemnicy. Nikt nie może się o tym dowiedzieć,"
+$page_1 = "zwłaszcza że statek jest pod ochroną ludzi Webstera.\n\nNaprawy statku zakończą się lada dzień i choć moi doradcy nie zwlekali z poinformowaniem mnie o pochodzeniu lusterka, wciąż nie mamy pojęcia, dokąd zmierza. Dlatego czas nagli. Słyszałem jednak, że dla kogoś o Pańskim talencie nie powinno to stanowić problemu.\n\nWie Pan już, że jestem człowiekiem słownym. Proszę tego dokonać, a wzbogacę Pana dziesięciokrotnie ponad Pański stan.\n\n                                         -- Bram Gerwazjusz"
 
 [books/m21crog]
 $page_0 = "CROG"
 
 [books/m21davidson]
-$page_0 = "Gomez,\n\nThis strike is a disaster. It cannot go on. No ships have been able to enter the docks for weeks now, except that strange vessel. Why? What's going on?\n\nWe've already lost reliable suppliers. I've heard that Davidson is just about ready to take his business to the Rampones. It's a dangerous venture, doing this right under Webster's nose, but we're in too deep to lose him and his precious spices.\n\nWe have to take it up to Webster's men, and soon. Otherwise, you and I are ruined.\n\n-- Hicham"
+$page_0 = "Gomezie,\n\nTen strajk to katastrofa. Tak dalej być nie może. Od tygodni żaden statek nie zdołał wpłynąć do doków, poza tym dziwnym okrętem. Dlaczego? Co się dzieje?\n\nStraciliśmy już sprawdzonych dostawców. Słyszałem, że Davidson lada chwila przeniesie swoje interesy do Rampone'ów. To niebezpieczne przedsięwzięcie, robić to pod samym nosem Webstera, ale siedzimy w tym zbyt głęboko, żeby stracić jego i jego cenne przyprawy.\n\nMusimy zgłosić to ludziom Webstera, i to szybko. Inaczej obaj pójdziemy z torbami.\n\n-- Hicham"
 
 [books/m21df]
-$page_0 = "-=+ THE DROWNED FISHERMAN +=-"
+$page_0 = "-=+ POD UTOPIONYM RYBAKIEM +=-"
 
 [books/m21drain]
-$page_0 = "Rupert\n\nDon't be a fool, you know damn well why there's a rotten smell coming from the canal running under your windows! Tough luck they drained it, but when you ask for Throm to solve your issues, despite our numerous warnings, you don't expect miracles in return...\n\nIf you keep pestering the Night Watch about it, we'll have to tell Webster how it all truly went down last month. I'd rather not do it, and you really don't want that to happen, believe me.\n\n-X"
+$page_0 = "Rupercie\n\nNie bądź głupcem, dobrze wiesz, czemu z kanału biegnącego pod Twoimi oknami unosi się zgniły smród! Pech, że go osuszyli, ale kiedy mimo naszych licznych ostrzeżeń prosisz Throma o rozwiązanie swoich problemów, nie oczekuj w zamian cudów...\n\nJeśli dalej będziesz o to nękał Straż Nocną, będziemy musieli powiedzieć Websterowi, jak to wszystko naprawdę wyglądało w zeszłym miesiącu. Wolałbym tego nie robić, a Ty naprawdę nie chcesz, żeby do tego doszło, uwierz mi.\n\n-X"
 
 [books/m21fisherman]
-$page_0 = "Another one of those trinkets in my nets.\n\nThis time it was some crooked bit of copper, like it came off a broken machine or something like that.\n\nBrook keeps telling me to sell them. I don't know, this one don't sit right. Swear I heard it make a sound when I pulled it up.\n\n\nMight take it to that old hammer gramp, the one that used to wander about scolding drunkards. He might know what to make of it.\n\nThe more I fish near that island, the more it feels like something down there ain't forgot at all, laying deep in the water."
+$page_0 = "Znowu jakiś bibelot w moich sieciach.\n\nTym razem jakiś powyginany kawałek miedzi, jakby odpadł z zepsutej maszyny czy czegoś takiego.\n\nBrook ciągle mi powtarza, żebym je sprzedawał. Sam nie wiem, z tym coś jest nie tak. Mógłbym przysiąc, że wydał jakiś dźwięk, kiedy go wyciągałem.\n\n\nMoże zaniosę go temu staremu dziadkowi od Młotów, co to kiedyś łaził wszędzie i beształ pijaków. Może on będzie wiedział, co o tym myśleć.\n\nIm dłużej łowię przy tej wyspie, tym bardziej mam wrażenie, że coś tam na dole wcale nie zapomniało, leżąc głęboko w wodzie."
 
 [books/m21innkeep]
-$page_0 = "INNKEEPER"
+$page_0 = "KARCZMARZ"
 
 [books/m21ladytaker]
-$page_0 = "One Last Spasm For The LADYTAKERS"
+$page_0 = "Ostatnie podrygi PORYWACZY DAM"
 
 [books/m21ledger]
-$page_0 = "3/35\n\n-60 - chair replacements after last week's brawl with the police.\n-45 - physician expenses for Thomas' broken arm.\n-32 - new bouncer to replace Thomas; a good lad from Newmarket.\n-140 - new batch of booze. (exorbitant price)\n-1,000 - monthly payment to Webster.\n+379 - drinks and food.\n+410 - rent.\n\n--------------------------------------------------\nExpenses: 1,277\nBenefits: 789"
+$page_0 = "3/35\n\n-60 - nowe krzesła po zeszłotygodniowej bójce z policją.\n-45 - koszty medyka za złamaną rękę Thomasa.\n-32 - nowy wykidajło na miejsce Thomasa; porządny chłopak z Nowego Targu.\n-140 - nowa partia gorzały. (cena wygórowana)\n-1000 - miesięczna opłata dla Webstera.\n+379 - napoje i jedzenie.\n+410 - czynsz.\n\n--------------------------------------------------\nWydatki: 1277\nPrzychody: 789"
 
 [books/m21ledgoffice]
-$page_0 = "-Imports-       03/03/35\n\nErpingham \nTrinkets and furniture - 147 collected\n5 medium crates, 2 small crates, 12 chairs and 3 tables.\n\nLady Coldren\nWine bottles - 63 collected.\n23 bottles, 1 barrel.\n\nStergowt Keep\nCarpentry tools - 42 collected, 21 due.\n3 medium crates. 1 crate seized, awaiting collection.\n\nCaerborough's Worx\n132 lbs worth of candle wax - 66 collected\n20 small crates, 1 damaged in transit.\n\nRedulus Industries\n2 barrels of explosive powder - SEIZED."
+$page_0 = "-Import-       03/03/35\n\nErpingham \nBibeloty i meble - pobrano 147\n5 średnich skrzyń, 2 małe skrzynie, 12 krzeseł i 3 stoły.\n\nLady Coldren\nButelki wina - pobrano 63.\n23 butelki, 1 beczka.\n\nTwierdza Stergowt\nNarzędzia stolarskie - pobrano 42, do zapłaty 21.\n3 średnie skrzynie. 1 skrzynia skonfiskowana, czeka na odbiór.\n\nCaerborough's Worx\n132 funty wosku do świec - pobrano 66\n20 małych skrzyń, 1 uszkodzona w transporcie.\n\nRedulus Industries\n2 beczki prochu - SKONFISKOWANO."
 
 [books/m21machine]
-$page_0 = "-------------------\nMACHINE INSTRUCTIONS\n-------------------\n\nPull the first lever, then the third and the fifth in this very order.\nIf the machine whistles - don't ask why - you've done everything correctly.\n\nIf the gauge goes too high, return all the levers to their original positions and duck.\nIf nothing has exploded yet, repeat Step 1; otherwise, move all the levers around until something happens.\n\n"
-$page_1 = "NEVER PUSH THE SECOND LEVER.\n\nIF YOU DID - RUN!"
+$page_0 = "-------------------\nINSTRUKCJA MASZYNY\n-------------------\n\nPociągnij pierwszą dźwignię, potem trzecią i piątą, dokładnie w tej kolejności.\nJeśli maszyna zagwiżdże - nie pytaj czemu - wszystko zrobiłeś dobrze.\n\nJeśli wskazówka podskoczy za wysoko, przestaw wszystkie dźwignie z powrotem i padnij.\nJeśli nic jeszcze nie wybuchło, powtórz krok 1; w przeciwnym razie przestawiaj dźwignie, aż coś się stanie.\n\n"
+$page_1 = "NIGDY NIE PCHAJ DRUGIEJ DŹWIGNI.\n\nJEŚLI PCHNĄŁEŚ - UCIEKAJ!"
 
 [books/m21mechanist]
-$page_0 = "To all brethren --\n\nBrother Oswin hath been expelled from the Builder's foundry upon discovery of heretical writings in his belongings.\n\nKnow that the Builder doth not tolerate blasphemous Mechanist pamphlets, and nor shall we. Any brethren caught in the possession of such reprehensible material shall be expelled forthwith and without mercy.\n\n-- Master Forger"
+$page_0 = "Do wszystkich braci --\n\nBrat Oswin zostałże wydalony z odlewni Budowniczego, gdy w jego rzeczach odkryto heretyckie pisma.\n\nWiedzcież, iże Budowniczy nie toleruje bluźnierczych pamfletów Mechanistów, y my również tolerować ich nie będziem. Każdy z braci przyłapany na posiadaniu tak nagannych pism zostanie wydalony niezwłocznie y bez litości.\n\n-- Mistrz Odlewnik"
 
 [books/m21menu]
-$page_0 = "      -=+ THE DROWNED FISHERMAN +=-\n\n                   MENU\n              -- Beverages --\nBohnian stout - 2\nCider - 3\nThrovian red - 15\n\n                -- Food --\nBurrick steak - 12\nDeer leg - 4\nOysters - 18\nTrout with bread - 5\n\n               Service at the bar\n                 NO CREDIT"
+$page_0 = "      -=+ POD UTOPIONYM RYBAKIEM +=-\n\n                   MENU\n              -- Napoje --\nStout z Bohn - 2\nCydr - 3\nCzerwone throviańskie - 15\n\n               -- Jedzenie --\nStek z bełkotliwca - 12\nUdziec jeleni - 4\nOstrygi - 18\nPstrąg z chlebem - 5\n\n             Zamówienia przy barze\n             NIE DAJEMY NA KRECHĘ"
 
 [books/m21mining]
-$page_0 = "The mining company is at it again. I don't care about their contract with those Hammers. Tensions are high in town already, we can't allow another \"accident\" of theirs to happen.\n\nOnce the situation settles down a bit, we'll have to pay Lowell a visit. If fines are beyond his understanding, we'll find other persuasive ways..."
+$page_0 = "Kompania górnicza znowu to robi. Nie obchodzi mnie ich kontrakt z tymi Młotami. W mieście już i tak jest gorąco, nie możemy dopuścić do kolejnego ich „wypadku”.\n\nKiedy sytuacja trochę się uspokoi, będziemy musieli złożyć wizytę Lowellowi. Jeśli grzywny do niego nie trafiają, znajdziemy inne sposoby perswazji..."
 
 [books/m21salty]
-$page_0 = "Meredith, my dear,\n\nMadness has taken hold of The City, and I cannot stand it anymore.\n\nThe lovely seashore where I met you is no more, they've replaced it with gargantuan metal walls drenched in oil. They cover the elegant wood details and stone carvings of our houses with distasteful and unpolished metal panels. They erect new chimneys everyday, always larger than the last, always grotesquely filling the air with soot. These accursed fans and pipes protruding from every corner are desecrating the beauty of our once beloved streets."
-$page_1 = "The neighbourhood was always colorful, but a dour patina has obscured its charm. I can't even drown my sorrows at the inn anymore, too afraid to meet the wrong patron one day. Even the Hammerites have gone mad - they've turned St Gregor's Church, the last solace of Dayport, into an absurd monstrosity! The bells have been torn down, and in their stead, the relentless toll of the foundry thunders all night...\n\nPlease, my love, I beg you to reconsider. We need to move to the countryside, or we're doomed to lose our minds as well.\n\nYour salty whippersnapper,\nEdgar Theobald Cristoffle the Second"
+$page_0 = "Meredith, moja droga,\n\nMiasto ogarnęło szaleństwo i nie mogę już tego znieść.\n\nPrzepięknego wybrzeża, na którym Cię poznałem, już nie ma, zastąpiono je gigantycznymi metalowymi murami ociekającymi olejem. Eleganckie drewniane zdobienia i kamienne rzeźby naszych domów pokrywają niegustownymi, surowymi metalowymi płytami. Codziennie stawiają nowe kominy, każdy większy od poprzedniego, każdy groteskowo zasnuwający powietrze sadzą. Te przeklęte wentylatory i rury sterczące z każdego kąta bezczeszczą piękno naszych niegdyś ukochanych ulic."
+$page_1 = "Okolica zawsze była barwna, lecz ponura patyna przesłoniła jej urok. Nie mogę nawet utopić smutków w karczmie, bo boję się, że któregoś dnia trafię na niewłaściwego gościa. Nawet Młotodzierżcy oszaleli - zamienili Kościół św. Gregora, ostatnią pociechę Dziennego Portu, w absurdalne monstrum! Dzwony zerwano, a w ich miejsce całą noc grzmi nieustanny łoskot odlewni...\n\nProszę, kochana, błagam Cię, przemyśl to jeszcze raz. Musimy przeprowadzić się na wieś, inaczej i my postradamy zmysły.\n\nTwój zrzędliwy młokos,\nEdgar Theobald Cristoffle Drugi"
 
 [books/m21sammy]
-$page_0 = "Garrett, my friend,\n\nWhenever you're on the prowl, the clink of coin pricks my ears... I've heard your situation is a little dire these days, so how's a bit of mutual backscratching from your good pal Sammy, eh?\n\nYou know The Drowned Fisherman, that rotten inn north of the docks? The striking wharfies been pissing their pay away there all month, and I've seen the proprietor spit in my drink more than once, I know it. He's bound to have a heap of gold piled up, and the bastard deserves it - you don't cross Sammy.\n\nSpeaking of strikes, you ought to hit the nearby"
-$page_1 = "Hammer foundry while you're at it. Pete the Reek tells me half the adepts walked out all at once a couple weeks ago, there's bound to be gaps in the guard. Seems more like chaos there than 'The Order', if you're catching my meaning.\n\nI'll be taking a small cut of your haul, naturally, but we'll work those details out once you're done. You've always done well when Sammy's dishing out leads for ya, it's only fair turnabout."
+$page_0 = "Garrett, przyjacielu,\n\nKiedy tylko wyruszasz na łowy, brzęk monet aż łaskocze mnie w uszy... Słyszałem, że ostatnio kiepsko z Tobą, więc co powiesz na małą przysługę za przysługę od Twojego kumpla Sammy'ego, co?\n\nZnasz karczmę Pod Utopionym Rybakiem, tę zapyziałą spelunę na północ od doków? Strajkujący dokerzy od miesiąca przepijają tam swoje wypłaty, a właściciel nie raz napluł mi do piwa, wiem to. Musi mieć tam kupę złota, a drań na to zasłużył - z Sammym się nie zadziera.\n\nA skoro o strajkach mowa, przy okazji powinieneś uderzyć w pobliską"
+$page_1 = "odlewnię Młotów. Pete Smrodek mówi, że parę tygodni temu połowa adeptów naraz porzuciła robotę, więc w straży muszą być luki. Wygląda tam to bardziej na chaos niż na „Zakon”, jeśli łapiesz, o co mi chodzi.\n\nOczywiście wezmę sobie małą działkę z Twojego łupu, ale szczegóły ustalimy, jak skończysz. Zawsze dobrze na tym wychodziłeś, kiedy Sammy podsuwał Ci cynki, więc to tylko uczciwy rewanż."
 
 [books/m21seagates]
-$page_0 = "Bud,\nIf no one's told you yet and you still showed up, we've got orders not to let anyone through the sea gates until the guys upstairs tell us otherwise.\n\nI've heard this happened after Bromley and his clever boys torched the customs office. They didn't look so smart when the watchdogs had to call in the Admiralty.\n\nNow there's a curfew at night past our workstation, so no boats will pass. That means no pay for us.\nYou can still join us at the tavern if you want. We'll be playing dice tonight."
+$page_0 = "Kolego,\nJeśli nikt Ci jeszcze nie powiedział, a i tak przyszedłeś: mamy rozkaz nie przepuszczać nikogo przez wrota morskie, dopóki ci na górze nie powiedzą inaczej.\n\nSłyszałem, że to dlatego, że Bromley i jego mądrale podpalili urząd celny. Już tacy mądrzy nie byli, kiedy psy musiały wezwać Admiralicję.\n\nTeraz nocą za naszym stanowiskiem obowiązuje godzina policyjna, więc żadna łódź nie przepłynie. A to znaczy, że nie ma dla nas wypłaty.\nJak chcesz, możesz do nas dołączyć w tawernie. Dziś wieczorem gramy w kości."
 
 [books/m21smith]
 $page_0 = "SMITH-SMITHERS"
 
 [books/m21stash]
-$page_0 = "Cort,\n\nTurns out Old Shipley isn't talking nonsense after all. Remember that ruckus the innkeeper keeps making in his room? He left the door ajar the other night, and I've seen him move that fancy armoire of his across the floor.\n\nI bet you this is where he keeps all the good stuff, while he serves us that dreadful grog he's so proud of. I'm tempted to give it a look while Faxton and the boys keep the Night Watch busy."
+$page_0 = "Cort,\n\nWychodzi na to, że Stary Shipley jednak nie gada bzdur. Pamiętasz ten rumor, jaki karczmarz ciągle robi w swoim pokoju? Tamtej nocy zostawił uchylone drzwi i widziałem, jak przesuwa po podłodze tę swoją wymyślną szafę.\n\nZałożę się, że tam trzyma wszystkie najlepsze rzeczy, a nam podaje ten okropny grog, z którego jest taki dumny. Kusi mnie, żeby tam zajrzeć, kiedy Faxton i chłopaki będą zajmować Straż Nocną."
 
 [books/m21vilnia]
-$page_0 = "Friend Vilnia,\n\nTruly, 'tis most unusual a woman speaketh the Tenets of the Master Builder, but thou speakest them with fervour indeed. Time again, thy prophet Karras maketh arguments sound as stone. The Order to which I am devoted hast become a shadow of itself; preoccupied with tithe-collecting, and shunning innovation in craft.\n \nIndeed, the despicable attack on the Downtowne Temple last year was an affront to the Master Builder, and revealed most sharply the cracks in our foundation. Though we have become soft, and ill-equipped for warfare, I concur with thee our zealotry is spent best in production and worship. Thou speakest last of 'Children' forged to service these violent ends instead - hast thou further news of this?"
-$page_1 = "I am but a lowly priest, sequestered in a backwater foundry of menial product. Our Master Forger partakes of indiscretions at cost of both his duties, and his honour amongst those who learn of them - I should say half the pious in Dayport are privy. \n\nI know assuredly, the most devout of these pious are prepared to join thine order and, should I hear encouraging words from these faithful... I shall endeavour most swiftly to join you also.\n\nFor the Master Builder.\n\n-Father Bonifacius"
+$page_0 = "Przyjaciółko Vilnio,\n\nZaprawdę, rzadkoż się zdarza, by niewiasta głosiła Zasady Mistrza Budowniczego, atoli Ty głosisz je z wielkim zapałem. Raz po raz Twój prorok Karras przedstawia argumenty twarde jako kamień. Zakon, któremu się poświęciłem, stałże się cieniem samego siebie; zaprzątnięty zbieraniem dziesięciny y stroniący od nowinek w rzemiośle.\n \nZaiste, nikczemny atak na Świątynię w Śródmieściu roku zeszłego był zniewagą dla Mistrza Budowniczego y obnażył najdobitniej pęknięcia w naszym fundamencie. Choć zmiękliśmy y nie jesteśmy sposobni do wojny, zgadzam się z Tobą, iże naszą żarliwość najlepiej spożytkować w wytwórstwie y modlitwie. W ostatnim liście wspominasz o „Dzieciach” wykutych, by miast tego służyć owym brutalnym celom - czy masz o nich jakoweś dalsze wieści?"
+$page_1 = "Jam jest jeno skromnym kapłanem, zamkniętym w zapadłej odlewni pośledniego wyrobu. Nasz Mistrz Odlewnik dopuszcza się niegodziwości kosztem zarówno swych obowiązków, jako y swego honoru u tych, co się o nich dowiedzą - rzekłbym, iże połowa pobożnych w Dziennym Porcie o tym wie.\n\nWiem na pewno, iże najgorliwsi spośród owych pobożnych gotowi są przystąpić do Twego zakonu, a jeśli usłyszę od tych wiernych słowa zachęty... postaram się czym prędzej przystąpić doń również.\n\nDla Mistrza Budowniczego.\n\n-Ojciec Bonifacy"
 
 [books/m21watch]
-$page_0 = "Honest citizens,\n\nEach and every one of you has borne witness to our fair City's descent into unrest these past few years. With our benevolent Baron at war, the criminal element inside and outside our sturdy walls felt they were comfortably at home, far from scrutiny from our feeble police force. But no more!\n\nAs the newly appointed Sheriff, my difficult burden is to rid The City of the criminal scourge infesting its streets. As such, I appeal to your honour and sense of duty to join me in this endeavour by enlisting in the City Watch today at our numerous recruitment offices. All are welcome, men and women alike.\n\nSheriff Gorman Truart"
+$page_0 = "Uczciwi obywatele,\n\nKażdy z was był świadkiem, jak w ostatnich latach nasze piękne Miasto pogrąża się w niepokojach. Gdy nasz łaskawy Baron toczy wojnę, element przestępczy w naszych mocnych murach i poza nimi poczuł się jak u siebie, z dala od oczu naszej słabej policji. Ale dość tego!\n\nJako nowo mianowany Szeryf mam trudne zadanie: oczyścić Miasto z przestępczej zarazy, która opanowała jego ulice. Dlatego apeluję do waszego honoru i poczucia obowiązku, abyście wsparli mnie w tym przedsięwzięciu, wstępując już dziś do Straży Miejskiej w jednym z naszych licznych biur werbunkowych. Zapraszamy wszystkich, zarówno mężczyzn, jak i kobiety.\n\nSzeryf Gorman Truart"
 
 [books/m21wilbur]
 $page_0 = "WILBUR"
 
 [books/m21youths]
-$page_0 = "Local Youths - DESIST from your climbing! This is NOT the Gymnosia!!"
+$page_0 = "Miejscowa Młodzież - PRZESTAŃCIE się wspinać! To NIE jest Gimnazjon!!"
 
 [books/m22armory]
-$page_0 = "The person in charge of keeping an eye on the master key this week is Nimble Rat. He's been assigned to roof patrol, so go bother him if you need access.\n\n- Your captain"
+$page_0 = "Osobą odpowiedzialną za pilnowanie klucza głównego w tym tygodniu jest Zwinny Szczur. Przydzielono go do patrolu na dachach, więc jeśli potrzebujesz dostępu, idź jemu zawracać głowę.\n\n- Twój kapitan"
 
 [books/m22bird]
-$page_0 = "Capt. Morten, sir --\n\nI swear afore the gods, I did not pinch the beautiful necklace the sir obtained recently, no sir. 'Twas a bird! I saw it take off with the necklace with me own two eyes! Right through the window it flew!\n\nPlease, sir, I beg ye. I have never stolen anything in me whole life, and with me pay, why would I start now?\n\n- yer devoted guard Iwain, son of Iwain."
+$page_0 = "Kapitanie Mortenie, panie --\n\nPrzysięgam na bogów, nie zwędziłem tego pięknego naszyjnika, co go jaśnie pan niedawno zdobył, nie, panie. To był ptak! Na własne oczy widziałem, jak odlatuje z naszyjnikiem! Prosto przez okno wyfrunął!\n\nProszę, panie, błagam. Nigdy w życiu niczego nie ukradłem, a przy moim żołdzie czemu miałbym teraz zaczynać?\n\n- Pański oddany strażnik Iwain, syn Iwaina."
 
 [books/m22cavplaque]
-$page_0 = "                         Most Esteem'd Mercantile Emissary,\n                        Preservor of Transactible Inventory &\n                      Ward Tantamount of Lucre, Gold, Wares, \n                            Consumables, Consummatables,\n                              And Valuables Miscellaneous,\n\n          -=Rupert Frederick Edward-Smythe Theodorosus Cavendish=-\n                   Esq., M.D.R., Receptatus, Rescindus Et Farnhoffer"
+$page_0 = "                         Najczcigodniejszy Emisariusz Kupiecki,\n                       Strażnik Zapasów Transakcyjnych\n                      i Opiekun Wszelkiego Grosza, Złota, Towarów,\n                            Artykułów Spożywczych, Spożywalnych\n                              Oraz Kosztowności Rozmaitych,\n\n          -=Rupert Frederick Edward-Smythe Theodorosus Cavendish=-\n                   Esq., M.D.R., Receptatus, Rescindus Et Farnhoffer"
 
 [books/m22cook]
-$page_0 = "Cook,\n\nI am at a loss on how to make you understand the following: \n\nI. DO. NOT. WANT. TO. EAT. SOURPOMME. ANYMORE.\n\nNOT in jelly, NOR in a pie, NOR as syrup; I would recognize that atrocious vinegarish taste among a thousand, and it gives me rashes!\n\nI am not so devoid of intellect as to overlook the fact that this fruit grows in abundance on this island, and the inclusion of this wretched fruit in your preparations is to keep the treasury afloat but as a personnage of prestige, I demand"
-$page_1 = "quince, pears, sloes; I do not care! Bring them by boat, even! I am doubling the budget!"
+$page_0 = "Kucharzu,\n\nNie wiem już, jak sprawić, byś zrozumiał, co następuje: \n\nNIE. CHCĘ. JUŻ. JEŚĆ. KWAŚNOJABŁEK.\n\nANI w galarecie, ANI w cieście, ANI w syropie; rozpoznałbym ten okropny, octowy smak spośród tysiąca, a do tego dostaję od niego wysypki!\n\nNie jestem na tyle pozbawiony rozumu, by nie zauważyć, że ten owoc rośnie na wyspie w obfitości, a dodawanie tego podłego owocu do Twoich potraw ma sprawić, by skarbiec nie świecił pustkami, ale jako osoba o pewnym prestiżu żądam"
+$page_1 = "pigw, gruszek, tarniny; wszystko mi jedno! Nawet łodzią je sprowadź! Podwajam budżet!"
 
 [books/m22cultist]
-$page_0 = "As I stood on the sand, I could see them moving, crawling as myriad bugs across the froth of waves, while no one else seemed to notice it. \n\nThe reefs looked sharper than usual, and the sun seemed to have given the guano an inexplicable crimson hue, as if the island itself was bleeding. And then, there it was, standing on its coral throne, looking down at us as I felt the ocean all around me, and the salt began to burn my lungs. \n\nCarmine jewels, emerald flesh... for a moment, I could see their beauty and terror alike, before the water withdrew and the tide whisked me away from my dream. \n\n\n"
-$page_1 = "Mermetra. \nMermetra was the name. \nAnd it was the only name I have known since.\n"
+$page_0 = "Gdy stałem na piasku, widziałem, jak się poruszają, pełzając niczym niezliczone robactwo po pianie fal, choć zdawało się, że nikt inny tego nie dostrzega. \n\nRafy wyglądały na ostrzejsze niż zwykle, a słońce zdawało się nadawać guanu niewytłumaczalny karmazynowy odcień, jakby sama wyspa krwawiła. A potem tam było, stało na swym koralowym tronie i spoglądało na nas z góry, a ja czułem ocean wokół siebie i sól zaczęła palić mi płuca. \n\nKarminowe klejnoty, szmaragdowe ciało... przez chwilę widziałem zarówno ich piękno, jak i grozę, nim woda się cofnęła, a pływ wyrwał mnie ze snu. \n\n\n"
+$page_1 = "Mermetra. \nMermetra było to imię. \nI jedyne imię, jakie od tamtej pory znam.\n"
 
 [books/m22duchletter]
-$page_0 = "Peraine,\n\nI commend your discretion in keeping the man alive. Our Dear Mother has been fickle as of late - perhaps flesh from across the sea will be to Her taste.\n\nYou say that the port which conducted your repairs initially confronted you in force, but welcomed you in upon sight of treasure aboard? I expect his time in the pit has softened his resolve to keep quiet, but it doesn't take a swordsharp intellect to infer the link between our captive and these opportunists."
-$page_1 = "My initial suspicion was that his target was the Mirror itself, but if they only saw the precious metals, I think the truth is much simpler. Asure, the will of our Dear Mother was never threatened. I shall deal with him when I retrieve the Mirror at next neaptide.\n\n-- Duchess Thyellas"
+$page_0 = "Peraine,\n\nChwalę Twoją rozwagę, że zostawiłeś tego człowieka przy życiu. Nasza Droga Matka była ostatnio kapryśna - może ciało zza morza przypadnie Jej do gustu.\n\nPiszesz, że port, w którym przeprowadzono Wasze naprawy, początkowo wystąpił przeciw Wam siłą, lecz przyjął Was na widok skarbów na pokładzie? Spodziewam się, że pobyt w lochu osłabił jego postanowienie, by milczeć, ale nie trzeba bystrego jak brzytwa umysłu, by dostrzec związek między naszym jeńcem a tymi oportunistami."
+$page_1 = "Z początku podejrzewałam, że jego celem było samo Lustro, ale jeśli widzieli tylko kosztowne kruszce, prawda jest zapewne o wiele prostsza. Zaiste, wola naszej Drogiej Matki nigdy nie była zagrożona. Zajmę się nim, gdy podczas najbliższego pływu kwadraturowego odbiorę Lustro.\n\n-- Księżna Thyellas"
 
 [books/m22encode]
-$page_0 = "Magette,\n\nThe missive for Rogier is both highly sensitive and timely, and so yes - the encryption is of utmost importance. Ensure that Cavendish, in his wisdom, does not persist in using the cipher that was recently broken.\n\n                                  -GM"
+$page_0 = "Magette,\n\nWiadomość dla Rogiera jest zarówno wysoce poufna, jak i pilna, więc tak - szyfrowanie ma najwyższe znaczenie. Dopilnuj, by Cavendish w swojej mądrości nie upierał się przy szyfrze, który niedawno złamano.\n\n                                  -MG"
 
 [books/m22gilbert]
-$page_0 = "Sir,\n\n\nI have obtained new information regarding Gilbert Thyellas, the Duchess' brother.\n\nThere have been persistent rumours about the demise of the Duchess' husband, Ambrose. Both men were out hunting when fate struck. I have confirmed that their butler, that mute creep Niels, has uncovered evidence that Gilbert Thyellas murdered Ambrose.\n\nNiels has been inspecting the site for years, searching for something. Only now has he stopped,"
-$page_1 = "and I saw him depart with a blade he had not brought. It was hard to see, but it bore the Thyellas crest on its shaft. I do not believe Gilbert Thyellas is aware of the discovery.\n\nWe are fortunate that he does not head the family. Despite the carnage we know she has overseen, it seems the Duchess' brother is more dangerous still.\n\nIf you have news from the Exchange regarding my transfer home, please inform me in your reply.\n\n                  -- your faithful Rogier"
+$page_0 = "Panie,\n\n\nZdobyłem nowe informacje na temat Gilberta Thyellasa, brata księżnej.\n\nOd dawna krążą uporczywe plotki o śmierci męża księżnej, Ambrose'a. Do tragedii doszło, gdy obaj byli na polowaniu. Potwierdziłem, że ich kamerdyner, ten niemy dziwak Niels, odkrył dowody na to, że Gilbert Thyellas zamordował Ambrose'a.\n\nNiels od lat przeszukiwał to miejsce, czegoś szukając. Dopiero teraz przestał,"
+$page_1 = "a ja widziałem, jak odchodzi z ostrzem, którego nie przyniósł. Trudno było dojrzeć, ale na trzonie widniał herb Thyellasów. Nie sądzę, by Gilbert Thyellas wiedział o tym odkryciu.\n\nMamy szczęście, że to nie on stoi na czele rodu. Mimo rzezi, którą jak wiemy nadzorowała, wygląda na to, że brat księżnej jest jeszcze groźniejszy.\n\nJeśli masz wieści z Giełdy w sprawie mojego przeniesienia do domu, proszę, przekaż mi je w odpowiedzi.\n\n                  -- Twój wierny Rogier"
 
 [books/m22gmplaque]
-$page_0 = "-=GUILDMASTER=-"
+$page_0 = "-=MISTRZ GILDII=-"
 
 [books/m22guest]
-$page_0 = "Our voyage to retrieve our Dear Mother's relic granted us an unforeseen guest, one who dared defile Her with his unworthy touch. We are to keep him locked in the pit. As you did on the ship, waste neither time nor breath on him. Feed him scraps even the dog wouldn't eat. \n\nHer Ladyship has sent word and will inquire with him in person on the next neaptide. As such, stay sharp, sharper than you would when Gilbert storms through here frothing with bloodlust. He won't be coming this time, but if any of the guildsmen trespass again, I am told three more of us will be selected.\n\n- Your captain"
+$page_0 = "Nasza wyprawa po relikwię Drogiej Matki przyniosła nam nieoczekiwanego gościa, który śmiał Ją splugawić swym niegodnym dotykiem. Mamy go trzymać zamkniętego w lochu. Tak jak na statku, nie marnujcie na niego ani czasu, ani tchu. Karmcie go resztkami, których nawet pies by nie tknął. \n\nJaśnie pani przysłała wiadomość, że podczas najbliższego pływu kwadraturowego osobiście go przesłucha. Dlatego miejcie się na baczności, bardziej niż wtedy, gdy wpada tu Gilbert z pianą żądzy krwi na ustach. Tym razem nie przyjdzie, ale jeśli któryś z ludzi Gildii znów tu wtargnie, wybiorą podobno trzech kolejnych z nas.\n\n- Wasz kapitan"
 
 [books/m22housebreakers]
-$page_0 = "Lisbeth,\n\nI told you the Guildmaster likes me enough! I was able to case his abode without him noticing. You can tell he runs this place. His manor is full of shiny baubles he won't miss, while all we have are scraps! I know you're uneasy but that map is as complete as it'll ever be.\n\nI know how the secret signal he's set up for his spies works: once we light the pyre, his guard will open his manor's side gate. Then, we can just slip inside but we have to be cautious, the ruse probably won't work very long, if at all. Now, let's do this because our window is shrinking by the day!\n                                  - M."
+$page_0 = "Lisbeth,\n\nMówiłem Ci, że Mistrz Gildii wystarczająco mnie lubi! Udało mi się obejrzeć jego siedzibę tak, że niczego nie zauważył. Od razu widać, że to on tu rządzi. Jego rezydencja jest pełna błyskotek, których braku nawet nie zauważy, a my mamy tylko resztki! Wiem, że się denerwujesz, ale ta mapa jest najbardziej kompletna, jak tylko się da.\n\nWiem, jak działa tajny sygnał, który ustalił dla swoich szpiegów: kiedy zapalimy stos, jego straż otworzy boczną bramę rezydencji. Wtedy po prostu wślizgniemy się do środka, ale musimy uważać, podstęp pewnie nie zadziała długo, o ile w ogóle. No to do roboty, bo nasza szansa z każdym dniem się kurczy!\n                                  - M."
 
 [books/m22itch]
-$page_0 = "              MIRROR\n\nagain home so long alone gone far from \n      thyellas and DEAR MOTHER\n\nasure blessing of HER to gift again this treasure\n\n                   THE DAY is near so near \n     a sign of HER gift is this mirror \n         asure a gift for THE DAY\n  \n    best gift of THE DAY is when the hunger and itch stops but mirror is a gift of wonders"
+$page_0 = "              LUSTRO\n\nznów w domu tak długo samo daleko od \n      thyellasów i DROGIEJ MATKI\n\nzaiste błogosławieństwo JEJ by znów dać ten skarb\n\n                   DZIEŃ jest blisko tak blisko \n     znak JEJ daru to lustro \n         zaiste dar na DZIEŃ\n  \n    najlepszy dar DNIA to gdy głód i swędzenie ustaje ale lustro to dar cudów"
 
 [books/m22mines]
-$page_0 = "Iwain,\n\nI will be blunt, I simply don't care what the damp does to your lungs. I caught you stealing. It's only fair you're assigned to keeping watch on the mines.\n\nDo not take this punishment as an excuse to do nothing. Your task is important, for I suspect someone, or something, is using the mines to try and breach the manor via the well. Keep me informed of any suspicious activity. And if you encounter anyone who isn't of the Guild, don't engage. Find me first.\n\n                               - Morten"
+$page_0 = "Iwain,\n\nPowiem wprost: zupełnie mnie nie obchodzi, co wilgoć robi z Twoimi płucami. Przyłapałem Cię na kradzieży. To tylko sprawiedliwe, że przydzielono Cię do pilnowania kopalni.\n\nNie traktuj tej kary jako wymówki, by nic nie robić. Twoje zadanie jest ważne, bo podejrzewam, że ktoś albo coś korzysta z kopalni, by spróbować dostać się do rezydencji przez studnię. Informuj mnie o wszelkiej podejrzanej aktywności. A jeśli natkniesz się na kogoś spoza Gildii, nie wdawaj się w walkę. Najpierw znajdź mnie.\n\n                               - Morten"
 
 [books/m22mirror]
-$page_0 = "It remains circumstantial... but these details from Verreck, both caution and fervour from her men all at once, and the report from Rogier at last nearmoon... has the Duchess truly recovered the Thyellas handmirror?\n\nThe guards whisper tales of their cunning and conjury, and to a man our spies report new wrecks among the reefs littering the castle coastline. Much as I relish an explanation, the Exchange has a point - no hard evidence is forthcoming. Besides, if the mirror endows some mastery of the seas, and it has only just returned to the family... it is precisely a naturalistic explanation that is required for the wrecks.\n\n... one can dream, however... what a grand advantage for mercantile interests! A tool to guarantee the favour of wind and waves? No greater gift for a seafaring enterprise than that!"
+$page_0 = "To wciąż tylko poszlaki... ale te szczegóły od Verrecka, ostrożność i zapał jej ludzi naraz, i raport od Rogiera podczas ostatniego przybliżenia... czy księżna naprawdę odzyskała lusterko Thyellasów?\n\nStrażnicy szepczą opowieści o ich przebiegłości i czarach, a nasi szpiedzy co do jednego donoszą o nowych wrakach wśród raf usiewających wybrzeże przy zamku. Choć chętnie przyjąłbym jakieś wyjaśnienie, Giełda ma rację - twardych dowodów brak. Poza tym, jeśli lusterko daje jakąś władzę nad morzem, a dopiero co wróciło do rodu... to właśnie naturalne wyjaśnienie wraków jest nam potrzebne.\n\n... ale pomarzyć można... cóż za wielka przewaga dla interesów kupieckich! Narzędzie gwarantujące przychylność wiatru i fal? Nie ma większego daru dla przedsiębiorstwa żeglugowego!"
 
 [books/m22morten]
-$page_0 = "My dear man, I sympathise. We'd not be Captain and Guildmaster in arms together did I not share your sentiments. Allow me some explanation:\n\nTo our permeable wall - I consider it a honeypot. We know the flame signal is fallible, that makes it ideal for luring malefactors into an ambush! It is a signal for the men to be on their sharpest guard.\n\nTo our tolerance of the Thyellas cult... that one's not up to me. The Guild Exchange has been vociferous that it cannot be implicated in any proactive violence, unless we proffer hard proof that the souls and cargo lost at sea are her doing. Why else would I risk lads whose mettle was tested in spying and scoping her demesne?"
+$page_0 = "Mój drogi, rozumiem Cię. Nie bylibyśmy towarzyszami broni, Kapitan i Mistrz Gildii, gdybym nie podzielał Twoich odczuć. Pozwól, że coś wyjaśnię:\n\nCo do naszego dziurawego muru - uważam go za przynętę. Wiemy, że sygnał ogniowy jest zawodny, co czyni go idealnym do zwabiania złoczyńców w zasadzkę! To dla ludzi sygnał, by mieli się na baczności jak nigdy.\n\nCo do naszej tolerancji wobec kultu Thyellasów... to nie zależy ode mnie. Giełda Gildii stanowczo oświadczyła, że nie może mieć udziału w żadnej napaści, dopóki nie przedstawimy twardego dowodu, że to przez księżnę giną na morzu ludzie i przepadają ładunki. Czemu inaczej miałbym narażać chłopaków sprawdzonych w szpiegowaniu i przepatrywaniu jej włości?"
 
 [books/m22newmap]
-$page_0 = "New Map Added"
+$page_0 = "Dodano nową mapę"
 
 [books/m22report1]
-$page_0 = "Sir,\n\nMost assuredly did I spy the Duchess' cultists haunting the old prison leave on board a vessel under cover of darkness not two nights ago, and northbound. A skeleton crew, 'tis all that remains now.\n\nWhat their designs are, I do not know. But I know 'tis not the usual. Methinks 'tis a most peculiar expedition indeed this time. Be on the lookout for when they come back, faithfully.\n\n-- Verreck"
+$page_0 = "Panie,\n\nZaiste, nie dalej jak dwie noce temu widziałem, jak kultyści księżnej, co nawiedzają stare więzienie, odpływają pod osłoną ciemności na pokładzie statku, na północ. Ostała się jeno szczątkowa załoga.\n\nJakie mają zamiary, nie wiem. Lecz wiem, że to nie to, co zwykle. Zdaje mi się, że tym razem to wyprawa doprawdy osobliwa. Proszę wypatrywać ich powrotu. Z wiernym oddaniem,\n\n-- Verreck"
 
 [books/m22report2]
-$page_0 = "Sir,\n\nA whole forty-six days it took for them to return to the island. The pouring rain was not enough to mask their agitation for they brought something back with them from their journey, something they handle with utmost care. Most definitely not the usual.\n\nNot only a bauble also, oh no. They brought a gaunt stranger, bound in shackles. Not a sailor by the looks of him. Someone unknown to me. Another poor soul lost to rot in their cells methinks.\n\n-- Verreck"
+$page_0 = "Panie,\n\nCałe czterdzieści sześć dni zajął im powrót na wyspę. Ulewny deszcz nie zdołał ukryć ich wzburzenia, bo przywieźli coś ze sobą z podróży, coś, z czym obchodzą się z najwyższą ostrożnością. Zdecydowanie nie to, co zwykle.\n\nI nie tylko błyskotkę, o nie. Przywieźli wychudzonego obcego, zakutego w kajdany. Z wyglądu nie żeglarz. Ktoś mi nieznany. Kolejna biedna dusza, która zgnije w ich celach, zdaje mi się.\n\n-- Verreck"
 
 [books/m22security]
-$page_0 = "Sir,\n\nI am growing ever concerned with the presence of Thyellas cultists in the prison so close to our base of operations. You are surely aware of their raiding ships, ofttimes capturing Guild men at sea. There are rumours that they control the waves, and wreck our ships on a whim.\n\nI understand your reticence with engaging them directly. The Duchess' forces are no slouch, and this dreary island weakens us all. Though they keep to themselves, I am of the opinion that it is only a matter of time before they descend on the village and worse, on us, like vultures to carrion. No doubt the incident with Kirrin was their doing."
-$page_1 = "I must also protest the way you liaise with our spies. The old flame signal is too easy to misuse - that is expressly why it was changed. The fact that this new system was also decrypted is not a sign to return to former methods, but to revise the whole approach. These strange footprints we keep finding around the well, the sabotage at the Fool's Folly... It won't stop here. I formally request we find a better system.\n\n                               - Morten"
+$page_0 = "Panie,\n\nCoraz bardziej niepokoi mnie obecność kultystów Thyellasów w więzieniu tak blisko naszej bazy. Z pewnością wie Pan o ich statkach łupieżczych, które nierzadko porywają ludzi Gildii na morzu. Krążą plotki, że władają falami i rozbijają nasze statki, kiedy im się podoba.\n\nRozumiem Pańską niechęć do otwartej walki z nimi. Siły księżnej nie są byle jakie, a ta ponura wyspa osłabia nas wszystkich. Choć trzymają się na uboczu, jestem zdania, że to tylko kwestia czasu, nim spadną na wioskę, a co gorsza na nas, jak sępy na padlinę. Nie ma wątpliwości, że incydent z Kirrinem to ich sprawka."
+$page_1 = "Muszę też zaprotestować przeciw temu, jak porozumiewa się Pan z naszymi szpiegami. Stary sygnał ogniowy zbyt łatwo wykorzystać - właśnie dlatego go zmieniono. To, że nowy system również rozszyfrowano, nie jest powodem, by wracać do dawnych metod, lecz by przemyśleć całe podejście. Te dziwne ślady, które ciągle znajdujemy wokół studni, sabotaż w Szaleństwie Głupca... Na tym się nie skończy. Formalnie wnoszę o znalezienie lepszego systemu.\n\n                               - Morten"
 
 [books/m22shipping]
-$page_0 = "                  QUARTER SUMMARY-\nTHROVIA - 1/35\n   -Aromatics (remains popular among fishers despite cost?)\n   -Preserved Fruits (GM request)\n   -Fermented Drinks \n\nBLACKBROOK, & THE GEM OF THE WEST - 2/35\n   -FINAL shipment of machinery\n   -Industrial Lubricants\n              NOTE: War between these cities continues. \n                  No future exchange chartered."
+$page_0 = "                  ZESTAWIENIE KWARTALNE-\nTHROVIA - 1/35\n   -Wonności (wciąż popularne wśród rybaków mimo ceny?)\n   -Owoce w zaprawie (prośba MG)\n   -Napoje fermentowane \n\nMĘTNY RUCZAJ I KLEJNOT ZACHODU - 2/35\n   -OSTATNIA dostawa maszyn\n   -Smary przemysłowe\n              UWAGA: Wojna między tymi miastami trwa. \n                  Brak dalszej wymiany w planach."
 
 [books/m22spyinstructions]
-$page_0 = "ROGIER,\n\nTasks altered. GUILD EXCHANGE requires tangible evidence of THYELLAS foul play directed at merchant shipping. Wrecks ruled as FORCE MAJEURE despite proof of pattern. \n\nWritten correspondence among the family is best. If successful, The Exchange has approved your transfer off-island upon your return from THYELLAS CASTLE."
-$page_1 = "SECURITY CHANGES have been enacted:\n \nFORMER PROTOCOL RESTORED - signal me upon your return by lighting the Custom House tower. Guards will respect the original codeword.\nNEW MEETING POINT - The Fool's Folly has been compromised. I will meet you in the Manor study. No third-parties in future.\nDESTROY YOUR KEY - Morten will ensure the Manor side gate is opened when the tower is lit.\n\nBurn this message.\n\n-GM"
+$page_0 = "ROGIER,\n\nZadania zmienione. GIEŁDA GILDII wymaga namacalnych dowodów nieczystych zagrań THYELLASÓW wymierzonych w żeglugę kupiecką. Zatonięcia przypisano SILE WYŻSZEJ mimo dowodów na powtarzalność. \n\nNajlepsza będzie korespondencja w obrębie rodu. W razie powodzenia Giełda zatwierdziła Twoje przeniesienie z wyspy po powrocie z ZAMKU THYELLASÓW."
+$page_1 = "WPROWADZONO ZMIANY W ZABEZPIECZENIACH:\n \nPRZYWRÓCONO DAWNY PROTOKÓŁ - po powrocie daj mi znak, zapalając wieżę Komory Celnej. Straż uszanuje pierwotne hasło.\nNOWE MIEJSCE SPOTKAŃ - Szaleństwo Głupca jest spalone. Spotkamy się w gabinecie w rezydencji. Na przyszłość żadnych osób trzecich.\nZNISZCZ SWÓJ KLUCZ - Morten dopilnuje, by po zapaleniu wieży otwarto boczną bramę rezydencji.\n\nSpal tę wiadomość.\n\n-MG"
 
 [books/m23approach]
-$page_0 = "The air thickens palpably as The Day approaches. I had not yet learned of Her bounty 'pon its last arrival, and despite the encouragement and invitation of family Thyellas, I consider myself little more than an initiate. Yet even in my innocence I feel what those true Brothers of Bloodwater shriek of.\n\n'tis the quaintest tingle, like an itch, but an itch below the surface, and as The Day nears it seems no meal is proper to satiate me. A strangeness asure... but not an unpleasant one. I am awash with its allure, and gleefully so. Eventually I shall feel its fullness, as the adepts do, and partake of the pain.\n\nYet I notice the loneliness, the dwindling of guests, and frantic chatter that settles o'er the castle. \n\nThrough gestures and symbols, Niels assures me this is usual toward the advent of The Day... usual, perhaps, but a cause of disquiet all the same."
+$page_0 = "Powietrze gęstnieje wyczuwalnie, gdy zbliża się Dzień. Nie poznałem jeszcze Jej szczodrości przy jego ostatnim nadejściu i mimo zachęty i zaproszenia rodu Thyellasów uważam się za niewiele więcej niż nowicjusza. A jednak nawet w swej niewinności czuję to, o czym skrzeczą prawdziwi Bracia Krwawej Wody.\n\nTo najosobliwsze mrowienie, jak swędzenie, lecz swędzenie pod powierzchnią, a w miarę jak Dzień się zbliża, zdaje się, że żaden posiłek mnie nie syci. Dziwne to, zaiste... ale nie nieprzyjemne. Zalewa mnie jego urok, a ja radośnie mu się poddaję. W końcu poczuję jej pełnię, tak jak adepci, i wezmę udział w bólu.\n\nDostrzegam jednak samotność, ubywanie gości i gorączkowy gwar, który osiada nad zamkiem. \n\nZa pomocą gestów i symboli Niels zapewnia mnie, że to normalne przed nadejściem Dnia... normalne, być może, lecz mimo to niepokojące."
 
 [books/m23captain]
-$page_0 = "-=Captain's Quarters=-"
+$page_0 = "-=Kwatera kapitana=-"
 
 [books/m23captainletter]
-$page_0 = "Captain Sandro,\n     I am not oblivious to the men's desires. You know full well my passion for conquest and revulsion at filth, and so a double purpose is served, how true, in ejecting these mercantile impudents who intrude on Thyellas soil. \n\n     But my prerogative is secondary, you see? My sister is the head of the family, and Worthy of Mermetra. It is not, to my knowledge, Her will to assault the wretches - perhaps a perpetuity of screams and shipwrecks is more to Her delight, hmmm?"
-$page_1 = "     Think less of strategy, now, and attend to tactics at home. I'll have you patrol the castle, and in tandem shall we cover the entire grounds ourselves. The men are to remain in their usual routine.\n \n     However She opts to deal with him, that wretched gildmonger shan't hear another whisper of Thyellas kind from his spies.\n\n                                                    - Gilbert"
+$page_0 = "Kapitanie Sandro,\n     Nie jestem ślepy na pragnienia ludzi. Dobrze znasz moje zamiłowanie do podbojów i wstręt do brudu, toteż wypędzenie tych kupieckich zuchwalców, którzy wdzierają się na ziemię Thyellasów, służyłoby, a jakże, podwójnemu celowi. \n\n     Lecz moje prerogatywy są drugorzędne, rozumiesz? Moja siostra stoi na czele rodu i jest Godna Mermetry. O ile mi wiadomo, nie jest Jej wolą napadać na tych nędzników - być może nieustanne wrzaski i rozbite statki bardziej Ją radują, hmmm?"
+$page_1 = "     Myśl teraz mniej o strategii, a skup się na taktyce na miejscu. Każę Ci patrolować zamek, a razem obejmiemy sami cały teren. Ludzie mają trzymać się zwykłego rozkładu.\n \n     Jakkolwiek Ona zechce się z nim rozprawić, ten nędzny gildiowy handlarzyna nie usłyszy od swoich szpiegów ani szeptu więcej o rodzie Thyellasów.\n\n                                                    - Gilbert"
 
 [books/m23children]
-$page_0 = "   -=Rhaal & Sinesse=-\nDearest of The Duchess"
+$page_0 = "   -=Rhaal i Sinesse=-\nNajdrożsi księżnej"
 
 [books/m23duchess]
-$page_0 = "The cost has become too great. Every day I curse the filthy bloodpact Wrenkarr made.\n\n     I have become convinced that all the aspects of MER which appear as fertile and life-giving are but destruction draped in a skin facade. The reefs recede, the shore erodes, and every minute leading up to The Day washes out with nothing to show for it.\n\n     Besides us, there are none Worthy left to give. Only Rhaal, Sinesse, and I remain. Were I to offer myself, as my own mother did, they will find themselves in my position when The Day returns.\n\n     The cycle must be broken. I have spent every moment since my mother's Day undoing Sithic's Folly, and at long last, we have recovered the mirror. Our birthright. It was Her greatest gift to us... it must be a worthy sacrifice, even if only once."
-$page_1 = "I'll entrust the key to the family tomb with the children, and traverse the Upper Threshold tonight. The mirror has not passed below since the cobras took charge... their bloodthirst and conniving only worsens as centuries ebb and flow. If my fears come to pass, they cannot learn of the tomb entrance.\n\n     The depth of Mermetra's bounty to Thyellas has been fathomless, and so too my devotion in return. The island is awash with Her presence, moreso even than those First Days of Bloodwater. My regret is profound... but my service has been fruitful. \n\nShe cannot rebuff me."
+$page_0 = "Cena stała się zbyt wysoka. Każdego dnia przeklinam plugawy pakt krwi, który zawarł Wrenkarr.\n\n     Nabrałam przekonania, że wszystkie oblicza MER, które jawią się jako płodne i życiodajne, są jedynie zniszczeniem skrytym pod pozorem skóry. Rafy cofają się, brzeg się kruszy, a każda minuta przed Dniem przepada, nie zostawiając nic po sobie.\n\n     Poza nami nie ma już Godnych, których można by oddać. Zostaliśmy tylko Rhaal, Sinesse i ja. Gdybym ofiarowała samą siebie, jak uczyniła moja matka, oni znaleźliby się w moim położeniu, gdy Dzień powróci.\n\n     Ten krąg musi zostać przerwany. Każdą chwilę od Dnia mojej matki poświęciłam naprawianiu Szaleństwa Sithica i wreszcie odzyskaliśmy Lustro. Nasze dziedzictwo. Było Jej największym darem dla nas... musi być godną ofiarą, choćby tylko raz."
+$page_1 = "Klucz do rodzinnego grobowca powierzę dzieciom, a dziś w nocy przejdę przez Górny Próg. Lustro nie schodziło w dół, odkąd władzę objęły kobry... ich żądza krwi i knowania tylko narastają wraz z przypływami i odpływami stuleci. Jeśli moje obawy się spełnią, nie mogą dowiedzieć się o wejściu do grobowca.\n\n     Bezmiar szczodrości Mermetry wobec Thyellasów był niezgłębiony, podobnie jak moje oddanie w zamian. Wyspę przepełnia Jej obecność, bardziej nawet niż w Pierwszych Dniach Krwawej Wody. Żal mój jest głęboki... lecz moja służba przyniosła owoce. \n\nOna nie może mnie odtrącić."
 
 [books/m23duchplaque]
-$page_0 = "Duchess, and Her Beloved"
+$page_0 = "Księżna i Jej Ukochany"
 
 [books/m23guestlog]
-$page_0 = "2/24/35\n\nWe have departed Blackbrook for a diplomatic voyage to Cyric. The weather is agreeable, with a strong breeze that should carry us for at least a few days. The ocean is calm so far, and the sailors seem happy to be at sea again. I cannot say I enjoy the high seas as much as they do, if my empty stomach is any indication...\n\n\n\n3/10/35\n\nI am starting very much to long for land. I cannot fathom how one can find solace in the tumultuous waters with an empty horizon, sometimes dotted with the odd cloud here and there. The weather has been good the entire time so far, thankfully."
-$page_1 = "3/12/35\n\nThings have suddenly taken a turn for the worse. A dreadful storm swiftly appeared after almost two weeks of peace. Waves as high as the highest mast with whirlwinds of furious waters. I thought they were a legend, but I saw them with my own eyes.\n\nThe ship has already suffered extensive damage and is taking water. I fear I may never return.\n3/13/35\n\nThe ship has been destroyed by the terrible storm, along with a hundred souls. After drifting for a day, it smashed against the sharpest reefs I have ever seen. None survived except a few dozen including Pascal, my page, and my guard Aloysius. The captain of the ship is gone, and we are in unknown territory.\n\nIt is my hope that we may find this land inhabited."
-$page_2 = "3/17/35\n\nIt is as if the gods themselves led me to Duchess Thyellas. We marched through this dreary island's wilderness for days until we found the path to her castle.\n\nShe is a most gracious host, having granted us shelter and succor amidst all these hardships. Her company is quite peculiar, but I am too famished to care.\n\nHopefully we can find our way back to Blackbrook. I have overheard one of her men talk about a nearby seaside village that houses a shipping company. Surely they can lend us one of their ships, for a fee."
+$page_0 = "2/24/35\n\nWypłynęliśmy z Mętnego Ruczaju w dyplomatyczną podróż do Cyriku. Pogoda jest przyjemna, a silna bryza powinna nieść nas co najmniej przez kilka dni. Ocean jak dotąd jest spokojny, a marynarze wydają się zadowoleni, że znów są na morzu. Nie mogę powiedzieć, bym cieszył się pełnym morzem tak jak oni, jeśli mój pusty żołądek może tu być jakąś wskazówką...\n\n\n\n3/10/35\n\nZaczynam bardzo tęsknić za lądem. Nie pojmuję, jak można znajdować ukojenie na burzliwych wodach z pustym horyzontem, na którym tu i ówdzie pojawi się najwyżej jakaś chmura. Na szczęście pogoda przez cały czas jest dobra."
+$page_1 = "3/12/35\n\nSprawy nagle przybrały gorszy obrót. Po niemal dwóch tygodniach spokoju szybko nadciągnął straszliwy sztorm. Fale wysokie jak najwyższy maszt i wiry wściekłych wód. Myślałem, że to legenda, ale widziałem je na własne oczy.\n\nStatek odniósł już poważne uszkodzenia i nabiera wody. Obawiam się, że mogę nigdy nie wrócić.\n3/13/35\n\nStraszliwy sztorm zniszczył statek, a wraz z nim sto dusz. Po dniu dryfowania rozbił się o najostrzejsze rafy, jakie kiedykolwiek widziałem. Nie przeżył nikt prócz kilkudziesięciu osób, w tym Pascala, mojego pazia, i mojego strażnika Aloysiusa. Kapitana statku nie ma, a my jesteśmy na nieznanym terytorium.\n\nMam nadzieję, że ta ziemia jest zamieszkana."
+$page_2 = "3/17/35\n\nZupełnie jakby sami bogowie zaprowadzili mnie do księżnej Thyellas. Całymi dniami maszerowaliśmy przez dzicz tej ponurej wyspy, aż znaleźliśmy ścieżkę do jej zamku.\n\nJest najłaskawszą gospodynią, użyczyła nam schronienia i wsparcia pośród wszystkich tych trudów. Jej towarzystwo jest dość osobliwe, ale jestem zbyt wygłodzony, by się tym przejmować.\n\nMam nadzieję, że uda nam się wrócić do Mętnego Ruczaju. Podsłuchałem, jak jeden z jej ludzi mówił o pobliskiej nadmorskiej wiosce, w której mieści się kompania żeglugowa. Z pewnością użyczą nam jednego ze swoich statków, za opłatą."
 
 [books/m23husband]
-$page_0 = "Brother --\n     Two months have passed since the death of my beloved Ambrose. Sinesse is too young to understand, but Rhaal remains devastated - he loved his father intensely. I confess my heart is in shambles, though my mind refuses to countenance your report of his fall. He knew this island like the back of his hand, and this glade was his favourite.\n\n     I expect you to walk me through these fateful events again, and at length. I must understand what happened to him, Gilbert. An elder boar, whose tracks had somehow eluded you, was enough to unbalance him... and a fatal impact to his head ensued? He was not so inexperienced a hunter as to become unstuck in this way.\n\nThere is surely some detail I am missing. Will you please?"
+$page_0 = "Bracie --\n     Minęły dwa miesiące od śmierci mojego ukochanego Ambrose'a. Sinesse jest zbyt mała, by to zrozumieć, ale Rhaal wciąż jest zdruzgotany - bardzo kochał ojca. Wyznaję, że moje serce jest w strzępach, choć rozum nie chce przyjąć Twojej relacji o jego upadku. Znał tę wyspę jak własną kieszeń, a ta polana była jego ulubioną.\n\n     Oczekuję, że jeszcze raz opowiesz mi szczegółowo o tych tragicznych wydarzeniach. Muszę zrozumieć, co mu się stało, Gilbercie. Stary odyniec, którego tropy jakimś cudem Ci umknęły, wystarczył, by stracił równowagę... a potem nastąpiło śmiertelne uderzenie w głowę? Nie był aż tak niedoświadczonym myśliwym, by coś takiego go zgubiło.\n\nNa pewno umyka mi jakiś szczegół. Czy zechcesz mi to wyjaśnić?"
 
 [books/m23niels]
-$page_0 = "Niels,\n\n     I am well aware you have my sister's 'ear', but I will not tolerate receiving orders from you. If my dear sister wishes to inform me of matters, I expect her to do it afore me, in person, not through scribbled correspondence waved around by the mute help.\n\n     You have begun to irritate me greatly, Niels. Do not forget your place. I needn't wax lyric of my bloodlust, you know of it first-hand... though not yet so directly as you knew it from my late father, wouldn't you agree? \nI'll do far more than cutting out your tongue if you continue this obsequious attempt to drive a wedge between my sister and I.\n\n"
-$page_1 = "     Treat this both as your only warning and, as our apparent middleman, a request that I speak with her urgently. Hand this scrap to her yourself if you like - best that siblings be on the same page about all things, hmmm?\n\n                                                        - Gilbert"
+$page_0 = "Niels,\n\n     Doskonale wiem, że moja siostra daje Ci „posłuch”, ale nie zamierzam przyjmować od Ciebie rozkazów. Jeśli moja droga siostra chce mnie o czymś poinformować, oczekuję, że uczyni to przede mną, osobiście, a nie przez nabazgrane liściki, którymi wymachuje niemy sługa.\n\n     Zaczynasz mnie bardzo irytować, Niels. Nie zapominaj, gdzie Twoje miejsce. Nie muszę rozwodzić się nad moją żądzą krwi, znasz ją z pierwszej ręki... choć jeszcze nie tak bezpośrednio, jak znałeś ją od mojego świętej pamięci ojca, nieprawdaż? \nZrobię znacznie więcej niż wycięcie Ci języka, jeśli nie przestaniesz tych służalczych prób wbijania klina między mnie a moją siostrę.\n\n"
+$page_1 = "     Potraktuj to zarówno jako jedyne ostrzeżenie, jak i, skoro jesteś najwyraźniej naszym pośrednikiem, prośbę o pilną rozmowę z nią. Możesz jej sam wręczyć ten świstek, jeśli chcesz - najlepiej, żeby rodzeństwo we wszystkim się zgadzało, hmmm?\n\n                                                        - Gilbert"
 
 [books/m23niels2]
-$page_0 = "Dear Niels --\n\nThe guests MER has brought us must not be disturbed in any way. Write the captain to remind him that should anything befall them, he will be held accountable.\n\nI thank you for keeping me informed of my brother's actions. He has grown restless, and so have I. The situation I find myself in is most aggravating without having to deal with his foul disposition.\n\nHowever, rest assured nothing will happen to you under my watch. It is MER's will that you serve Her. He has no say in this matter, no matter how loud he howls.\n                                               --Your Duchess\n"
+$page_0 = "Drogi Nielsie --\n\nGości, których przywiodła nam MER, nie wolno w żaden sposób niepokoić. Napisz do kapitana i przypomnij mu, że jeśli cokolwiek im się stanie, to on poniesie odpowiedzialność.\n\nDziękuję, że informujesz mnie o poczynaniach mojego brata. Stał się niespokojny, podobnie jak ja. Położenie, w jakim się znajduję, jest wystarczająco przykre i bez jego podłego usposobienia.\n\nBądź jednak pewien, że pod moją pieczą nic Ci się nie stanie. Wolą MER jest, abyś Jej służył. On nie ma w tej sprawie nic do powiedzenia, choćby nie wiem jak głośno wył.\n                                               --Twoja Księżna\n"
 
 [books/m23orders]
-$page_0 = "Men --\n\nIt is of the utmost importance our Lady's guests are undisturbed during their stay. Keep an eye on them, but do not approach them closely and do not speak to them. \n\nOur Lady has offered them the Guest Tower. No one is to enter the uppermost floor unless told otherwise.\n\nBe also on your guard, for something is afoot. Movement has been detected around the castle during the night lately. I will not tolerate any more lapses in security.\n                       -- Captain of the Guard"
+$page_0 = "Ludzie --\n\nNajważniejsze jest, by goście naszej Pani nie byli niepokojeni podczas pobytu. Miejcie ich na oku, ale nie podchodźcie do nich blisko i nie rozmawiajcie z nimi. \n\nNasza Pani oddała im Wieżę Gościnną. Nikt nie ma wstępu na najwyższe piętro bez wyraźnego polecenia.\n\nBądźcie też czujni, bo coś się święci. Ostatnio nocą wokół zamku wykryto jakiś ruch. Nie będę dłużej tolerował żadnych zaniedbań w ochronie.\n                       -- Kapitan straży"
 
 [books/m23prisoner]
-$page_0 = "     Milady,\n\nAm but a sliver away a confirmation of the prisoner's provenance. Asure the Guildmaster. A discussion to be had in such a case on his future - your brother thirsts without relent, and without release he will direct his rampaging towards me.\n\nForgive please, the enthusiasm of the men in bringing the fellow's death. He was of island breed, and as such a taste for MER's delight. I will ensure a penalty appropriate to salve Her deprivation. At so close atime to The Day, they ought take more care not to offend Her.\n                                   --Niels"
+$page_0 = "     Pani,\n\nJeno włos dzieli od potwierdzenia pochodzenia więźnia. Zaiste Mistrz Gildii. Rozmowa trzeba w takim razie o jego przyszłości - brat Twój krwi łaknie bez ustanku, a bez ujścia skieruje swą furię na mnie.\n\nWybacz proszę zapał ludzi, co przynieśli śmierć temu człowiekowi. Był z wyspy rodu, przeto smakiem na rozkosz MER. Dopilnuję kary stosownej, by ukoić Jej stratę. Tak blisko czas Dnia, winni bardziej baczyć, by Jej nie urazić.\n                                   --Niels"
 
 [books/m23ships]
-$page_0 = "     Is there any refinement more subtle, more precise, than the crash of roiling ocean and buckling of rigid oak pierced by a shrieking wail? I had feared the better vantage of this window would place me a touch above the sounds, but oh no, no no no - the cries of terror rise yet to me here. \n\n     As their screams, so too the wind and waves carry the silent song of MER. It seems not to matter how many we enchant and beguile ashore, the deepest delight She takes in our offerings are always those ocean-borne, and wrecked upon the reefs. She may care naught for the prelude we enact... but personally? The finest treat for me is the charade of hospitality and kindness we extend. The sincerity of relief and reassurance they exhibit has no equal in its taste."
-$page_1 = "     The gaudy fool we've ensnared in our most luxuriant tower is prime among the herd, the way he babbled and stammered a hymn of salvation in our honour... \n\n     In light of my own pleasure, I am devising a fresh hypothesis, perchance, that it is not Her preference so much for purity of island blood... but an unwillingness to submit that delights Her. \n\n     Perhaps, then, we learn at last the true reason I am called Unworthy, overcast by my dear sister and her spawn - I desire our Dear Mother of The Deep too greatly."
+$page_0 = "     Czyż istnieje wyrafinowanie subtelniejsze, precyzyjniejsze niż huk kipiącego oceanu i trzask sztywnego dębu przeszytego przenikliwym zawodzeniem? Obawiałem się, że lepszy widok z tego okna umieści mnie odrobinę ponad tymi dźwiękami, ale o nie, nie nie nie - krzyki przerażenia wznoszą się aż do mnie. \n\n     Tak jak ich wrzaski, tak i wiatr i fale niosą milczącą pieśń MER. Zdaje się, że nieważne, ilu zaczarujemy i zwabimy na ląd, najgłębszą rozkosz sprawiają Jej zawsze te nasze ofiary, które przynosi ocean i które rozbijają się o rafy. Może Ją nic nie obchodzić preludium, które odgrywamy... lecz mnie osobiście? Najwspanialszym przysmakiem jest dla mnie ta maskarada gościnności i życzliwości, którą przed nimi odgrywamy. Nic nie smakuje tak jak ich szczera ulga i odzyskana otucha."
+$page_1 = "     Ten krzykliwy głupiec, którego usidliliśmy w naszej najbardziej wystawnej wieży, to najprzedniejsza sztuka w stadzie, jak on bełkotał i jąkał hymn ocalenia na naszą cześć... \n\n     W świetle mojej własnej przyjemności obmyślam nową hipotezę, być może, że to nie tyle czystość wyspiarskiej krwi Ją raduje... ile niechęć do uległości. \n\n     Być może więc wreszcie poznajemy prawdziwy powód, dla którego zwą mnie Niegodnym, przyćmionym przez moją drogą siostrę i jej pomiot - zbyt mocno pożądam naszej Drogiej Matki z Głębin."
 
 [books/m23skin]
-$page_0 = "          Couldnt wait\n           COULDNT\n\n\nneeeds   as taste soft skin touched of waves\n      sweats of fear tastes\n\nnear is THE DAY itch and itccch s cant strop itch til DAY comes"
+$page_0 = "          Niemogłem czekać\n           NIEMOGŁEM\n\n\npotrzeeebuje   smak miękka skóra dotkneły fale\n      pot strachu smakuje\n\nblisko DZIEŃ swędzi i swęęędzi nie da sie przetsać swędzi aż DZIEŃ przydzie"
 
 [books/m23sword]
-$page_0 = "Sandro, Bloodbrother,\n\nI bring bad tidings. Recall you the stranger that boarded my ship and dared lay his corrupt fingers on our Ladyship's handmirror? The snake was to be sacrificed to Her sacred waters, but he has managed to escape our Dear Mother's grasp.\n\nCurious amore was his blade, evidently enchanted with foul magicks. Like the rest of his belongings, it had been confined to the armoury. But as we did inventory a day after his imprisonment, it had vanished. Gone during the night, with Nimble Rat assuring me no one came to him to retrieve the key."
-$page_1 = "I feel this sorcerer is a dangerous one. No doubt he has conjured some dark spell to retrieve his sword, and used it to break free of Her prison. We underestimated his guile.\n\nWhile I scour the island in search of this foe, I urge you to be vigilant and protect our Ladyship and our Dear Mother with all your heart. We must be resilient.\n\n- Peraine"
+$page_0 = "Sandro, Bracie Krwi,\n\nPrzynoszę złe wieści. Pamiętasz obcego, który wszedł na pokład mojego statku i śmiał położyć swe plugawe palce na Lustrze naszej Jaśnie Pani? Tego węża mieliśmy złożyć w ofierze Jej świętym wodom, lecz zdołał wymknąć się z uścisku naszej Drogiej Matki.\n\nOsobliwe zaiste było jego ostrze, najwyraźniej zaklęte plugawą magią. Jak resztę jego rzeczy, zamknięto je w zbrojowni. Lecz gdy dzień po jego uwięzieniu zrobiliśmy spis, już go nie było. Zniknęło w nocy, a Zwinny Szczur zapewnia mnie, że nikt nie przychodził do niego po klucz."
+$page_1 = "Czuję, że ten czarownik jest niebezpieczny. Bez wątpienia rzucił jakieś mroczne zaklęcie, by odzyskać swój miecz, i użył go, by wyrwać się z Jej więzienia. Nie doceniliśmy jego przebiegłości.\n\nPodczas gdy ja przeczesuję wyspę w poszukiwaniu tego wroga, wzywam Cię, byś był czujny i z całego serca chronił naszą Jaśnie Panią i naszą Drogą Matkę. Musimy wytrwać.\n\n- Peraine"
 
 [books/m23tip]
-$page_0 = "I've heard naught from the last man I had at Thyellas Castle for some nights - latest from him concerned the arrival of stragglers from yet another shipwreck in the reefs. Wasn't one of ours this time.\n\nPrior reports bear out a worrying pattern: whenever the Castle hosts unexpected guests, the Duchess' elusive brother starts prowling the grounds. Best keep shy of him, word is he's a dangerous fellow."
+$page_0 = "Od kilku nocy nie mam żadnych wieści od ostatniego człowieka, którego miałem w Zamku Thyellasów - jego ostatnia wiadomość dotyczyła przybycia rozbitków z kolejnego wraku na rafach. Tym razem nie był to żaden z naszych statków.\n\nWcześniejsze raporty potwierdzają niepokojącą prawidłowość: ilekroć w Zamku goszczą niespodziewani goście, nieuchwytny brat księżnej zaczyna krążyć po terenie. Lepiej trzymaj się od niego z daleka, podobno to niebezpieczny człowiek."
 
 [books/m23tokids]
-$page_0 = "    Darlings,\nMama has something special to do. Should you not see me before the week's end, bring this key to Niels. You won't need to go to the tombs with him, but if he takes the men, be sure to have Renath and Syrric stay here with you.\n\nThough I trust my actions have shown my devotion, I have seldom had the chance to express how dear you both are to me. Since Papa left us, nothing across the furthest waters has meant so much to me as you. I see colour and spirit whenever our dalliances bring us together.\n\nI love you both unto boundless depths. \nMay your seas be ever still.             --Mama"
+$page_0 = "    Kochani,\nMama ma do zrobienia coś wyjątkowego. Jeśli nie zobaczycie mnie przed końcem tygodnia, zanieście ten klucz Nielsowi. Nie będziecie musieli iść z nim do grobowców, ale jeśli zabierze ze sobą ludzi, dopilnujcie, żeby Renath i Syrric zostali tu z Wami.\n\nChoć ufam, że moje czyny dowiodły mojego oddania, rzadko miałam okazję wyrazić, jak bardzo jesteście mi oboje drodzy. Odkąd Tata nas opuścił, nic na najdalszych wodach nie znaczyło dla mnie tyle co Wy. Ilekroć bawimy się razem, świat nabiera dla mnie barw i życia.\n\nKocham Was oboje aż po bezkresne głębiny. \nNiech Wasze morza zawsze będą spokojne.             --Mama"
 
 [books/m23torture]
-$page_0 = "First day -\n\nWretch caught prowling the castle grounds is island bred. Our Dear Mother hungers.\n\nFingernails torn off. Nothing tangible yet.\n\nTwo fingers severed. He still won't talk. He'll sleep it off in the pit.\n\n\n\n\nSecond day - \n\nLeft hand severed. Delirious. Nothing but babble. Mother is upset. Next hand.\n\nSat on the spike chair. Divulged the location of a report meant for Guild cronies and their Master. \n\nRetrieved report. Made a mess. Captain Sandro was angry, but when he read the report, his eyes gleamed like stars."
+$page_0 = "Dzień pierwszy -\n\nNędznik przyłapany na krążeniu po terenie zamku jest z wyspy. Nasza Droga Matka łaknie.\n\nZerwano paznokcie. Na razie nic konkretnego.\n\nOdcięto dwa palce. Wciąż nie mówi. Odeśpi to w lochu.\n\n\n\n\nDzień drugi - \n\nOdcięto lewą dłoń. Majaczy. Sam bełkot. Matka jest niezadowolona. Następna dłoń.\n\nPosadzony na kolczastym krześle. Wyjawił, gdzie jest raport przeznaczony dla kumpli z Gildii i ich Mistrza. \n\nOdzyskano raport. Zrobił się bałagan. Kapitan Sandro był zły, ale kiedy przeczytał raport, oczy zabłysły mu jak gwiazdy."
 
 [books/m24chzo]
 $page_0 = "SUBSOLACRUM AE CHZO"
 
 [books/m24deadfirst]
-$page_0 = "                             -=Iradic Thyellas=-\n                            --==FIRST GIVEN==--\n\n            NO FOULER MISUSE OF WATER THAN TEARS, \n                         AND NONE ERE DROPPED.\n      THE FATHER TRADES HIS FIRSTBORN FOR MIGHT ETERNAL"
+$page_0 = "                             -=Iradic Thyellas=-\n                            --==PIERWSZY ODDANY==--\n\n            NIE MASZ PLUGAWSZEGO MARNOTRAWSTWA WODY NAD ŁZY,\n                       I ŻADNA NIGDY NIE SPADŁA.\n      OJCIEC ODDAJE PIERWORODNEGO W ZAMIAN ZA MOC WIEKUISTĄ"
 
 [books/m24father]
-$page_0 = "                          -=Wrenkarr Thyellas=-\n                            --==PACTMAKER==--\n\nWATER OF LIFE WITHDRAWN DROP BY DROP, AN CARCASS\n         ALL LEFT, DEVOURED... AN OFFER BEST MADE"
+$page_0 = "                          -=Wrenkarr Thyellas=-\n                           --==TWÓRCA PAKTU==--\n\nWODA ŻYCIA UTOCZONA KROPLA PO KROPLI, JENO TRUCHŁO\n         OSTAŁO, POŻARTE... OFIARA NAJGODNIEJ ZŁOŻONA"
 
 [books/m24girl]
-$page_0 = "                         As she left us,\n                              in comfort rest forever\n                                   dearest Lysha"
+$page_0 = "                         Jako nas opuściła,\n                              niech spoczywa w ukojeniu na wieki\n                                   najdroższa Lysha"
 
 [books/m24incant]
-$page_0 = "                         TE TEMPEST THATH FLOWS ABOVE,\n                        AND THATH FURY FLOW BENEATHE,\nOUR HONOUR HAVE THATH CALMING SALVE OF WATER FLOWS BETWEEN"
+$page_0 = "                         NAWAŁNICA, CO W GÓRZE PŁYNIE,\n                        I FURYJA, CO W DOLE PŁYNIE,\nCZEŚĆ NASZA MA KOJĄCY BALSAM WÓD, CO POMIĘDZY PŁYNIE"
 
 [books/m24pass]
-$page_0 = " =X= THE UNWORTHY PASS WITHOUT =X=\n      =I= THE WORTHY PASS WITHIN =I="
+$page_0 = " =X= NIEGODNI NIECHAJ MIJAJĄ =X=\n      =I= GODNI NIECHAJ WSTĘPUJĄ =I="
 
 [books/m24rebuttal]
-$page_0 = "      Estem'd MEYSR,\nPresumant te lecture me on obligata and duties to ARCHTURXH -He Who Beholds-. !! Fourtin generations ascended afore mytime have rendered Service and Good Faith in liege of -Those Who-. I undertake penaltation of the martial caste at my discretion, and afear not the calamata bespoke by our current Prophess. My alchemeysrs assure me of her overestimations of 'cobrademon deceit' and afire of their treachre. Their faculties shallant contemplate usurp ere thousand years transpire.\n\n\n        --EMERIS Vyx\n               Pietyr Unto -He Who Beholds-"
+$page_0 = "      Szacown' MEYSR,\nŚmiesz mie pouczać o obligatach i powinnościach wobec ARCHTURXH -Tego Który Patrzy-. !! Cztyrnaście pokoleń wyniesionych przed mym czasem oddawało Służbę i Dobrą Wiarę w hołdzie -Tym Którzy-. Pokarania kasty wojennej podejmuję się wedle uznania mego i nie lękam się kalamit, które wieszczy nasza obecna Prorokini. Alchemeysrzy moi zaręczają mie, iże przecenia ona „podstęp kobrodemonów” i ogień ich zdrady. Rozum ich nie zamyśli uzurpacyi, nim tysiąc lat przeminie.\n\n\n        --EMERIS Vyx\n               Pietyr Ku -Temu Który Patrzy-"
 
 [books/m24sacrifice]
-$page_0 = "                      -=MOURN WHITE=-\n                     --==HEEL WATER==--\n\nFOR PROSPER EVERMORE, THE DEAD OF THYELLAS\n       SWEET GIFT OF MER TO FEAST THEIR SKIN"
+$page_0 = "                      -=OPŁAKUJ BIEL=-\n                     --==UKORZ WODĘ==--\n\nNIECHAJ NA WIEKI KWITNĄ UMARLI Z THYELLAS,\n       ICH SKÓRA SŁODKIM DAREM, BY MER SIĘ SYCIŁA"
 
 [books/m24sacrifice2]
-$page_0 = "                     -=BLEED PURE=-\n                   --==REAP EONS==--\n\nBEHOLD -THOSE WHO-, THEIR BLOOD ALONE\n  WERE GIFT ENOUGH TO SATE MERMETRA"
+$page_0 = "                     -=KRWAW NIESKALANIE=-\n                    --==ŻNIJ EONY==--\n\nOTO -CI KTÓRZY-, SAMA JENO ICH KREW\n  STARCZYŁA ZA OFIARĘ, BY NASYCIĆ MERMETRĘ"
 
 [books/m24sermon]
 $page_0 = "               =SHYTDR SHYTRD SHYRTD= \n                YLLTHR CRAY NST COBRA"
 
 [books/m24soldiers]
-$page_0 = "      EMERIS Vyx,\n\nYour chastisment of the martial caste discurs them. Your duties undertook on behalf of ARCHTURXH -He Who Beholds-, musant envigor their fires toward the water of MER. Attime now the cobrademons fester in the temple of MER below: Prophess Gllyn portends a fire greater still from them. We oughtant encor the samesuch flame from our own defenders attime this peril.\n\n\n        --MEYSR Rollan\n               Adminatra For -He Who Beholds-"
+$page_0 = "      EMERIS Vyx,\n\nKarceniem Twym odbierasz ducha kaście wojennej. Powinności Twoje, podjęte w imieniu ARCHTURXH -Tego Który Patrzy-, nie mogą rozniecać ich ogniów ku wodzie MER. Natenczas kobrodemony jątrzą się w świątyni MER poniżej: Prorokini Gllyn wieszczy od nich ogień jeszcze większy. Nie winniśmy ściągać na się takowegoż płomienia od własnych obrońców w czas tej grozy.\n\n\n        --MEYSR Rollan\n               Adminatra Dla -Tego Który Patrzy-"
 
 [books/m24unwilling]
-$page_0 = "                          -=Sithic Thyellas=-\n                         --==REPUGNANT==--\n\n       SCRAMBLED FOR LIFE, THRUST ASIDE POWER,\n            CAST THE MIRROR BEYOND THE SEAS,\n    NO SWEETER TASTE FOR MER THAN THE UNWILLING"
+$page_0 = "                          -=Sithic Thyellas=-\n                         --==OBMIERZŁY==--\n\n       SZARPAŁ SIĘ O ŻYCIE, ODTRĄCIŁ MOC,\n            CISNĄŁ LUSTRO ZA MORZA,\n    NIE MASZ SŁODSZEGO SMAKU DLA MER NAD OPORNYCH"
 
 [books/m24unworthy]
-$page_0 = "                     -=These Shunned=-\n                      --==DISCARDED==--\n\n      Within lie those of Thyellas not chosen,\n  whose blood made not the sweet smell for MER\n           For those honoured among eons,\n                     seek deeper waters"
+$page_0 = "                     -=Ci Wzgardzeni=-\n                      --==ODRZUCENI==--\n\n      Wewnątrz leżą ci z rodu Thyellas niewybrani,\n  których krew nie wydała słodkiej woni dla MER\n           Czczonych pośród eonów\n                     szukaj w głębszych wodach"
 
 [books/m24uprising]
-$page_0 = "   The EMERIS were bonded and shack'd by SHRYKE Verg, allmore his boys served him this way to the cobras. Inperson too, descended theyselves to the temple of MER alow - ye, their living blood transgressed the temple bound, the archblaspheme of all. \n   Attestamuch the crulety and discur of EMERIS Vyx to them... but an offer of THE EMERIS to the cobras, and to astep the temple of MER alive? Asure of an uprising now, as Prophess said. -Those Who- be brought low... and a head of COBRA will supplant."
+$page_0 = "   EMERIS spętan był i zakut przez SHRYKE Verga, nadto chłopcy jego tak go podali kobrom. Własnąpersoną też zstąpili onisami do świątyni MER w dole - ba, ich żywa krew przestąpiła granicę świątyni, arcybluźnierstwo nad wszystkie. \n   Poświadczamwiele okrucieństwa i zniechęty EMERIS Vyxa wobec nich... lecz ofiara z EMERIS dla kobr, i wstąpić do świątyni MER żywcem? Pewny teraz bunt, jak Prorokini rzekła. -Ci Którzy- będą strąceni... a głowa KOBRY ich zastąpi."
 
 [intrface/automap]
 $goals = "Cele"
@@ -2807,9 +2807,9 @@ $use_hallpass = "List uwierzytelniający dla nowicjusza Młotodzierżców, dzię
 $use_lckey = "Ten kamień powinien otworzyć opieczętowane przez Strażników wejście do Zaginionego Miasta."
 $use_pickhelp = "Sprzedaż narzędzi złodziejskich bez instrukcji rozwściecza złodziei. Farkus postanowił dodawać do swoich artykułów \"poradnik użytkownika wytrychów\"."
 $use_m7tip = "Twój znajomy chce sprzedać kartki z pamiętnika, który należał przed wiekami do człowieka zajmującego się zwalczaniem ożywieńców. Cena: 200"
-$use_TTM_sammy = "One of your fences has laid out lucrative targets for you tonight.  Cost: 50"
-$use_TTM_gervaisius = "This is the contract art collector Bram Gervaisius is offering you, with a fortune promised upon delivery."
-$use_TTM_M23tip = "The Guildmaster is feeling generous and is giving you a tip before you head out to infiltrate Thyellas castle. Too bad it doesn't come free.  Cost: 100"
+$use_TTM_sammy = "Jeden z twoich paserów wskazał ci na dzisiejszą noc kilka intratnych celów. Cena: 50"
+$use_TTM_gervaisius = "Zlecenie od kolekcjonera sztuki Brama Gerwazjusza, który za dostarczenie przedmiotu obiecuje fortunę."
+$use_TTM_M23tip = "Mistrz Gildii jest w hojnym nastroju i przed wyprawą do zamku Thyellasów daje ci podpowiedź. Szkoda, że nie za darmo. Cena: 100"
 
 [strings/objnames]
 $Name_AirPotion = "Butelka z powietrzem"
@@ -2939,49 +2939,49 @@ $Name_safekey = "Klucz do sejfu"
 $Name_frkey = "Klucz do drzwi frontowych"
 $Name_trkey = "Klucz do skarbca"
 $Name_mage = "Klucz maga" // TFix
-$Name_TTM_Grapes = "Grapes"
-$Name_TTM_BottleBrk = "Broken Bottle"
-$Name_TTM_Demijohn = "Demijohn"
-$Name_TTM_Harpoon = "Harpoon"
-$Name_TTM_HarpoonG = "Harpoon Gun"
-$Name_TTM_Scissors = "Scissors"
-$Name_TTM_MummyOil = "Oil Bowl"
-$Name_TTM_MummyRoll = "Mummy Bandages"
-$Name_TTM_OysterFood = "Oyster"
-$Name_TTM_Oyster = "Closed Oyster"
-$Name_TTM_OysterShell = "Oyster Shell"
-$Name_TTM_Pillow = "Pillow"
-$Name_TTM_Spyglass = "Spyglass"
+$Name_TTM_Grapes = "Winogrona"
+$Name_TTM_BottleBrk = "Rozbita butelka"
+$Name_TTM_Demijohn = "Gąsior"
+$Name_TTM_Harpoon = "Harpun"
+$Name_TTM_HarpoonG = "Działo harpunnicze"
+$Name_TTM_Scissors = "Nożyce"
+$Name_TTM_MummyOil = "Misa z olejem"
+$Name_TTM_MummyRoll = "Bandaże mumii"
+$Name_TTM_OysterFood = "Ostryga"
+$Name_TTM_Oyster = "Zamknięta ostryga"
+$Name_TTM_OysterShell = "Muszla ostrygi"
+$Name_TTM_Pillow = "Poduszka"
+$Name_TTM_Spyglass = "Luneta"
 $Name_TTM_TarnishedMirror = "The Tarnished Mirror"
-$Name_TTM_Pear = "Pear"
-$Name_TTM_Urchin = "Sea Urchin"
-$Name_TTM_HardTack = "Hardtack"
-$Name_TTM_SquidMeat = "Squid Tentacle"
-$Name_TTM_Fish = "Fish"
-$Name_TTM_Mussels = "Mussels"
-$Name_TTM_Porridge = "Porridge"
-$Name_TTM_RitualDagger = "Ritual Dagger"
-$Name_TTM_Net = "Net"
-$Name_TTM_BastKey = "Bastille Master Key"
-$Name_TTM_BastCapKey = "Bastille Gate Key"
-$Name_TTM_SpyInstructions = "Spy's Instructions"
-$Name_TTM_Sammy = "Fence's List"
-$Name_TTM_Gervaisius = "Gervaisius' Contract"
-$Name_TTM_M23tip = "Guildmaster's Tip"
-$Name_TTM_Gilbert = "Gilbert's Musings"
-$Name_TTM_DocksKey = "Docks Key"
-$Name_TTM_BridgeKey = "Bridge Key"
-$Name_TTM_BridgeNote = "Docker's Notice"
-$Name_TTM_ArmoryNote = "Armoury Note"
-$Name_TTM_Stash = "Thief's Letter"
-$Name_TTM_MageHeadress = "Mage Headdress"
-$Name_TTM_TempleKey = "Temple Key"
-$Name_TTM_ManorGateKey = "Manor Gate Key"
-$Name_TTM_Vial = "Vial"
-$Name_TTM_Housebreakers = "Housebreakers' Plan"
-$Name_TTM_TombKey = "Tomb Key"
-$Name_TTM_GilKey = "Gilbert's Key"
-$Name_TTM_AptLetter = "Note About the Canal"
+$Name_TTM_Pear = "Gruszka"
+$Name_TTM_Urchin = "Jeżowiec"
+$Name_TTM_HardTack = "Suchar"
+$Name_TTM_SquidMeat = "Macka kałamarnicy"
+$Name_TTM_Fish = "Ryba"
+$Name_TTM_Mussels = "Małże"
+$Name_TTM_Porridge = "Owsianka"
+$Name_TTM_RitualDagger = "Rytualny sztylet"
+$Name_TTM_Net = "Sieć"
+$Name_TTM_BastKey = "Klucz główny do Bastylii"
+$Name_TTM_BastCapKey = "Klucz do bramy Bastylii"
+$Name_TTM_SpyInstructions = "Instrukcje dla szpiega"
+$Name_TTM_Sammy = "Lista pasera"
+$Name_TTM_Gervaisius = "Zlecenie Gerwazjusza"
+$Name_TTM_M23tip = "Podpowiedź Mistrza Gildii"
+$Name_TTM_Gilbert = "Rozmyślania Gilberta"
+$Name_TTM_DocksKey = "Klucz do doków"
+$Name_TTM_BridgeKey = "Klucz do mostu"
+$Name_TTM_BridgeNote = "Ogłoszenie dokera"
+$Name_TTM_ArmoryNote = "Notatka ze zbrojowni"
+$Name_TTM_Stash = "List złodzieja"
+$Name_TTM_MageHeadress = "Nakrycie głowy maga"
+$Name_TTM_TempleKey = "Klucz do świątyni"
+$Name_TTM_ManorGateKey = "Klucz do bramy rezydencji"
+$Name_TTM_Vial = "Fiolka"
+$Name_TTM_Housebreakers = "Plan włamywaczy"
+$Name_TTM_TombKey = "Klucz do grobowca"
+$Name_TTM_GilKey = "Klucz Gilberta"
+$Name_TTM_AptLetter = "Liścik o kanale"
 
 [strings/playact]
 $Use = "UŻYCIE = "
@@ -3050,14 +3050,14 @@ $short_15 = "Gildia"
 $short_16 = "Wieże Magów"
 $short_17 = "Jaskinie"
 $short_18 = "Chochliki"
-$title_21 = "A Lone Vessel Docked"
-$title_22 = "Faraway Tides"
-$title_23 = "The Whispering Reefs"
-$title_24 = "Untold Fathoms"
-$short_21 = "A Lone Vessel Docked"
-$short_22 = "Faraway Tides"
-$short_23 = "The Whispering Reefs"
-$short_24 = "Untold Fathoms"
+$title_21 = "Samotny statek w porcie"
+$title_22 = "Dalekie pływy"
+$title_23 = "Szepczące rafy"
+$title_24 = "Niezgłębione otchłanie"
+$short_21 = "Samotny statek w porcie"
+$short_22 = "Dalekie pływy"
+$short_23 = "Szepczące rafy"
+$short_24 = "Niezgłębione otchłanie"
 
 [subtitles/util]
 $name = "{}: "
@@ -7356,74 +7356,74 @@ $FF1A1VW1 = "Look there!"
 $FF1A1VW2 = "To see, see it too!"
 
 [intrface/miss21/goals]
-$fiction_0 = "After the Constantine job fell apart, you've been scraping by with whatever amateur jobs crop up. This contract from Gervaisius should be the end of that. Retrieve the antique handmirror from the ship."
-$text_0 = "Retrieve the handmirror from the ship."
-$fiction_1 = "Why not pinch some gold as a last hurrah? Steal 700 worth of valuables, just for show."
-$text_1 = "Steal 700 worth of valuables, just for show."
-$fiction_2 = "Until your payout's in your hands, there's no reason not to have a backup plan. Steal 1400 worth of valuables, just in case."
-$text_2 = "Steal 1400 worth of valuables, just in case."
-$fiction_3 = "With the ongoing strike, dead guards are more likely to be pinned on Webster's men. Avoid killing people who aren't hostile to you."
-$text_3 = "Don't kill any bystanders."
-$fiction_4 = "The risk that comes with any bloodshed isn't worth it when your prize is at hand. Don't kill anyone."
-$text_4 = "Don't kill anyone."
-$fiction_5 = "Once you're finished, make your way out of the dockyards."
-$text_5 = "Exit the Docks when you're done."
-$fiction_6 = "Uh oh..."
-$text_6 = "Uh oh..."
+$fiction_0 = "Od kiedy robota dla Konstantyna wzięła w łeb, ledwo wiążesz koniec z końcem, łapiąc się każdej amatorskiej fuchy. Zlecenie od Gerwazjusza powinno to zakończyć. Zdobądź antyczne lusterko ze statku."
+$text_0 = "Zdobądź lusterko ze statku."
+$fiction_1 = "Czemu by nie zgarnąć trochę złota na pożegnanie? Ukradnij łupy o wartości 700, tak dla fasonu."
+$text_1 = "Ukradnij łupy o wartości 700, tak dla fasonu."
+$fiction_2 = "Dopóki zapłata nie trafi do twoich rąk, warto mieć plan awaryjny. Ukradnij łupy o wartości 1400, tak na wszelki wypadek."
+$text_2 = "Ukradnij łupy o wartości 1400, tak na wszelki wypadek."
+$fiction_3 = "Przy trwającym strajku martwych strażników łatwo będzie zrzucić na ludzi Webstera. Nie zabijaj osób, które nie są do ciebie wrogo nastawione."
+$text_3 = "Nie zabijaj postronnych osób."
+$fiction_4 = "Gdy nagroda jest na wyciągnięcie ręki, rozlew krwi nie jest wart ryzyka. Nie zabijaj nikogo."
+$text_4 = "Nie zabijaj nikogo."
+$fiction_5 = "Gdy skończysz, wydostań się z doków."
+$text_5 = "Opuść Doki, kiedy załatwisz wszystkie sprawy."
+$fiction_6 = "No to klops..."
+$text_6 = "No to klops..."
 
 [intrface/miss22/goals]
-$fiction_0 = "You hear the gentle clack of lighter feet above you..."
-$text_0 = "See what the lady wants from you."
-$fiction_1 = "A break from bad luck. Get away from the prison, preferably after rearming yourself."
-$text_1 = "A break from bad luck. Get away from the prison, preferably after rearming yourself."
-$fiction_2 = "Find a way off this rotten rock."
-$text_2 = "Find a way off this rotten rock."
-$fiction_3 = "A bit of plunder as payback sounds about right. Steal 1000 worth of valuables."
-$text_3 = "A bit of plunder as payback sounds about right. Steal 1000 worth of valuables."
-$fiction_4 = "No telling how long you might be stuck here. Steal 1500 worth of valuables, as insurance."
-$text_4 = "No telling how long you might be stuck here. Steal 1500 worth of valuables, as insurance."
-$fiction_5 = "Some people here may mean you no harm... but these masked creeps are asking for it. Don't kill anyone non-hostile."
-$text_5 = "Some people here may mean you no harm... but these masked creeps are asking for it. Don't kill anyone non-hostile."
-$fiction_6 = "Murder's a good way to show you're still alive. Don't kill anyone!"
-$text_6 = "Murder's a good way to show you're still alive. Don't kill anyone!"
-$fiction_7 = "This Guildmaster runs the shipping here... and a spy network. Send him the signal, and he'll be waiting for you at his cliffside manor."
-$text_7 = "This Guildmaster runs the shipping here... and a spy network. Send him the signal, and he'll be waiting for you at his cliffside manor."
+$fiction_0 = "Słyszysz nad sobą ciche stukanie lekkich kroków..."
+$text_0 = "Dowiedz się, czego chce od ciebie ta dama."
+$fiction_1 = "Wreszcie odrobina szczęścia. Ucieknij z więzienia, najlepiej po odzyskaniu ekwipunku."
+$text_1 = "Wreszcie odrobina szczęścia. Ucieknij z więzienia, najlepiej po odzyskaniu ekwipunku."
+$fiction_2 = "Znajdź sposób, by wydostać się z tej przeklętej skały."
+$text_2 = "Znajdź sposób, by wydostać się z tej przeklętej skały."
+$fiction_3 = "Trochę łupów w ramach rekompensaty brzmi uczciwie. Ukradnij łupy o wartości 1000."
+$text_3 = "Trochę łupów w ramach rekompensaty brzmi uczciwie. Ukradnij łupy o wartości 1000."
+$fiction_4 = "Nie wiadomo, jak długo tu utkniesz. Ukradnij łupy o wartości 1500, na zabezpieczenie."
+$text_4 = "Nie wiadomo, jak długo tu utkniesz. Ukradnij łupy o wartości 1500, na zabezpieczenie."
+$fiction_5 = "Niektórzy tutaj mogą nie mieć wobec ciebie złych zamiarów... ale te zamaskowane typy same się o to proszą. Nie zabijaj nikogo, kto nie jest wrogo nastawiony."
+$text_5 = "Niektórzy tutaj mogą nie mieć wobec ciebie złych zamiarów... ale te zamaskowane typy same się o to proszą. Nie zabijaj nikogo, kto nie jest wrogo nastawiony."
+$fiction_6 = "Trupy szybko zdradzą, że wciąż żyjesz. Nie zabijaj nikogo!"
+$text_6 = "Trupy szybko zdradzą, że wciąż żyjesz. Nie zabijaj nikogo!"
+$fiction_7 = "Ten Mistrz Gildii zarządza tutejszą żeglugą... i siatką szpiegów. Daj mu sygnał, a będzie na ciebie czekał w swojej rezydencji na klifie."
+$text_7 = "Ten Mistrz Gildii zarządza tutejszą żeglugą... i siatką szpiegów. Daj mu sygnał, a będzie na ciebie czekał w swojej rezydencji na klifie."
 
 [intrface/miss23/goals]
-$fiction_0 = "The Guildmaster's map to Thyellas Castle stopped short of marking any ways in. Find one."
-$text_0 = "Find a way into Thyellas Castle."
-$fiction_1 = "After trying to drown you, The Duchess returned here with her handmirror. Now it's your only way off the island. Find it."
-$text_1 = "Find the handmirror."
-$fiction_2 = "Lord Gervaisius won't be pleased when you return without the handmirror. You might have a chance to buy your way out... if you scrape together 800 worth of valuables."
-$text_2 = "Steal 800 worth of valuables."
-$fiction_3 = "Lord Gervaisius won't be pleased when you return without the handmirror. You might have a chance to buy your way out... if you scrape together 1300 worth of valuables."
-$text_3 = "Steal 1300 worth of valuables."
-$fiction_4 = "Lord Gervaisius won't be pleased when you return without the handmirror. You might have a chance to buy your way out... if you scrape together 1800 worth of valuables."
-$text_4 = "Steal 1800 worth of valuables."
-$fiction_5 = "Any guests or staff at the castle may not be part of the Thyellas cult. Don't kill anyone who isn't hostile to you."
-$text_5 = "Don't kill any bystanders."
-$fiction_6 = "Who knows what sort of chaos you'll unleash by spilling blood here? Avoid it."
-$text_6 = "Don't kill anybody."
-$fiction_7 = "Once you've got the mirror, exit the castle grounds and return to the cliff path."
-$text_7 = "Return to the cliff path when you're done."
-$fiction_8 = "The Duchess has descended underground with her handmirror. There is a passage within the family tomb. Find a way inside."
-$text_8 = "The Duchess has descended underground with her handmirror. There is a passage within the family tomb. Find a way inside."
+$fiction_0 = "Na mapie Zamku Thyellasów od Mistrza Gildii nie zaznaczono żadnego wejścia. Znajdź je."
+$text_0 = "Znajdź sposób, by dostać się do Zamku Thyellasów."
+$fiction_1 = "Po próbie utopienia cię księżna wróciła tu ze swoim lusterkiem. Teraz to twoja jedyna droga ucieczki z wyspy. Znajdź je."
+$text_1 = "Znajdź lusterko."
+$fiction_2 = "Lord Gerwazjusz nie będzie zadowolony, gdy wrócisz bez lusterka. Może zdołasz się wykupić... jeśli uzbierasz łupy o wartości 800."
+$text_2 = "Ukradnij łupy o wartości 800."
+$fiction_3 = "Lord Gerwazjusz nie będzie zadowolony, gdy wrócisz bez lusterka. Może zdołasz się wykupić... jeśli uzbierasz łupy o wartości 1300."
+$text_3 = "Ukradnij łupy o wartości 1300."
+$fiction_4 = "Lord Gerwazjusz nie będzie zadowolony, gdy wrócisz bez lusterka. Może zdołasz się wykupić... jeśli uzbierasz łupy o wartości 1800."
+$text_4 = "Ukradnij łupy o wartości 1800."
+$fiction_5 = "Goście i służba w zamku mogą nie należeć do kultu Thyellasów. Nie zabijaj nikogo, kto nie jest do ciebie wrogo nastawiony."
+$text_5 = "Nie zabijaj postronnych osób."
+$fiction_6 = "Kto wie, jaki chaos rozpętasz, przelewając tu krew? Unikaj tego."
+$text_6 = "Nie zabijaj nikogo."
+$fiction_7 = "Gdy zdobędziesz lusterko, opuść teren zamku i wróć na ścieżkę na klifie."
+$text_7 = "Wróć na ścieżkę na klifie, kiedy załatwisz wszystkie sprawy."
+$fiction_8 = "Księżna zeszła ze swoim lusterkiem pod ziemię. W rodzinnym grobowcu jest przejście. Znajdź sposób, by dostać się do środka."
+$text_8 = "Księżna zeszła ze swoim lusterkiem pod ziemię. W rodzinnym grobowcu jest przejście. Znajdź sposób, by dostać się do środka."
 
 [intrface/miss24/goals]
-$fiction_0 = "The handmirror is a totem for the bloodpact between the god Mermetra and the Thyellas family... and the Duchess is trying to return it. Whether you find her en route or after the exchange, you have to acquire it."
-$text_0 = "Retrieve the handmirror."
-$fiction_1 = "You might have enough to pay off Gervaisius now... but you could make this mess worth your time too. Plunder 700 worth for your troubles, if you can."
-$text_1 = "If it's possible, steal 700 worth of valuables."
-$fiction_2 = "You might have enough to pay off Gervaisius now... but you could make this mess worth your time too. Plunder 1200 worth for your troubles, if you can."
-$text_2 = "If it's possible, steal 1200 worth of valuables."
-$fiction_3 = "You might have enough to pay off Gervaisius now... but you could make this mess worth your time too. Plunder 1500 worth for your troubles, if you can."
-$text_3 = "If it's possible, steal 1500 worth of valuables."
-$fiction_4 = "With this headdress as a consolation prize, Gervaisius will reconsider turning your reward into a bounty for your ribs."
-$text_4 = "With this headdress as a consolation prize, Gervaisius will reconsider turning your reward into a bounty for your ribs."
-$fiction_5 = "After you've recovered the handmirror, exit the family tomb."
-$text_5 = "Find a way back out."
+$fiction_0 = "Lusterko to totem paktu krwi między bóstwem Mermetrą a rodem Thyellasów... a księżna próbuje je zwrócić. Niezależnie od tego, czy dopadniesz ją po drodze, czy już po wymianie, musisz je zdobyć."
+$text_0 = "Zdobądź lusterko."
+$fiction_1 = "Może masz już dość, by spłacić Gerwazjusza... ale ten bałagan mógłby też tobie się opłacić. Jeśli zdołasz, zrabuj łupy o wartości 700 za swoje kłopoty."
+$text_1 = "Jeśli to możliwe, ukradnij łupy o wartości 700."
+$fiction_2 = "Może masz już dość, by spłacić Gerwazjusza... ale ten bałagan mógłby też tobie się opłacić. Jeśli zdołasz, zrabuj łupy o wartości 1200 za swoje kłopoty."
+$text_2 = "Jeśli to możliwe, ukradnij łupy o wartości 1200."
+$fiction_3 = "Może masz już dość, by spłacić Gerwazjusza... ale ten bałagan mógłby też tobie się opłacić. Jeśli zdołasz, zrabuj łupy o wartości 1500 za swoje kłopoty."
+$text_3 = "Jeśli to możliwe, ukradnij łupy o wartości 1500."
+$fiction_4 = "Z tym nakryciem głowy jako nagrodą pocieszenia Gerwazjusz może się rozmyślić i nie wyznaczać nagrody za twoją głowę."
+$text_4 = "Z tym nakryciem głowy jako nagrodą pocieszenia Gerwazjusz może się rozmyślić i nie wyznaczać nagrody za twoją głowę."
+$fiction_5 = "Gdy odzyskasz lusterko, wydostań się z rodzinnego grobowca."
+$text_5 = "Znajdź drogę powrotną."
 
 //TTM
 [campaigninfo]
 $the_dark_project = "Śledź swoje ofiary i zdobywaj cudze dobra, korzystając z pałki, miecza i wachlarza niezwykłych strzał. Kradnij dla pieniędzy i odkrywaj ukryte zamiary sojuszników oraz wrogów w opowieści o zdradzie i zemście, której prawda wychodzi na jaw krok po kroku."
-$the_tarnished_mirror = "In the aftermath of The Dark Project, Garrett finds himself shortchanged and back to small-time jobs as The City undergoes political and ideological upheaval. A seemingly straightforward theft of a Precursor hand-mirror draws him into an unthinkable conspiracy."
+$the_tarnished_mirror = "Po wydarzeniach z The Dark Project Garrett zostaje oszukany przy zapłacie i wraca do drobnych zleceń, a Miasto ogarniają polityczne i ideologiczne wstrząsy. Pozornie prosta kradzież lusterka Prekursorów wciąga go w niewyobrażalny spisek."
