@@ -399,7 +399,14 @@ def old_mask(rgb, dk, lbl):
     H, W = dk.shape
     x1, y1, x2, y2 = lbl['box']
     thr = lbl.get('thr', 100 if lbl.get('font') == 'serif' else 60)  # druk jest czarny
-    m = ((dk > thr) & ~is_red(rgb)).astype(np.uint8)
+    # 'red': napis czerwonym tuszem (TTM: BOAT!) — maska bierze TYLKO czerwień,
+    # czarne kreski mapy pod napisem zostają
+    if lbl.get('red'):
+        f = rgb.astype(np.float32)
+        nored = ~((f[..., 0] > 50) & (f[..., 0] - f[..., 1] > 35) & (f[..., 0] > 1.5 * f[..., 1]))
+    else:
+        nored = is_red(rgb)
+    m = ((dk > thr) & ~nored).astype(np.uint8)
     # ściany/strzałki: składowe (po erozji, która rozcina cienkie mostki
     # między literą a ścianą) wystające poza ramkę
     er = cv2.erode(m, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (5, 5)))
@@ -421,7 +428,7 @@ def old_mask(rgb, dk, lbl):
         out[ic[1]:ic[3], ic[0]:ic[2]] = m[ic[1]:ic[3], ic[0]:ic[2]]
     # histereza: dołącz jaśniejsze brzegi liter połączone z rdzeniem
     weak = np.zeros((H, W), np.uint8)
-    weak[y1:y2, x1:x2] = ((dk[y1:y2, x1:x2] > thr * 0.6) & ~is_red(rgb[y1:y2, x1:x2])
+    weak[y1:y2, x1:x2] = ((dk[y1:y2, x1:x2] > thr * 0.6) & ~nored[y1:y2, x1:x2]
                           & (wall[y1:y2, x1:x2] == 0) | (out[y1:y2, x1:x2] > 0))
     for ex in lbl.get('excl', []):
         weak[ex[1]:ex[3], ex[0]:ex[2]] = 0
@@ -490,6 +497,7 @@ def lines_of(mask, ang, cx, cy, n):
 
 
 _fc = {}
+PRE_PAGE = None  # opcjonalnie fn(page, rgb, labels) -> rgb, wołane przed prepare()
 # czcionki: 'jd' — odręczny marker (domyślna), 'serif' — EB Garamond Bold z base.kpf
 # (extract_maps.py kładzie ją w katalogu źródłowym; ścieżka ustawiana w run())
 # 'flare' — Britannic Bold z Windows (napisy jak w misji 11); brak polskich znaków,
@@ -659,6 +667,10 @@ def prepare(rgb, labels):
         allm |= m
     # maska do zamalowania: tusz + otoczka antyaliasingu
     ins = cv2.dilate(allm, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (9, 9)))
+    # 'keep': prostokąty, w których nic nie jest zamalowywane (kreski mapy dotykające napisu)
+    for lbl in labels:
+        for x1, y1, x2, y2 in lbl.get('keep', []):
+            ins[y1:y2, x1:x2] = 0
     return ins
 
 
@@ -720,6 +732,15 @@ def edit(rgb, labels, ins_page, off=(0, 0), grow=0):
         a = lbl['_alpha'][sl][..., None]
         if a.max() <= 0:
             continue
+        if lbl.get('_glow') is not None and off == (0, 0) and not grow:
+            # nowa poświata wokół nowego tekstu (profil wyuczony ze starej, TTM)
+            prof, gc = lbl['_glow']
+            dn = cv2.distanceTransform((lbl['_alpha'] < 0.3).astype(np.uint8), cv2.DIST_L2, 5)
+            gn = np.interp(dn, np.arange(len(prof)), prof, right=0).astype(np.float32)
+            gn = cv2.GaussianBlur(gn, (0, 0), lbl.get('glow_blur', 2))[..., None]
+            out = out + gn * (gc[None, None, :] - out)
+            paper = cv2.GaussianBlur(out, (0, 0), 6)
+            tex = np.clip(out / np.maximum(paper, 1), 0.85, 1.15)
         ink = lbl['_ink'][None, None, :] * tex
         out = out * (1 - a) + ink * a
     return np.clip(out, 0, 255).astype(np.uint8)
@@ -734,6 +755,9 @@ def run(miss, src, dst):
         ov_labels = [l for l in all_labels if 'ov' in l]
         img = np.array(Image.open(os.path.join(src, page + '.dds')).convert('RGBA'))
         rgb = np.ascontiguousarray(img[..., :3])
+        if PRE_PAGE is not None:  # np. usunięcie starej poświaty (ttmmap.py)
+            rgb = np.ascontiguousarray(PRE_PAGE(page, rgb, labels))
+            img[..., :3] = rgb
         ins = prepare(rgb, labels)
         make_grain(rgb, ins)
         po = img.copy()

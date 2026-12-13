@@ -137,3 +137,30 @@ Kapitaliki: małe litery w `pl` wychodzą jako kapitaliki, a wielkie jako duże 
   najprościej poprawić ręcznie w GIMP-ie na PNG, a potem zakodować `encode_maps.py`.
 - Przy poświacie (styl misji 1) ciemny „pierścień” w profilu to cienie ścian, a nie
   część efektu. Kolor tła bierz tylko z pergaminu tego samego pomieszczenia.
+
+## The Tarnished Mirror (misje 21–24)
+
+Mapy TTM gra bierze z ukrytego moda `mods/ttm_hd.kpf` (`intrface/missN/english/`,
+DDS BC7 2208×1440). Po wybraniu FM silnik dokłada `ttm_hd` **za** modami
+użytkownika, więc nasz `thief_pl_mod` przegrywa. Dlatego polskie mapy TTM leżą
+w `hook/hookfiles_pl/ubermod/intrface/missN/pl/` (→ `lang/pl/thief_pl.kpf`):
+`kpf:/ubermod/` ma pierwszeństwo przed wszystkimi modami.
+
+Nakładki pomieszczeń TTM to całe strony z podświetlonym pokojem (prostokąt
+w `PkkkRA.BIN` = 0,0,552,360). `ttmmap.py encode` przycina je do podświetlenia
+i zapisuje własny `PkkkRA.BIN` w `pl/` (sprawdzone w grze; 417 MB → 88 MB).
+
+```sh
+G="C:/Program Files (x86)/Steam/steamapps/common/Thief The Dark Project Remastered"
+python tools/maps/ttmmap.py extract "$G" 21 work/ttm/hd21
+python tools/maps/ttmmap.py run 21 work/ttm/hd21 work/ttm/o21 [strony...]   # nadpisuje o21!
+python tools/maps/ttmmap.py apply 21 PAGE001 poprawiona.png                # poprawki z Photoshopa
+python tools/maps/ttmmap.py encode 21 work/ttm/o21 path/to/texconv.exe
+sh build.sh
+```
+
+Etykiety jak w `handmap.py`; dodatkowo `keep=[...]` (prostokąty, których nie
+zamalowujemy, np. kreski mostu), `red=True` (czerwony tusz — maska bierze tylko
+czerwień) i `glow=True` (jasna plama pod napisem: stara usuwana kolorem podłogi,
+nowa rysowana wokół polskiego tekstu). Czcionki: Segoe Print Bold z pochyleniem
+(komiksowa kursywa), `j.d` (cienki marker), Gabriola + Palatino (misja 23).
