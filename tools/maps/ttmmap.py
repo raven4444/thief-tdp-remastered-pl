@@ -190,7 +190,7 @@ CFG = {
 }
 
 
-def propagate(page_png, hd, page, out):
+def propagate(page_png, hd, page, out, miss=None):
     """Nakładki PkkkR* strony = gotowa strona + podświetlenie pokoju przeniesione
     z angielskich plików (różnica nakładka - strona w obszarze pokoju)."""
     import glob
@@ -200,14 +200,39 @@ def propagate(page_png, hd, page, out):
     k = page[-3:]
     fin = np.array(Image.open(page_png).convert('RGB')).astype(np.int32)
     en = np.array(Image.open(os.path.join(hd, page + '.dds')).convert('RGB')).astype(np.int32)
+    import glowmap
+    # piksele usuniętego angielskiego napisu: w EN ciemne, w gotowej stronie inne.
+    # Tam różnica nakładka - strona jest ~0 (napis czarny w obu), więc stary napis
+    # zostałby w podświetleniu jako "dziura" - różnicę bierzemy z otoczenia.
+    gone = ((en @ glowmap.LUMW) < 120) & (np.abs(fin - en).max(-1) > 40)
+    gone = cv2.dilate(gone.astype(np.uint8), np.ones((5, 5), np.uint8)) > 0
+    inbox = np.zeros_like(gone)
+    inbox0 = np.zeros_like(gone)
+    for lbl in CFG.get(miss, {}).get(page, []):
+        x0, y0, x1, y1 = lbl['box']
+        inbox[max(y0 - 25, 0):y1 + 25, max(x0 - 25, 0):x1 + 25] = True  # napis EN bywa szerszy niż box
+        inbox0[y0:y1, x0:x1] = True
+    gone &= inbox
+    lf, le = fin @ glowmap.LUMW, en @ glowmap.LUMW
     for f in sorted(glob.glob(os.path.join(hd, f'P{k}R*.dds'))):
         n = os.path.basename(f)[:-4]
         eo = np.array(Image.open(f).convert('RGB')).astype(np.int32)
         hl = (np.abs(eo - en).max(-1) > 12).astype(np.uint8)
         hl = cv2.morphologyEx(hl, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
         hl = cv2.dilate(hl, np.ones((5, 5), np.uint8)) > 0
+        delta = (eo - en).astype(np.float32)
+        # dziury z napisu też należą do pokoju (zamknięcie maski)
+        hlc = cv2.morphologyEx(hl.astype(np.uint8), cv2.MORPH_CLOSE, np.ones((15, 15), np.uint8)) > 0
+        fill = hlc & gone
+        if fill.any():
+            hl = hl | fill
+            sm = glowmap.nblur(delta, hl & ~gone, 6)
+            delta[fill] = sm[fill]
+        # polski napis (ciemniejszy niż EN) zostaje czarny jak w oryginale
+        txt = hl & (fill | (inbox0 & (lf < le - 40)))
+        delta[txt] *= np.clip((lf[txt] - 30) / 50, 0, 1)[:, None]
         ov = fin.copy()
-        ov[hl] = np.clip(fin[hl] + eo[hl] - en[hl], 0, 255)
+        ov[hl] = np.clip(fin[hl] + delta[hl], 0, 255)
         Image.fromarray(ov.astype(np.uint8)).convert('RGBA').save(os.path.join(out, n + '.png'))
         print('  nakładka', n)
 
@@ -223,7 +248,7 @@ def apply(miss, page, edited, work='work/ttm'):
     for f in [gen_path] + sorted(glob.glob(os.path.join(out, f'P{page[-3:]}R*.png'))):
         shutil.copy(f, bak)
     Image.open(edited).convert('RGBA').save(gen_path)
-    propagate(gen_path, hd, page, out)
+    propagate(gen_path, hd, page, out, miss)
     print('OK', page)
 
 
@@ -402,4 +427,4 @@ if __name__ == '__main__':
         handmap.PRE_PAGE = deglow
         handmap.run('ttm' + miss, src, dst)
         for p in pages:
-            propagate(os.path.join(dst, p + '.png'), src, p, dst)
+            propagate(os.path.join(dst, p + '.png'), src, p, dst, miss)
