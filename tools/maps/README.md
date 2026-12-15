@@ -164,3 +164,10 @@ zamalowujemy, np. kreski mostu), `red=True` (czerwony tusz — maska bierze tylk
 czerwień) i `glow=True` (jasna plama pod napisem: stara usuwana kolorem podłogi,
 nowa rysowana wokół polskiego tekstu). Czcionki: Segoe Print Bold z pochyleniem
 (komiksowa kursywa), `j.d` (cienki marker), Gabriola + Palatino (misja 23).
+
+Niektóre napisy są **tylko na nakładce**, nie na stronie: „Cove” (misja 23,
+`P002R001`) i „Where am I?” (misja 24, `P001R001`) na niebieskiej plamie. Etykiety
+na stronie ich nie obejmują, więc są osobno w `OVL` w `ttmmap.py`: stary napis
+wewnątrz niebieskiego podświetlenia jest zamalowywany (inpaint), a nowy rysowany
+w punkcie `at` (`cap`, `bold`, `shear`, `angle`). `propagate` (czyli `run` i `apply`)
+robi to automatycznie; same napisy na gotowych nakładkach: `ttmmap.py ovl <misja>`.

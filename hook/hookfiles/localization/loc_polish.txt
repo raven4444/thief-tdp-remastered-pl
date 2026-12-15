@@ -2024,7 +2024,7 @@ $page_0 = "Kapitanie Sandro,\n     Nie jestem ślepy na pragnienia ludzi. Dobrze
 $page_1 = "     Myśl teraz mniej o strategii, a skup się na taktyce na miejscu. Każę Ci patrolować zamek, a razem obejmiemy sami cały teren. Ludzie mają trzymać się zwykłego rozkładu.\n \n     Jakkolwiek Ona zechce się z nim rozprawić, ten nędzny gildiowy handlarzyna nie usłyszy od swoich szpiegów ani szeptu więcej o rodzie Thyellasów.\n\n                                                    - Gilbert"
 
 [books/m23children]
-$page_0 = "   -=Rhaal i Sinesse=-\nNajdrożsi księżnej"
+$page_0 = "-=Rhaal i Sinesse=-\n Najdrożsi księżnej"
 
 [books/m23duchess]
 $page_0 = "Cena stała się zbyt wysoka. Każdego dnia przeklinam plugawy pakt krwi, który zawarł Wrenkarr.\n\n     Nabrałam przekonania, że wszystkie oblicza MER, które jawią się jako płodne i życiodajne, są jedynie zniszczeniem skrytym pod pozorem skóry. Rafy cofają się, brzeg się kruszy, a każda minuta przed Dniem przepada, nie zostawiając nic po sobie.\n\n     Poza nami nie ma już Godnych, których można by oddać. Zostaliśmy tylko Rhaal, Sinesse i ja. Gdybym ofiarowała samą siebie, jak uczyniła moja matka, oni znaleźliby się w moim położeniu, gdy Dzień powróci.\n\n     Ten krąg musi zostać przerwany. Każdą chwilę od Dnia mojej matki poświęciłam naprawianiu Szaleństwa Sithica i wreszcie odzyskaliśmy Lustro. Nasze dziedzictwo. Było Jej największym darem dla nas... musi być godną ofiarą, choćby tylko raz."
@@ -2039,7 +2039,8 @@ $page_1 = "3/12/35\n\nSprawy nagle przybrały gorszy obrót. Po niemal dwóch ty
 $page_2 = "3/17/35\n\nZupełnie jakby sami bogowie zaprowadzili mnie do księżnej Thyellas. Całymi dniami maszerowaliśmy przez dzicz tej ponurej wyspy, aż znaleźliśmy ścieżkę do jej zamku.\n\nJest najłaskawszą gospodynią, użyczyła nam schronienia i wsparcia pośród wszystkich tych trudów. Jej towarzystwo jest dość osobliwe, ale jestem zbyt wygłodzony, by się tym przejmować.\n\nMam nadzieję, że uda nam się wrócić do Mętnego Ruczaju. Podsłuchałem, jak jeden z jej ludzi mówił o pobliskiej nadmorskiej wiosce, w której mieści się kompania żeglugowa. Z pewnością użyczą nam jednego ze swoich statków, za opłatą."
 
 [books/m23husband]
-$page_0 = "Bracie --\n     Minęły dwa miesiące od śmierci mojego ukochanego Ambrose'a. Sinesse jest zbyt mała, by to zrozumieć, ale Rhaal wciąż jest zdruzgotany - bardzo kochał ojca. Wyznaję, że moje serce jest w strzępach, choć rozum nie chce przyjąć Twojej relacji o jego upadku. Znał tę wyspę jak własną kieszeń, a ta polana była jego ulubioną.\n\n     Oczekuję, że jeszcze raz opowiesz mi szczegółowo o tych tragicznych wydarzeniach. Muszę zrozumieć, co mu się stało, Gilbercie. Stary odyniec, którego tropy jakimś cudem Ci umknęły, wystarczył, by stracił równowagę... a potem nastąpiło śmiertelne uderzenie w głowę? Nie był aż tak niedoświadczonym myśliwym, by coś takiego go zgubiło.\n\nNa pewno umyka mi jakiś szczegół. Czy zechcesz mi to wyjaśnić?"
+$page_0 = "Bracie --\n     Minęły dwa miesiące od śmierci mojego ukochanego Ambrose'a. Sinesse jest zbyt mała, by to zrozumieć, ale Rhaal wciąż jest zdruzgotany - bardzo kochał ojca. Wyznaję, że moje serce jest w strzępach, choć rozum nie chce przyjąć Twojej relacji o jego upadku. Znał tę wyspę jak własną kieszeń, a ta polana była jego ulubioną."
+$page_1 = "     Oczekuję, że jeszcze raz opowiesz mi szczegółowo o tych tragicznych wydarzeniach. Muszę zrozumieć, co mu się stało, Gilbercie. Stary odyniec, którego tropy jakimś cudem Ci umknęły, wystarczył, by stracił równowagę... a potem nastąpiło śmiertelne uderzenie w głowę? Nie był aż tak niedoświadczonym myśliwym, by coś takiego go zgubiło.\n\nNa pewno umyka mi jakiś szczegół. Czy zechcesz mi to wyjaśnić?"
 
 [books/m23niels]
 $page_0 = "Niels,\n\n     Doskonale wiem, że moja siostra daje Ci \"posłuch\", ale nie zamierzam przyjmować od Ciebie rozkazów. Jeśli moja droga siostra chce mnie o czymś poinformować, oczekuję, że uczyni to przede mną, osobiście, a nie przez nabazgrane liściki, którymi wymachuje niemy sługa.\n\n     Zaczynasz mnie bardzo irytować, Niels. Nie zapominaj, gdzie Twoje miejsce. Nie muszę rozwodzić się nad moją żądzą krwi, znasz ją z pierwszej ręki... choć jeszcze nie tak bezpośrednio, jak znałeś ją od mojego świętej pamięci ojca, nieprawdaż? \nZrobię znacznie więcej niż wycięcie Ci języka, jeśli nie przestaniesz tych służalczych prób wbijania klina między mnie a moją siostrę.\n\n"
@@ -2078,40 +2079,40 @@ $page_0 = "Dzień pierwszy -\n\nNędznik przyłapany na krążeniu po terenie za
 $page_0 = "SUBSOLACRUM AE CHZO"
 
 [books/m24deadfirst]
-$page_0 = "                             -=Iradic Thyellas=-\n                            --==PIERWSZY ODDANY==--\n\n            NIE MASZ PLUGAWSZEGO MARNOTRAWSTWA WODY NAD ŁZY,\n                       I ŻADNA NIGDY NIE SPADŁA.\n      OJCIEC ODDAJE PIERWORODNEGO W ZAMIAN ZA MOC WIEKUISTĄ"
+$page_0 = "                                           -=Iradic Thyellas=-\n                                   --==PIERWSZY ODDANY==--\n\n   NIE MASZ PLUGAWSZEGO MARNOTRAWSTWA WODY NAD ŁZY,\n                                  I ŻADNA NIGDY NIE SPADŁA.\nOJCIEC ODDAJE PIERWORODNEGO W ZAMIAN ZA MOC WIEKUISTĄ"
 
 [books/m24father]
-$page_0 = "                          -=Wrenkarr Thyellas=-\n                           --==TWÓRCA PAKTU==--\n\nWODA ŻYCIA UTOCZONA KROPLA PO KROPLI, JENO TRUCHŁO\n         OSTAŁO, POŻARTE... OFIARA NAJGODNIEJ ZŁOŻONA"
+$page_0 = "                                   -=Wrenkarr Thyellas=-\n                                  --==TWÓRCA PAKTU==--\n\nWODA ŻYCIA UTOCZONA KROPLA PO KROPLI, JENO TRUCHŁO\n         OSTAŁO, POŻARTE... OFIARA NAJGODNIEJ ZŁOŻONA"
 
 [books/m24girl]
-$page_0 = "                         Jako nas opuściła,\n                              niech spoczywa w ukojeniu na wieki\n                                   najdroższa Lysha"
+$page_0 = "                Jako nas opuściła,\nniech spoczywa w ukojeniu na wieki\n                 najdroższa Lysha"
 
 [books/m24incant]
-$page_0 = "                         NAWAŁNICA, CO W GÓRZE PŁYNIE,\n                        I FURYJA, CO W DOLE PŁYNIE,\nCZEŚĆ NASZA MA KOJĄCY BALSAM WÓD, CO POMIĘDZY PŁYNIE"
+$page_0 = "                          NAWAŁNICA, CO W GÓRZE PŁYNIE,\n                              I FURYJA, CO W DOLE PŁYNIE,\nCZEŚĆ NASZA MA KOJĄCY BALSAM WÓD, CO POMIĘDZY PŁYNIE"
 
 [books/m24pass]
-$page_0 = " =X= NIEGODNI NIECHAJ MIJAJĄ =X=\n      =I= GODNI NIECHAJ WSTĘPUJĄ =I="
+$page_0 = "=X= NIEGODNI NIECHAJ MIJAJĄ =X=\n  =I= GODNI NIECHAJ WSTĘPUJĄ =I="
 
 [books/m24rebuttal]
 $page_0 = "      Szacown' MEYSR,\nŚmiesz mie pouczać o obligatach i powinnościach wobec ARCHTURXH -Tego Który Patrzy-. !! Cztyrnaście pokoleń wyniesionych przed mym czasem oddawało Służbę i Dobrą Wiarę w hołdzie -Tym Którzy-. Pokarania kasty wojennej podejmuję się wedle uznania mego i nie lękam się kalamit, które wieszczy nasza obecna Prorokini. Alchemeysrzy moi zaręczają mie, iże przecenia ona \"podstęp kobrodemonów\" i ogień ich zdrady. Rozum ich nie zamyśli uzurpacyi, nim tysiąc lat przeminie.\n\n\n        --EMERIS Vyx\n               Pietyr Ku -Temu Który Patrzy-"
 
 [books/m24sacrifice]
-$page_0 = "                      -=OPŁAKUJ BIEL=-\n                     --==UKORZ WODĘ==--\n\nNIECHAJ NA WIEKI KWITNĄ UMARLI Z THYELLAS,\n       ICH SKÓRA SŁODKIM DAREM, BY MER SIĘ SYCIŁA"
+$page_0 = "                              -=OPŁAKUJ BIEL=-\n                           --==UKORZ WODĘ==--\n\nNIECHAJ NA WIEKI KWITNĄ UMARLI Z THYELLAS,\n ICH SKÓRA SŁODKIM DAREM, BY MER SIĘ SYCIŁA"
 
 [books/m24sacrifice2]
-$page_0 = "                     -=KRWAW NIESKALANIE=-\n                    --==ŻNIJ EONY==--\n\nOTO -CI KTÓRZY-, SAMA JENO ICH KREW\n  STARCZYŁA ZA OFIARĘ, BY NASYCIĆ MERMETRĘ"
+$page_0 = "                    -=KRWAW NIESKALANIE=-\n                           --==ŻNIJ EONY==--\n\n       OTO -CI KTÓRZY-, SAMA JENO ICH KREW\nSTARCZYŁA ZA OFIARĘ, BY NASYCIĆ MERMETRĘ"
 
 [books/m24sermon]
-$page_0 = "               =SHYTDR SHYTRD SHYRTD= \n                YLLTHR CRAY NST COBRA"
+$page_0 = "=SHYTDR SHYTRD SHYRTD=\n  YLLTHR CRAY NST COBRA"
 
 [books/m24soldiers]
 $page_0 = "      EMERIS Vyx,\n\nKarceniem Twym odbierasz ducha kaście wojennej. Powinności Twoje, podjęte w imieniu ARCHTURXH -Tego Który Patrzy-, nie mogą rozniecać ich ogniów ku wodzie MER. Natenczas kobrodemony jątrzą się w świątyni MER poniżej: Prorokini Gllyn wieszczy od nich ogień jeszcze większy. Nie winniśmy ściągać na się takowegoż płomienia od własnych obrońców w czas tej grozy.\n\n\n        --MEYSR Rollan\n               Adminatra Dla -Tego Który Patrzy-"
 
 [books/m24unwilling]
-$page_0 = "                          -=Sithic Thyellas=-\n                         --==OBMIERZŁY==--\n\n       SZARPAŁ SIĘ O ŻYCIE, ODTRĄCIŁ MOC,\n            CISNĄŁ LUSTRO ZA MORZA,\n    NIE MASZ SŁODSZEGO SMAKU DLA MER NAD OPORNYCH"
+$page_0 = "                                  -=Sithic Thyellas=-\n                                  --==OBMIERZŁY==--\n\n                 SZARPAŁ SIĘ O ŻYCIE, ODTRĄCIŁ MOC,\n                          CISNĄŁ LUSTRO ZA MORZA,\nNIE MASZ SŁODSZEGO SMAKU DLA MER NAD OPORNYCH"
 
 [books/m24unworthy]
-$page_0 = "                     -=Ci Wzgardzeni=-\n                      --==ODRZUCENI==--\n\n      Wewnątrz leżą ci z rodu Thyellas niewybrani,\n  których krew nie wydała słodkiej woni dla MER\n           Czczonych pośród eonów\n                     szukaj w głębszych wodach"
+$page_0 = "                          -=Ci Wzgardzeni=-\n                         --==ODRZUCENI==--\n\n  Wewnątrz leżą ci z rodu Thyellas niewybrani,\nktórych krew nie wydała słodkiej woni dla MER\n                    Czczonych pośród eonów\n                  szukaj w głębszych wodach"
 
 [books/m24uprising]
 $page_0 = "   EMERIS spętan był i zakut przez SHRYKE Verga, nadto chłopcy jego tak go podali kobrom. Własnąpersoną też zstąpili onisami do świątyni MER w dole - ba, ich żywa krew przestąpiła granicę świątyni, arcybluźnierstwo nad wszystkie. \n   Poświadczamwiele okrucieństwa i zniechęty EMERIS Vyxa wobec nich... lecz ofiara z EMERIS dla kobr, i wstąpić do świątyni MER żywcem? Pewny teraz bunt, jak Prorokini rzekła. -Ci Którzy- będą strąceni... a głowa KOBRY ich zastąpi."
@@ -2952,7 +2953,7 @@ $Name_TTM_Oyster = "Zamknięta ostryga"
 $Name_TTM_OysterShell = "Muszla ostrygi"
 $Name_TTM_Pillow = "Poduszka"
 $Name_TTM_Spyglass = "Luneta"
-$Name_TTM_TarnishedMirror = "The Tarnished Mirror"
+$Name_TTM_TarnishedMirror = "Zmatowiałe lusterko"
 $Name_TTM_Pear = "Gruszka"
 $Name_TTM_Urchin = "Jeżowiec"
 $Name_TTM_HardTack = "Suchar"

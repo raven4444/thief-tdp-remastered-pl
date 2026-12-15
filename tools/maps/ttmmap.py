@@ -190,6 +190,60 @@ CFG = {
 }
 
 
+# Napisy, które są tylko na nakładce pokoju, nie na stronie (np. „Cove” na
+# niebieskiej plamie, misja 23 str. 3). Współrzędne HD całej strony.
+# erase = ramka starego napisu (ciemne piksele w niej są zamalowywane tłem),
+# at = środek nowego napisu, cap = wysokość liter, bold = grubość obrysu (px).
+OVL = {
+    '23': {
+        'P002R001': [dict(erase=(1010, 160, 1375, 325), text='Zatoczka', at=(1192, 240), cap=76,
+                          font='C:/Windows/Fonts/POORICH.TTF', bold=3, angle=4)],
+    },
+    '24': {
+        'P001R001': [dict(erase=(780, 1010, 1460, 1260), text='Gdzie jestem?', at=(1122, 1150), cap=64,
+                          font='C:/Windows/Fonts/segoeprb.ttf', bold=1, shear=0.25, angle=12)],
+    },
+}
+
+
+def ovl_labels(miss, name, ov):
+    """Podmienia napisy z OVL na gotowej nakładce (tablica RGB int32, HxWx3)."""
+    import cv2
+    import numpy as np
+    from PIL import Image, ImageDraw, ImageFont
+    for c in OVL.get(miss, {}).get(name, []):
+        x0, y0, x1, y1 = c['erase']
+        img = np.clip(ov, 0, 255).astype(np.uint8)
+        lum = img @ np.array([0.299, 0.587, 0.114])
+        m = np.zeros(lum.shape, np.uint8)
+        m[y0:y1, x0:x1] = (lum[y0:y1, x0:x1] < 110).astype(np.uint8) * 255
+        # tylko napis wewnątrz podświetlenia (niebieskie tło), bez ścian i zagięć papieru
+        blue = (img[:, :, 2].astype(int) - img[:, :, 0] > 60).astype(np.uint8)
+        blue = cv2.morphologyEx(blue, cv2.MORPH_CLOSE, np.ones((41, 41), np.uint8))
+        blue = cv2.erode(blue, np.ones((15, 15), np.uint8))
+        m &= blue * 255
+        m = cv2.dilate(m, np.ones((9, 9), np.uint8))
+        img = cv2.inpaint(np.ascontiguousarray(img[:, :, ::-1]), m, 12, cv2.INPAINT_TELEA)[:, :, ::-1]
+        # napis rysowany na osobnej warstwie, obrócony i wklejony w środek `at`
+        ft = ImageFont.truetype(c['font'], 100)
+        bb = ft.getbbox('H')
+        ft = ImageFont.truetype(c['font'], round(100 * c['cap'] / (bb[3] - bb[1])))
+        tb = ft.getbbox(c['text'], stroke_width=c['bold'])
+        lay = Image.new('L', (tb[2] - tb[0] + 40, tb[3] - tb[1] + 40), 0)
+        ImageDraw.Draw(lay).text((20 - tb[0], 20 - tb[1]), c['text'], font=ft, fill=255,
+                                 stroke_width=c['bold'], stroke_fill=255)
+        sh = c.get('shear', 0)
+        if sh:  # pochylenie w prawo (kursywa)
+            lay = lay.transform((lay.width + int(sh * lay.height), lay.height), Image.AFFINE,
+                                (1, sh, -sh * lay.height, 0, 1, 0), resample=Image.BICUBIC)
+        lay = lay.rotate(c.get('angle', 0), resample=Image.BICUBIC, expand=True)
+        pil = Image.fromarray(img)
+        ax, ay = c['at']
+        pil.paste(Image.new('RGB', lay.size, (12, 10, 12)), (ax - lay.width // 2, ay - lay.height // 2), lay)
+        ov[:] = np.array(pil).astype(ov.dtype)
+    return ov
+
+
 def propagate(page_png, hd, page, out, miss=None):
     """Nakładki PkkkR* strony = gotowa strona + podświetlenie pokoju przeniesione
     z angielskich plików (różnica nakładka - strona w obszarze pokoju)."""
@@ -233,6 +287,7 @@ def propagate(page_png, hd, page, out, miss=None):
         delta[txt] *= np.clip((lf[txt] - 30) / 50, 0, 1)[:, None]
         ov = fin.copy()
         ov[hl] = np.clip(fin[hl] + delta[hl], 0, 255)
+        ovl_labels(miss, n, ov)
         Image.fromarray(ov.astype(np.uint8)).convert('RGBA').save(os.path.join(out, n + '.png'))
         print('  nakładka', n)
 
@@ -418,6 +473,14 @@ if __name__ == '__main__':
         extract(*sys.argv[2:5])
     elif sys.argv[1] == 'apply':
         apply(*sys.argv[2:5])
+    elif sys.argv[1] == 'ovl':  # ovl <misja>: tylko napisy z OVL na gotowych nakładkach o<misja>/
+        import numpy as np
+        from PIL import Image
+        for n in OVL.get(sys.argv[2], {}):
+            f = os.path.join('work/ttm', 'o' + sys.argv[2], n + '.png')
+            ov = np.array(Image.open(f).convert('RGB')).astype(np.int32)
+            Image.fromarray(ovl_labels(sys.argv[2], n, ov).astype(np.uint8)).convert('RGBA').save(f)
+            print('  napis na nakładce', n)
     elif sys.argv[1] == 'encode':  # encode <misja> <katalog_png> <texconv.exe>
         encode(*sys.argv[2:5])
     elif sys.argv[1] == 'run':  # run <misja> <katalog_dds> <katalog_png> [strony...]
