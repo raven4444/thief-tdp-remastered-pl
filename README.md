@@ -46,13 +46,54 @@ przetłumaczone na nowo.
 Czy spolszczenie się załadowało, sprawdzisz w pliku `lang/langhook.log`
 w folderze gry — powinien powstać przy każdym uruchomieniu.
 
+### Opcjonalnie: filmy The Tarnished Mirror z polskim tekstem w obrazie
+
+Filmy kampanii **The Tarnished Mirror** mają w obrazie angielski tekst: plansze
+z cytatami na początku briefingów i wstęp. Spolszczenie dodaje do nich polskie
+napisy, ale angielskie plansze nadal widać pod spodem. Osobna paczka zawiera
+te same filmy z polskim tekstem wpisanym w obraz (ok. 180 MB). Paczka podmienia
+pliki gry, więc polski tekst w filmach zobaczysz w każdej wersji językowej.
+
+**Skryptem (zalecane).** Skrypt zrobi kopię oryginalnych filmów, pobierze
+i wgra polskie. Przy kolejnym uruchomieniu zaproponuje przywrócenie oryginałów
+albo ponowną instalację.
+
+- **Windows:** uruchom dwuklikiem `filmy-ttm-pl.cmd` z folderu gry (jest
+  w paczce spolszczenia).
+- **Linux / Steam Deck:** uruchom `filmy-ttm-pl.sh` z folderu gry (dwuklik
+  w menedżerze plików albo `bash filmy-ttm-pl.sh` w terminalu).
+
+Oba skrypty możesz też pobrać osobno z
+[release'u z filmami](https://github.com/raven4444/thief-tdp-remastered-pl/releases/tag/filmy-ttm).
+Jeśli skrypt nie leży w folderze gry, sam poszuka gry w bibliotekach Steama
+albo zapyta o folder.
+
+**Ręcznie.**
+
+1. Zrób kopię plików `b21`, `b22`, `b23`, `b24`, `cs24` i `intro` (`.webm`
+   i `_pl.srt`) z folderu `movies\thief-ttm` w folderze gry.
+2. **[Pobierz filmy](https://github.com/raven4444/thief-tdp-remastered-pl/releases/download/filmy-ttm/thief-ttm-filmy-pl.zip)**
+   i rozpakuj zip do folderu gry, zastępując istniejące pliki.
+
+Paczka zawiera też puste pliki `*_pl.srt` dla tych filmów, żeby napisy nie
+dublowały tekstu z obrazu. Po aktualizacji spolszczenia zainstaluj więc filmy
+ponownie (w skrypcie opcja „zainstaluj ponownie”), bo spolszczenie przywraca
+pełne napisy.
+
+Oryginalne filmy przywrócisz skryptem, z własnej kopii albo w Steamie:
+gra → **⚙ → Właściwości → Zainstalowane pliki → Sprawdź spójność plików**.
+Steam przywraca je też przy weryfikacji plików i czasem po aktualizacji gry.
+
 ### Odinstalowanie
 
-Usuń z folderu gry `D3DCOMPILER_47.dll`, folder `lang\`, `mods\thief_pl_mod.kpf`
-oraz pliki `movies\*_pl.srt`.
+Usuń z folderu gry `D3DCOMPILER_47.dll`, folder `lang\`, `mods\thief_pl_mod.kpf`,
+skrypty `filmy-ttm-pl.cmd` i `filmy-ttm-pl.sh` oraz pliki `movies\*_pl.srt`
+i `movies\thief-ttm\*_pl.srt`. Jeśli instalowałeś filmy z polskim tekstem,
+najpierw przywróć oryginały (patrz wyżej).
 
 Spolszczenie nie modyfikuje żadnych plików gry, więc aktualizacje i weryfikacja
 plików w Steam go nie usuwają.
+Wyjątkiem są opcjonalne filmy The Tarnished Mirror z polskim tekstem w obrazie.
 
 ### Opcjonalnie: napisy bez kropek i nazw postaci, z kolorami
 
@@ -186,6 +227,13 @@ Archiwa `.kpf` są pakowane jak oficjalne: bez kompresji, bez wpisów katalogów
 Workflow `.github/workflows/release.yml` po opublikowaniu release'u na GitHubie
 buduje paczkę i dołącza do niego `thief-tdp-remastered-pl.zip`. Link
 „Pobierz najnowszą wersję” zawsze wskazuje zip z najnowszego release'u.
+
+Filmy The Tarnished Mirror z polskim tekstem w obrazie leżą w osobnym release'ie
+z tagiem `filmy-ttm` (`thief-ttm-filmy-pl.zip` + `.sha256` + skrypty
+`gamefiles/filmy-ttm-pl.*`). Nie jest on oznaczony jako najnowszy
+(`--latest=false`), więc nie psuje linku „Pobierz najnowszą wersję”. Workflow
+pomija tagi `filmy-*`. Nowa wersja filmów to podmiana plików w tym samym release'ie
+(`gh release upload filmy-ttm ... --clobber`), więc linki w skryptach się nie zmieniają.
 
 ### Diagnostyka hooka
 
