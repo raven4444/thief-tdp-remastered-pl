@@ -10,6 +10,8 @@ permissions:
 
 jobs:
   build:
+    # release z dodatkowymi plikami (np. filmy-ttm) nie dostaje paczki spolszczenia
+    if: ${{ github.event_name != 'release' || !startsWith(github.event.release.tag_name, 'filmy-') }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
