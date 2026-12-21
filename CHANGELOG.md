@@ -1,5 +1,33 @@
 # Changelog
 
+## 1.4 — 2026-12-15
+
+### Tłumaczenie
+
+- Kampania **The Tarnished Mirror** (misje 21–24): napisy dialogów i opisy
+  dźwięków, książki, listy i tabliczki, cele misji, nazwy i opisy przedmiotów,
+  tytuły misji („Samotny statek w porcie”, „Dalekie pływy”, „Szepczące rafy”,
+  „Niezgłębione otchłanie”), opis kampanii i osiągnięcia. Nazwa kampanii
+  zostaje angielska, głosy postaci są oryginalne.
+- Mapy misji The Tarnished Mirror po polsku, razem z podświetleniami
+  pomieszczeń (tylko przy języku polskim).
+- Napisy do filmów The Tarnished Mirror (`movies\thief-ttm\*_pl.srt`): odprawy
+  misji 21–24, wstęp i scena końcowa, łącznie z cytatami z plansz.
+- Opcjonalny dodatek: filmy The Tarnished Mirror z polskim tekstem w obrazie
+  (osobny release `filmy-ttm`) oraz skrypty `filmy-ttm-pl.cmd` (Windows)
+  i `filmy-ttm-pl.sh` (Linux / Steam Deck), które je instalują i przywracają
+  oryginały.
+- Uzupełnione 4 brakujące tłumaczenia w misji „Gildia Złodziei”.
+- README: opcjonalne napisy bez kropek i nazw postaci, z kolorami.
+
+### Narzędzia
+
+- `tools/maps/ttmmap.py` — mapy The Tarnished Mirror (z ukrytego moda
+  `ttm_hd.kpf`), w tym napisy obecne tylko na nakładkach pomieszczeń.
+- `tools/movies/ttmsegs.py`, `tools/movies/ttmcards.py` — odczyt polskich
+  napisów z filmów z wypalonym tekstem.
+- `hook/README.md` — opis działania proxy DLL.
+
 ## 1.3 — 2026-12-05
 
 ### Tłumaczenie

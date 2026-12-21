@@ -142,13 +142,11 @@ zależy od rodzaju kwestii.
 
 Żeby wrócić do domyślnego wyglądu, usuń dopisane linie.
 
-## Czego spolszczenie jeszcze nie zawiera
+## Czego spolszczenie nie zmienia
 
-Obecnie po angielsku pozostają:
-
-- kampania **The Tarnished Mirror** (wraz z jej filmami).
-
-Kolejne elementy będą sukcesywnie dodawane.
+- Głosy postaci zostają oryginalne (angielskie); przetłumaczone są napisy.
+- Nazwa kampanii **The Tarnished Mirror** zostaje angielska. Sama kampania jest
+  przetłumaczona: napisy, książki, mapy, cele, przedmioty i napisy do filmów.
 
 ## Rozwijanie
 
