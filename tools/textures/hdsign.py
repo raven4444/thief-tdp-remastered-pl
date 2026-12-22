@@ -102,6 +102,8 @@ for _n in ("ND-drain", "ND-elecbox", "ND-jarflour", "ND-jarsalt", "ND-jarsugar",
     INSTALL[_n] = {"dds": f"obj/txt16/{_n}", "extra": []}  # obiekty: bez .mtl
 INSTALL["opsign"] = {"dds": "fam/_ND/Opera/opsign",
                      "extra": ["fam/Opera/opsign.mtl", "fam/_ND/Opera/opsign.inc"]}
+INSTALL["keepmap"] = {"dds": "books/keepmap/pl/Book",
+                      "extra": [("books/keepmap/english/Book.mtl", "books/keepmap/pl/Book.mtl", None)]}
 
 
 def install(names, pl_dir, game, texconv, mod="modfiles"):
@@ -264,6 +266,25 @@ SIGNS["ND-PLAYBILL"] = {
                 "size": 15, "lead": 1.85}],
 }
 
+# Mapa talizmanów z misji 15 (books/keepmap, 1280x960): grawerowane mosiężne tabliczki.
+# Nazwy: tytuł jak w tekście księgi („położenie Talizmanów”), High/Down Towne = Górne/Dolne Miasto (para, jak w starym pakiecie).
+KEEPMAP = dict(ENGRAVED, erase="box", grow=1, hp_sigma=3, bold=0.4,
+               fill=(14, 11, 8), hl=(150, 120, 70), hl_alpha=0.7, hl_off=(1.0, 1.2))
+SIGNS["keepmap"] = {
+    "style": KEEPMAP,
+    "donor": ("keepmap", (424, 507, 449, 545)),
+    "labels": [
+        {"box": (442, 106, 846, 136), "fit": (446, 106, 842, 136), "lines": ["POŁOŻENIE TALIZMANÓW"], "size": 20},
+        {"box": (287, 314, 376, 361), "fit": (286, 314, 377, 361), "lines": ["GÓRNE", "MIASTO"], "size": 14,
+         "lead": 1.75},
+        {"box": (722, 258, 832, 303), "fit": (714, 258, 838, 303), "lines": ["STARA", "DZIELNICA"], "size": 14,
+         "lead": 1.75},
+        {"box": (449, 512, 552, 559), "lines": ["NOWY", "TARG"], "size": 14, "lead": 1.75},
+        {"box": (834, 572, 921, 618), "fit": (823, 572, 933, 618), "lines": ["DOLNE", "MIASTO"], "size": 14,
+         "lead": 1.75},
+    ],
+}
+
 
 def lum(a):
     return a[..., :3].astype(np.float32) @ np.array([0.299, 0.587, 0.114], np.float32)
@@ -293,6 +314,15 @@ class Font:
     def width(self, text):
         return sum(self.adv(c) for c in text)
 
+    def ink_bbox(self, ch):
+        """Bbox samego tuszu względem (x, linia bazowa). getbbox w niektórych fontach
+        (np. PERTIBD „´”) sięga do linii bazowej, przez co znak trafiał poza obraz."""
+        n = int(self.f.size * 3)
+        im = Image.new("L", (n, n), 0)
+        ImageDraw.Draw(im).text((n // 3, n * 2 // 3), ch, font=self.f, fill=255, anchor="ls")
+        b = im.getbbox() or self.f.getbbox(ch, anchor="ls")
+        return (b[0] - n // 3, b[1] - n * 2 // 3, b[2] - n // 3, b[3] - n * 2 // 3) if im.getbbox() else b
+
     def draw(self, d, x, base_y, text):
         """base_y = linia bazowa; rysuje biel (255) na masce L."""
         cap = self.f.getbbox("H")
@@ -303,7 +333,7 @@ class Font:
                 base, mark, kind = COMPOSE[ch]
                 d.text((x, base_y), base, font=self.f, fill=255, anchor="ls")
                 bb = self.f.getbbox(base, anchor="ls")
-                mb = self.f.getbbox(mark, anchor="ls")
+                mb = self.ink_bbox(mark)
                 mw, mh = mb[2] - mb[0], mb[3] - mb[1]
                 if kind == "ogonek":
                     # przy prawej nóżce, pod linią bazową
@@ -388,6 +418,9 @@ def erase(rgb, boxes, style, donor_rgb):
             sub = ((c[..., 0] > c[..., 1] + 15) & (c[..., 0] > 80)).astype(np.uint8)
         elif style.get("erase") == "bright":
             sub = (L[y0:y1, x0:x1] > style["bright_thr"]).astype(np.uint8)
+        elif style.get("erase") == "box":
+            # cały prostokąt (grawer ma jasne krawędzie, których próg jasności nie łapie)
+            sub = np.ones((y1 - y0, x1 - x0), np.uint8)
         elif style.get("erase") == "gold":
             c = rgb[y0:y1, x0:x1, :3].astype(np.int32)
             sub = ((c[..., 1] > 90) & (c[..., 1] > 0.62 * c[..., 0])).astype(np.uint8)
