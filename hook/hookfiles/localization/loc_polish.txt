@@ -1758,10 +1758,10 @@ $page_0 = "Ostrzeżenie: W tym miejscu, nienależącym już do świata ludzi, cz
 $page_0 = "Grób Wartownika"
 
 [books/m7keep1]
-$page_0 = "Strażniku Lukasie,\n\ndowiedzieliśmy się o Twoich obawach. W rzeczy samej, doskonale je rozumiemy i podzielamy. Decyzja, żeby uwikłać się w całą sprawę, nie przyszła nam łatwo. Sądzimy jednak, że podjęcie działań było konieczne. Gdybyśmy nie przeciwstawili się Szachrajowi, sprowadziłby zgubę na całe Miasto, a co za tym idzie - również i na nas. Przedsięwzięliśmy odpowiednie kroki, żeby utrzymać nasze zamiary w najgłębszej tajemnicy. Żywimy nadzieję, że wszystko się powiodło.\n\nTwój brat w wiedzy,\nStrażnik Andrus"
+$page_0 = "Opiekunie Lukasie,\n\ndowiedzieliśmy się o Twoich obawach. W rzeczy samej, doskonale je rozumiemy i podzielamy. Decyzja, żeby uwikłać się w całą sprawę, nie przyszła nam łatwo. Sądzimy jednak, że podjęcie działań było konieczne. Gdybyśmy nie przeciwstawili się Szachrajowi, sprowadziłby zgubę na całe Miasto, a co za tym idzie - również i na nas. Przedsięwzięliśmy odpowiednie kroki, żeby utrzymać nasze zamiary w najgłębszej tajemnicy. Żywimy nadzieję, że wszystko się powiodło.\n\nTwój brat w wiedzy,\nOpiekun Andrus"
 
 [books/m7keep2]
-$page_0 = "Strażniku Andrusie,\n\nkamień spadł nam z serca na wieść, że zdołałeś powstrzymać zniszczenie. Właśnie biorąc pod uwagę tego rodzaju ewentualność, chroniliśmy przez tyle lat Pieczęcie Żywiołów. I w pełni popieramy Twoją decyzję, żeby użyć ich teraz. Niebezpieczeństwo, które opisałeś, jest w istocie ogromne. Zalecamy, abyś rozważnie ukrył Talizmany, albowiem ich odnalezienie może raz jeszcze doprowadzić do podobnej katastrofy."
+$page_0 = "Opiekunie Andrusie,\n\nkamień spadł nam z serca na wieść, że zdołałeś powstrzymać zniszczenie. Właśnie biorąc pod uwagę tego rodzaju ewentualność, chroniliśmy przez tyle lat Pieczęcie Żywiołów. I w pełni popieramy Twoją decyzję, żeby użyć ich teraz. Niebezpieczeństwo, które opisałeś, jest w istocie ogromne. Zalecamy, abyś rozważnie ukrył Talizmany, albowiem ich odnalezienie może raz jeszcze doprowadzić do podobnej katastrofy."
 $page_1 = "Jesteśmy również zaniepokojeni faktem, że Twoje działania odkryły przed światem prawdę o naszym istnieniu, na co nie możemy w żadnym wypadku pozwolić.\n\nTwój brat w wiedzy,\nStrażnik Lukas"
 
 [books/m7key]
@@ -2583,7 +2583,7 @@ $text_10 = "Opuść Wieże Magów."
 [intrface/miss17/goals]
 $fiction_0 = "Znajdź swojego informatora, Giry'ego. Może mieć dla ciebie cenne informacje o jaskiniach."
 $text_0 = "Znajdź Giry'ego i dowiedz się, czy ma dla ciebie jakieś informacje."
-$fiction_1 = "Posługując się mapą Strażników, znajdź Talizman Wody. Bądź ostrożny. Pamiętaj, że Strażnicy z pewnością zabezpieczyli to miejsce przed intruzami."
+$fiction_1 = "Posługując się mapą Opiekunów, znajdź Talizman Wody. Bądź ostrożny. Pamiętaj, że Opiekunowie z pewnością zabezpieczyli to miejsce przed intruzami."
 $text_1 = "Znajdź i ukradnij Talizman Wody."
 $fiction_2 = "Wydostań się z jaskiń, kiedy już zdobędziesz Talizman. To wcale nie musi być tak łatwe, jak przypuszczasz."
 $text_2 = "Znajdź sposób na wyjście z jaskiń."
@@ -2743,8 +2743,8 @@ $fiction_7 = "W tej części Miasta znajdował się niegdyś pomnik nazywany Gro
 $text_7 = "Aby pozyskać przychylność losu, zostaw kilka monet na Grobie Wartownika."
 $fiction_8 = "Opuść ruiny."
 $text_8 = "Opuść ruiny."
-$fiction_9 = "Zabierz Klucz do Portalu z biblioteki Strażników."
-$text_9 = "Zabierz Klucz do Portalu z biblioteki Strażników."
+$fiction_9 = "Zabierz Klucz do Portalu z biblioteki Opiekunów."
+$text_9 = "Zabierz Klucz do Portalu z biblioteki Opiekunów."
 
 [intrface/miss9/goals]
 $fiction_0 = "Zawsze trzeba zrobić ten pierwszy krok: musisz się przedostać do Zaginionego Miasta przez opieczętowane wejście, które znajduje się podobno gdzieś w tej okolicy, na dnie rzeki."
@@ -2753,11 +2753,11 @@ $fiction_1 = "W Zaginionym Mieście powinno się znajdować mnóstwo skarbów. Z
 $text_1 = "Zbierz łupy o wartości 1500."
 $fiction_2 = "W Zaginionym Mieście powinno się znajdować mnóstwo skarbów. Zabierz trochę dla siebie."
 $text_2 = "Zbierz łupy o wartości 2000, w tym klejnoty warte 500."
-$fiction_3 = "Ekspedycja wysłana przez Strażników w celu sporządzenia mapy Zaginionego Miasta nigdy nie wróciła. Strażnicy będą mieli u ciebie dług wdzięczności, jeśli odnajdziesz szczątki członków ekspedycji i zabierzesz ich medaliony."
-$text_3 = "Odzyskaj medaliony Strażników z zaginionej ekspedycji."
+$fiction_3 = "Ekspedycja wysłana przez Opiekunów w celu sporządzenia mapy Zaginionego Miasta nigdy nie wróciła. Opiekunowie będą mieli u ciebie dług wdzięczności, jeśli odnajdziesz szczątki członków ekspedycji i zabierzesz ich medaliony."
+$text_3 = "Odzyskaj medaliony Opiekunów z zaginionej ekspedycji."
 $fiction_4 = "Talizman Ognia ukryto przed wiekami w Zaginionym Mieście. Najwyższy czas, by został odnaleziony."
 $text_4 = "Znajdź Talizman Ognia."
-$fiction_5 = "Strażnicy schowali Talizman Wody w Zaginionym Mieście. Musisz ustalić, gdzie się znajduje."
+$fiction_5 = "Opiekunowie schowali Talizman Wody w Zaginionym Mieście. Musisz ustalić, gdzie się znajduje."
 $text_5 = "Znajdź Talizman Wody."
 $fiction_6 = "Znalezienie Talizmanu jest rzeczywiście powodem do dumy, ale żeby gra była warta świeczki, musisz się jeszcze stąd wydostać."
 $text_6 = "Opuść Zaginione Miasto."
@@ -2805,7 +2805,7 @@ $use_talismans = "Talizmany Powietrza, Ziemi, Wody i Ognia umożliwią zerwanie 
 $use_coins = "Monety na Grób Wartownika."
 $use_speed = "Ta mikstura na pewien czas znacząco zwiększy szybkość twoich ruchów. Cena: 500"
 $use_hallpass = "List uwierzytelniający dla nowicjusza Młotodzierżców, dzięki któremu będziesz mógł bezpiecznie przejść obok strażnika przy bramie."
-$use_lckey = "Ten kamień powinien otworzyć opieczętowane przez Strażników wejście do Zaginionego Miasta."
+$use_lckey = "Ten kamień powinien otworzyć opieczętowane przez Opiekunów wejście do Zaginionego Miasta."
 $use_pickhelp = "Sprzedaż narzędzi złodziejskich bez instrukcji rozwściecza złodziei. Farkus postanowił dodawać do swoich artykułów \"poradnik użytkownika wytrychów\"."
 $use_m7tip = "Twój znajomy chce sprzedać kartki z pamiętnika, który należał przed wiekami do człowieka zajmującego się zwalczaniem ożywieńców. Cena: 200"
 $use_TTM_sammy = "Jeden z twoich paserów wskazał ci na dzisiejszą noc kilka intratnych celów. Cena: 50"
@@ -3411,7 +3411,7 @@ $CUTC0106 = "...który wygląda raczej na kolekcję łupów. Schodami do góry..
 $CUTC0107 = "Gdy już tam dotrzesz... Ukryte przejście... Gdyby tylko moje płuca nie zgniły od wilgoci..."
 $CUTM0301 = "Garrett, czy to ty?! Tutaj! Podejdź szczeniaku."
 $CUTM0302 = "Garrett, przestań w koło łacherować. Stary Kusy nie na się nabrać na twoje sztuczki."
-$EYE01 = "Przybywa człowiek, by mnie uratować. Biedny człowieku... Opiekunowie zapieczętowali wejście i tylko oni wiedzą, jak można je zerwać. Przejdź przez most do groty z Wartownikiem Strażnika. Stań na piedestale i ogniem rozświetl statuę. Wówczas odkryjesz sekret Talizmanów."
+$EYE01 = "Przybywa człowiek, by mnie uratować. Biedny człowieku... Opiekunowie zapieczętowali wejście i tylko oni wiedzą, jak można je zerwać. Przejdź przez most do groty z Wartownikiem Opiekunów. Stań na piedestale i ogniem rozświetl statuę. Wówczas odkryjesz sekret Talizmanów."
 $EYE02 = "Zatem wróciłeś z Talizmanami, zdolny człowieku. Nie myślałem, że Ci się w ogóle powiedzie."
 $EYE03 = "Jam... Okiem. Uwięzionym na ołtarzu od wielu lat. Zdołasz mnie zdobyć, czy zawiedziesz po tak długiej podróży?"
 $EYE04 = "Doskonale, złodzieju. Czy teraz gdy już mnie zdobyłeś, umkniesz, zachowując przy tym skórę?"
