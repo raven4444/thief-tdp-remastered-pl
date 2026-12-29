@@ -219,11 +219,11 @@
 			"description": "HM1C0331.WAV. Nieużywana rozmowa. Odpowiedzi nigdy nie nagrano. „Czyż ten głód nigdy się nie skończy? Kupcy z Kamiennego Targu żądają znowu piątą część więcej niż ledwie miesiąc temu. A przecie zdaje mi się, iże mało na tym zyskują.”"
 		},
 		{
-			"title": "„Sam bym rzekł, iże to przez wojnę między Cyric a Bohn. Linie bitwy przetaczają się przez to, co niegdyś było polami y zagrodami.”",
+			"title": "„Sam bym rzekł, iże to przez wojnę między Cyrikiem a Bohn. Linie bitwy przetaczają się przez to, co niegdyś było polami y zagrodami.”",
 			"type": "sound",
 			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
 			"sound": "/vault/Sounds/Characters/Hammer1/HM1C0332.WAV",
-			"description": "HM1C0332.WAV. Nieużywana rozmowa. Odpowiedzi nigdy nie nagrano. „Sam bym rzekł, iże to przez wojnę między Cyric a Bohn. Linie bitwy przetaczają się przez to, co niegdyś było polami y zagrodami.”"
+			"description": "HM1C0332.WAV. Nieużywana rozmowa. Odpowiedzi nigdy nie nagrano. „Sam bym rzekł, iże to przez wojnę między Cyrikiem a Bohn. Linie bitwy przetaczają się przez to, co niegdyś było polami y zagrodami.”"
 		},
 		{
 			"title": "„Twoje argumenty są przekonujące y świadczą o oddaniu, lecz zdaje mi się, iże nazbyt upraszczasz.”",
@@ -520,7 +520,7 @@
 			"description": "HM1MUTT3.WAV. Nieużywane mamrotanie z pogłosem."
 		},
 		{
-			"title": "„Przekaż Mistrzowi Forgerowi, iże ten obrabowany został.”",
+			"title": "„Przekaż Mistrzowi Odlewnikowi, iże ten obrabowany został.”",
 			"type": "sound",
 			"image": "/vault/Sounds/Characters/Hammers_icon.jpg",
 			"sound": "/vault/Sounds/Characters/Hammer1/HM1RMIS1.WAV",

@@ -1,5 +1,32 @@
 # Changelog
 
+## 1.4.1 — 2026-12-29
+
+### Tłumaczenie
+
+- Mapa z położeniem talizmanów w misji „Nawiedzona Katedra” po polsku
+  (wcześniej angielska).
+- Ujednolicone nazwy i terminy w dialogach, książkach i celach misji:
+  - zakon Keeperów to wszędzie „Opiekunowie” (miejscami byli „Strażnicy”),
+  - „Kamienny Targ” zamiast „Skalny Targ”,
+  - „Mistrz Odlewnik” zamiast „Mistrz Forger” i „Mistrz Kowal”,
+  - „Odwieczny Ogień” zamiast „Odwieczne Płomienie”,
+  - „Magowie Dłoni” zamiast „Dłoń Magów”,
+  - „Dolne Miasto” zamiast „Śródmieście”,
+  - odmiana nazwy miasta Cyric („do Cyriku”), „trowiański” zamiast
+    „throviański”.
+- Poprawki w księgach i listach misji „Gildia Złodziei” („Działka” zamiast
+  „Premia”, sędzia Gilby, Reuben zamiast Rueben) oraz literówka w imieniu
+  Raputo.
+- Interfejs: „Cele” zamiast „Zadania”, „Odprawa” zamiast „Wprowadzenie”.
+- Skarbiec: te same poprawki w opisach nieużywanych nagrań.
+
+### Narzędzia
+
+- `glossary/` — glosariusz EN→PL (669 terminów) i zasady stylu, przygotowane
+  z myślą o tłumaczeniu z pomocą LLM.
+- `tools/textures/hdsign.py` — obsługa mapy talizmanów z książki `keepmap`.
+
 ## 1.4 — 2026-12-15
 
 ### Tłumaczenie
