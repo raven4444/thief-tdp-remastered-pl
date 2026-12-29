@@ -185,6 +185,7 @@ tools/textures/   podmiana napisów na teksturach HD (hdsign.py) i bez HD (build
 tools/movies/     napisy do filmów: odczytane teksty (pl/*.pl.tsv) → gamefiles/movies/*_pl.srt
 tools/vault/      Skarbiec: tabela EN→PL (vault_pl.tsv) → hook/hookfiles_pl/vault/*.json
 tools/warn/       ekran ostrzeżenia o epilepsji → hook/hookfiles_pl/gfx/warn_english_*.dds
+glossary/         glosariusz EN→PL (glossary.tsv) i zasady stylu (STYLE.md), nie trafia do paczki
 build.sh          buduje całą paczkę
 ```
 
@@ -266,7 +267,7 @@ Projekt fanowski, niekomercyjny. Każdy element należy do swojego właściciela
   licencja [MIT](LICENSE). Każda kopia lub przeróbka (np. hooka w innym projekcie)
   musi zachować notę licencyjną wraz z adresem tego repozytorium.
 - **Tłumaczenie** (`hook/hookfiles/localization`, napisy do filmów
-  `gamefiles/movies`, `tools/movies/pl`, Skarbiec `tools/vault`,
+  `gamefiles/movies`, `tools/movies/pl`, Skarbiec `tools/vault`, `glossary`,
   `hook/hookfiles_pl`) — bazuje na tłumaczeniu
   z polskiego wydania *Thief Antologia*; prawa do niego należą do ich właścicieli.
   Poprawki są dziełem społeczności [thief-forum.pl](https://thief-forum.pl).
